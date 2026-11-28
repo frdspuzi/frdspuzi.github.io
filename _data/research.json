@@ -1,103 +1,53 @@
 {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-28",
   "papers": [
     {
-      "id": "hf:2611.32238",
-      "doi": "https://arxiv.org/abs/2611.32238",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "publicationDate": "2026-11-23",
+      "id": "hf:2611.27112",
+      "doi": "https://arxiv.org/abs/2611.27112",
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "publicationDate": "2026-11-19",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Kaipeng Fang et al.",
+      "leadAuthor": "Sandeep Dhuri",
       "topics": [
         "Tech"
       ],
-      "problem": "Robot arms fail when an AI agent hands them a task from a start position they cannot handle.",
-      "fix": "Training the robot arm on varied start poses widened its safe zone, reaching 98.4% success and cutting API cost 41.3%.",
-      "practicalUseCase": "If robots handle more start positions, agents hand over sooner and cheaper, so train robot skills on varied start poses.",
-      "limitation": "Results come from two simulated benchmarks, not from real-world robot tests.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.32238"
+      "problem": "Teams add a rules file to a repository and treat it as a safety control for coding agents.",
+      "fix": "One 278-word rules file cut pass rates from 98.2 to 90.9 percent, and Codex CLI fell from 99.0 to 67.7.",
+      "practicalUseCase": "A rules file only advises the agent, so put a hard gate in front of anything dangerous.",
+      "limitation": "The author tested four agents on small repositories, and a script error left some boundaries untested.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.27112"
     },
     {
-      "id": "hf:2611.34719",
-      "doi": "https://arxiv.org/abs/2611.34719",
-      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-      "publicationDate": "2026-11-24",
+      "id": "hf:2611.30494",
+      "doi": "https://arxiv.org/abs/2611.30494",
+      "title": "Revisiting LLMs as Context Engineers",
+      "publicationDate": "2026-11-22",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yuncheng Guo et al.",
+      "leadAuthor": "Junrui Zhang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Fake-image detectors that retrain big vision models often get worse on images from new generators.",
-      "fix": "A small add-on reads the frozen model's existing knowledge and reaches 91.2% average accuracy with only 3,074 trainable parameters.",
-      "practicalUseCase": "If frozen models already hold detection clues, you can skip costly retraining, so try reading them first.",
-      "limitation": "The 91.2% score is an average across eight benchmark groups, so single generators may score lower.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.34719"
+      "problem": "Nobody knew when an LLM can write good instructions for itself by studying its own past mistakes.",
+      "fix": "No single method won on every task, and gains fell as the variety of failure types rose (r=-0.5).",
+      "practicalUseCase": "Do not trust auto-written prompts blindly, so test them against a simple chain-of-thought baseline first.",
+      "limitation": "The team tested only 8B-size models, so larger models may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.30494"
     },
     {
-      "id": "hf:2611.34232",
-      "doi": "https://arxiv.org/abs/2611.34232",
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "publicationDate": "2026-11-24",
+      "id": "hf:2611.30025",
+      "doi": "https://arxiv.org/abs/2611.30025",
+      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+      "publicationDate": "2026-11-22",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Hui Shen et al.",
+      "leadAuthor": "Byunggu Yu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Computer-using AI agents get tested on one system at a time, not on long tasks across many.",
-      "fix": "The best agent scores 68.5% against 77.3% for humans, and trails humans by over 25 points on iOS.",
-      "practicalUseCase": "If agents lose track of state on long tasks, do not trust them with multi-step jobs on Apple systems yet.",
-      "limitation": "The result covers the first release of the benchmark, with 48 tasks per platform.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.34232"
-    },
-    {
-      "id": "hf:2611.34852",
-      "doi": "https://arxiv.org/abs/2611.34852",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "publicationDate": "2026-11-24",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Han Huang et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Deep research agents had no test that checks which topics a report covers and how deeply.",
-      "fix": "Across 16 agents on 144 cases, the best agent reached only 57.04% overall coverage.",
-      "practicalUseCase": "If even the best agent misses about 43% of expected knowledge, check its reports against a second source.",
-      "limitation": "Questions and answer rubrics come from Wikipedia knowledge trees, so coverage means Wikipedia coverage.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.34852"
-    },
-    {
-      "id": "https://openalex.org/W7204856806",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.3063",
-      "title": "Islamic Social Financial Instruments and Sustainable Community Development: Evidence Synthesis on Community Resilience",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Abdallah Mambo Dallu",
-      "institution": "KCA University",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Research on Islamic social finance is scattered, so it is unclear which tool helps communities most.",
-      "fix": "In 93 studies, zakat gives quick crisis relief, waqf builds lasting assets, and sadaqah gives flexible emergency help.",
-      "practicalUseCase": "If the three tools do different jobs, combine them in one plan and back it with strong governance.",
-      "limitation": "This review only combines existing studies, so it adds no new field data.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3063"
-    },
-    {
-      "id": "https://openalex.org/W7204848949",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.2582",
-      "title": "Determinants of Financial Inclusion in the OIC and OECD Countries: Are They Different?",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Tengku Roziana et al.",
-      "institution": "International Centre for Education in Islamic Finance",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Muslim-majority countries still exclude many people from banks, even though Islamic finance has grown fast.",
-      "fix": "Across 35 countries, income, schooling, institution quality and internet access shaped financial inclusion in OIC countries.",
-      "practicalUseCase": "If internet access and income drive inclusion in OIC countries, invest in digital infrastructure and youth and women first.",
-      "limitation": "The study covers only 35 countries and shows links, not proof of cause.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.2582"
+      "problem": "Standard neural network layers ignore the real time gaps between data points, which hurts irregular sensor data.",
+      "fix": "The DAWIN neuron beat Neural CDE on 9 of 11 tasks and cut peak memory up to 97.6% versus Mamba.",
+      "practicalUseCase": "If your data has uneven time gaps, a time-aware layer can beat standard layers and save memory.",
+      "limitation": "The speed and memory gains came from tested setups on NVIDIA B200 GPUs only.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.30025"
     },
     {
       "id": "https://openalex.org/W7204818985",
@@ -110,10 +60,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Waqf collection stays low, and it is unclear whether public knowledge of waqf affects giving.",
-      "fix": "Among 642 Indonesian Muslims, more waqf knowledge improved attitude, social norms and control, which raised intent to give.",
-      "practicalUseCase": "If knowing waqf leads to giving, waqf groups should teach people how it works before asking for money.",
-      "limitation": "The data comes from Indonesia only, and the survey measures intent to give, not actual gifts.",
+      "problem": "Waqf collection stays low, and it was unclear whether knowing about waqf makes Muslims give more.",
+      "fix": "Waqf literacy raised attitude, social norms, and past behaviour, and so indirectly raised waqf giving among 642 Indonesian Muslims.",
+      "practicalUseCase": "Teaching people how waqf works should raise donations, so waqf groups should fund literacy programmes first.",
+      "limitation": "The sample covers only Indonesian Muslims, and survey data shows links more than proven cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3267"
     },
     {
@@ -127,10 +77,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Sustainability sukuk are growing, but nobody knew what decides how big each issue is.",
-      "fix": "Across 11,944 sukuk, equity-based contracts gave bigger issues, while paid second party opinions shrank them.",
-      "practicalUseCase": "If second party opinions cost money and shrink issues, issuers should weigh that cost against the benefit.",
-      "limitation": "Growth is concentrated in Indonesia, Malaysia and Saudi Arabia, so results may not fit other countries.",
+      "problem": "Sustainability sukuk are growing fast, but nobody had measured what drives how big each issue is.",
+      "fix": "Across 11,944 sukuk issues, equity-based contracts, USD or Euro currency, and social purposes gave larger issues.",
+      "practicalUseCase": "Issuers who want bigger sustainability sukuk should pick equity-based contracts and skip costly second party opinions.",
+      "limitation": "Growth is mostly in Indonesia, Malaysia, and Saudi Arabia, so results may not fit other Muslim countries.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3341"
     },
     {
@@ -144,11 +94,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear whether online interest in halal products pushes up Islamic financing.",
-      "fix": "In 16 OIC countries, more halal searches raised Islamic financing, mainly through Murabaha and Ijarah.",
-      "practicalUseCase": "If halal search interest leads financing, banks should watch search trends and offer simple Murabaha and Ijarah products.",
-      "limitation": "The study uses search volume as a stand-in for awareness, and the effect on Mudarabah and Musharakah is weak.",
+      "problem": "It was unclear whether people's interest in halal products drives how much Islamic financing banks provide.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more online halal searches raised Islamic financing, mostly through Murabaha and Ijarah.",
+      "practicalUseCase": "Banks should expect halal demand to lift simple contracts like Murabaha and Ijarah, not partnership contracts.",
+      "limitation": "Search volume stands in for awareness, and only 16 countries are covered.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
+    },
+    {
+      "id": "https://openalex.org/W7204848949",
+      "doi": "https://doi.org/10.21098/jimf.v12i3.2582",
+      "title": "Determinants of Financial Inclusion in the OIC and OECD Countries: Are They Different?",
+      "publicationDate": "2026-08-31",
+      "venue": "Journal of Islamic Monetary Economics and Finance",
+      "leadAuthor": "Tengku Roziana et al.",
+      "institution": "International Centre for Education in Islamic Finance",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Muslim-majority countries still leave many people outside formal finance, even as Islamic finance grows.",
+      "fix": "In 35 OIC and OECD countries, income, tertiary education, institution quality, and internet access drove inclusion in OIC countries.",
+      "practicalUseCase": "OIC countries should spend on digital infrastructure and on youth and women, because that is where inclusion lags.",
+      "limitation": "The data runs from 2005 to 2021 and shows links between factors, not proven cause.",
+      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.2582"
     }
   ]
 }
