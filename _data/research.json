@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "papers": [
     {
       "id": "hf:2611.27112",
@@ -11,10 +11,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Teams add a rules file to a repository and treat it as a safety control for coding agents.",
-      "fix": "One 278-word rules file cut pass rates from 98.2 to 90.9 percent, and Codex CLI fell from 99.0 to 67.7.",
-      "practicalUseCase": "A rules file only advises the agent, so put a hard gate in front of anything dangerous.",
-      "limitation": "The author tested four agents on small repositories, and a script error left some boundaries untested.",
+      "problem": "Teams trust a short rules file to control coding agents, but nobody tested it at a hard limit.",
+      "fix": "The rules file cut Codex CLI's hidden-test score from 99.0 to 67.7 percent, while a gate blocked every crossing attempt.",
+      "practicalUseCase": "A rules file only gives advice, so put a gate in front of anything an agent must never do.",
+      "limitation": "One run-script error meant the no-file runs always had a gate, so the file's effect on forbidden requests stays untested.",
       "fullTextUrl": "https://huggingface.co/papers/2611.27112"
     },
     {
@@ -27,10 +27,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Nobody knew when an LLM can write good instructions for itself by studying its own past mistakes.",
-      "fix": "No single method won on every task, and gains fell as the variety of failure types rose (r=-0.5).",
-      "practicalUseCase": "Do not trust auto-written prompts blindly, so test them against a simple chain-of-thought baseline first.",
-      "limitation": "The team tested only 8B-size models, so larger models may behave differently.",
+      "problem": "Tools that let an AI write its own prompt rules from past mistakes had no clear record of success.",
+      "fix": "No method won every task, and gains shrank as the AI's past failures became more varied (r=-0.5).",
+      "practicalUseCase": "Do not expect an AI to write good prompt rules from messy failures, so check each rule by hand.",
+      "limitation": "The tests used only 8B-size models, so larger models may behave differently.",
       "fullTextUrl": "https://huggingface.co/papers/2611.30494"
     },
     {
@@ -43,11 +43,45 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Standard neural network layers ignore the real time gaps between data points, which hurts irregular sensor data.",
-      "fix": "The DAWIN neuron beat Neural CDE on 9 of 11 tasks and cut peak memory up to 97.6% versus Mamba.",
-      "practicalUseCase": "If your data has uneven time gaps, a time-aware layer can beat standard layers and save memory.",
-      "limitation": "The speed and memory gains came from tested setups on NVIDIA B200 GPUs only.",
+      "problem": "Standard neural network layers treat time as just another input, so they struggle with data sampled at uneven intervals.",
+      "fix": "The new layer beat Neural CDE on 9 of 11 tasks, and shuffled gaps raised error 58.2 to 77.4 percent.",
+      "practicalUseCase": "If your data arrives at uneven times, a time-aware layer can beat standard layers, so test one.",
+      "limitation": "The tests covered 11 matched tasks and one GPU type, so wins on other data are not shown.",
       "fullTextUrl": "https://huggingface.co/papers/2611.30025"
+    },
+    {
+      "id": "https://openalex.org/W7204856806",
+      "doi": "https://doi.org/10.21098/jimf.v12i3.3063",
+      "title": "Islamic Social Financial Instruments and Sustainable Community Development: Evidence Synthesis on Community Resilience",
+      "publicationDate": "2026-08-31",
+      "venue": "Journal of Islamic Monetary Economics and Finance",
+      "leadAuthor": "Abdallah Mambo Dallu",
+      "institution": "KCA University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Research on zakat, waqf and sadaqah is scattered, so nobody could see how they help communities recover from hardship.",
+      "fix": "Across 93 studies, zakat gave short-term relief, waqf built long-term assets, and sadaqah gave flexible emergency help.",
+      "practicalUseCase": "When you design giving programs, combine all three tools, since the joint model worked best with strong governance.",
+      "limitation": "This review combines other people's studies, so it shows patterns, not proof that each tool caused the result.",
+      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3063"
+    },
+    {
+      "id": "https://openalex.org/W7204848949",
+      "doi": "https://doi.org/10.21098/jimf.v12i3.2582",
+      "title": "Determinants of Financial Inclusion in the OIC and OECD Countries: Are They Different?",
+      "publicationDate": "2026-08-31",
+      "venue": "Journal of Islamic Monetary Economics and Finance",
+      "leadAuthor": "Tengku Roziana et al.",
+      "institution": "International Centre for Education in Islamic Finance",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Many Muslim-majority countries still leave large groups outside formal finance, even as Islamic finance grew fast.",
+      "fix": "Across 35 countries, income, education, institution quality, internet access, population and age dependency shaped inclusion in OIC countries.",
+      "practicalUseCase": "OIC countries need to invest more in digital systems, young people, women and income to bring people into banking.",
+      "limitation": "The study covers 35 countries, so it shows links between factors and inclusion, not cause.",
+      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.2582"
     },
     {
       "id": "https://openalex.org/W7204818985",
@@ -61,9 +95,9 @@
         "Islamic Studies & Finance"
       ],
       "problem": "Waqf collection stays low, and it was unclear whether knowing about waqf makes Muslims give more.",
-      "fix": "Waqf literacy raised attitude, social norms, and past behaviour, and so indirectly raised waqf giving among 642 Indonesian Muslims.",
-      "practicalUseCase": "Teaching people how waqf works should raise donations, so waqf groups should fund literacy programmes first.",
-      "limitation": "The sample covers only Indonesian Muslims, and survey data shows links more than proven cause.",
+      "fix": "In a survey of 642 Indonesians, waqf literacy raised attitude, social norms, control and past giving, and so waqf intention.",
+      "practicalUseCase": "Teaching people about waqf can lift donations, so waqf bodies should invest in literacy first.",
+      "limitation": "The data are survey answers from Indonesia, so the result may not hold in other countries.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3267"
     },
     {
@@ -77,10 +111,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Sustainability sukuk are growing fast, but nobody had measured what drives how big each issue is.",
-      "fix": "Across 11,944 sukuk issues, equity-based contracts, USD or Euro currency, and social purposes gave larger issues.",
-      "practicalUseCase": "Issuers who want bigger sustainability sukuk should pick equity-based contracts and skip costly second party opinions.",
-      "limitation": "Growth is mostly in Indonesia, Malaysia, and Saudi Arabia, so results may not fit other Muslim countries.",
+      "problem": "Little was known about how sustainability sukuk issuance grew or what makes an issue bigger.",
+      "fix": "Across 11,944 sukuk from 2012 to 2022, sustainability sukuk stayed tiny, and growth centred on Indonesia, Malaysia and Saudi Arabia.",
+      "practicalUseCase": "Issuers who want bigger sustainability sukuk should use equity-based contracts, strong security, major currencies and cheap outside reviews.",
+      "limitation": "The data end in 2022, so newer market changes are not covered.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3341"
     },
     {
@@ -94,28 +128,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear whether people's interest in halal products drives how much Islamic financing banks provide.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more online halal searches raised Islamic financing, mostly through Murabaha and Ijarah.",
-      "practicalUseCase": "Banks should expect halal demand to lift simple contracts like Murabaha and Ijarah, not partnership contracts.",
-      "limitation": "Search volume stands in for awareness, and only 16 countries are covered.",
+      "problem": "It was unclear whether consumer interest in halal products pushes Islamic banks to lend more.",
+      "fix": "In 16 OIC countries, higher halal search interest raised total Islamic financing, mainly through Murabaha and Ijarah.",
+      "practicalUseCase": "Banks can read online search interest as a demand signal, and should design simple Murabaha and Ijarah products first.",
+      "limitation": "The effect on Mudarabah and Musharakah was weak, and search interest only stands in for real awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
-    },
-    {
-      "id": "https://openalex.org/W7204848949",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.2582",
-      "title": "Determinants of Financial Inclusion in the OIC and OECD Countries: Are They Different?",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Tengku Roziana et al.",
-      "institution": "International Centre for Education in Islamic Finance",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Muslim-majority countries still leave many people outside formal finance, even as Islamic finance grows.",
-      "fix": "In 35 OIC and OECD countries, income, tertiary education, institution quality, and internet access drove inclusion in OIC countries.",
-      "practicalUseCase": "OIC countries should spend on digital infrastructure and on youth and women, because that is where inclusion lags.",
-      "limitation": "The data runs from 2005 to 2021 and shows links between factors, not proven cause.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.2582"
     }
   ]
 }
