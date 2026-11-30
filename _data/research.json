@@ -1,121 +1,85 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "papers": [
     {
-      "id": "hf:2611.27112",
-      "doi": "https://arxiv.org/abs/2611.27112",
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "publicationDate": "2026-11-19",
+      "id": "hf:2611.34703",
+      "doi": "https://arxiv.org/abs/2611.34703",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "publicationDate": "2026-11-25",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Sandeep Dhuri",
+      "leadAuthor": "Jiacheng Zhang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Teams trust a short rules file to control coding agents, but nobody tested it at a hard limit.",
-      "fix": "The rules file cut Codex CLI's hidden-test score from 99.0 to 67.7 percent, while a gate blocked every crossing attempt.",
-      "practicalUseCase": "A rules file only gives advice, so put a gate in front of anything an agent must never do.",
-      "limitation": "One run-script error meant the no-file runs always had a gate, so the file's effect on forbidden requests stays untested.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.27112"
+      "problem": "Training one AI agent on many task types at once is unstable and wastes compute.",
+      "fix": "A task-quota scheduler plus smart sample mixing lifted Qwen3.5-27B's score from 43.6 to 54.2, using less compute than single-task training.",
+      "practicalUseCase": "One mixed training run can replace many specialist models, so try mixed-task training before building separate agents.",
+      "limitation": "The excerpt gives no limits; results come from five benchmarks and one model family.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.34703"
     },
     {
-      "id": "hf:2611.30494",
-      "doi": "https://arxiv.org/abs/2611.30494",
-      "title": "Revisiting LLMs as Context Engineers",
-      "publicationDate": "2026-11-22",
+      "id": "hf:2611.25214",
+      "doi": "https://arxiv.org/abs/2611.25214",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "publicationDate": "2026-11-21",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Junrui Zhang et al.",
+      "leadAuthor": "Fangxu Yu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Tools that let an AI write its own prompt rules from past mistakes had no clear record of success.",
-      "fix": "No method won every task, and gains shrank as the AI's past failures became more varied (r=-0.5).",
-      "practicalUseCase": "Do not expect an AI to write good prompt rules from messy failures, so check each rule by hand.",
-      "limitation": "The tests used only 8B-size models, so larger models may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.30494"
+      "problem": "AI research agents make unsupported claims, explore few ideas, and keep beliefs that new evidence contradicts.",
+      "fix": "A scaffold tracking hypotheses, evidence, and beliefs beat baselines on three benchmarks and three models, with fewer unsupported claims.",
+      "practicalUseCase": "Agents that track what they believe and why make fewer false claims, so add belief tracking to any research agent.",
+      "limitation": "The excerpt gives no limits; testing covered three benchmarks and three language models.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.25214"
     },
     {
-      "id": "hf:2611.30025",
-      "doi": "https://arxiv.org/abs/2611.30025",
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "publicationDate": "2026-11-22",
+      "id": "hf:2611.35700",
+      "doi": "https://arxiv.org/abs/2611.35700",
+      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+      "publicationDate": "2026-11-25",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Byunggu Yu et al.",
+      "leadAuthor": "Sicheng Yang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Standard neural network layers treat time as just another input, so they struggle with data sampled at uneven intervals.",
-      "fix": "The new layer beat Neural CDE on 9 of 11 tasks, and shuffled gaps raised error 58.2 to 77.4 percent.",
-      "practicalUseCase": "If your data arrives at uneven times, a time-aware layer can beat standard layers, so test one.",
-      "limitation": "The tests covered 11 matched tasks and one GPU type, so wins on other data are not shown.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.30025"
+      "problem": "Blurry RAW camera photos are hard to fix because training pairs lack variety in scenes, motion, and cameras.",
+      "fix": "RawMoment trained only on synthetic pairs and improved perceptual quality by 33.2 percent on average over the strongest competitor.",
+      "practicalUseCase": "One model can sharpen blur across cameras without per-camera tuning, so synthetic data can replace costly real captures.",
+      "limitation": "The excerpt gives no limits; the score measures perceived quality, not exact pixel accuracy.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.35700"
     },
     {
-      "id": "https://openalex.org/W7204856806",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.3063",
-      "title": "Islamic Social Financial Instruments and Sustainable Community Development: Evidence Synthesis on Community Resilience",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Abdallah Mambo Dallu",
-      "institution": "KCA University",
+      "id": "hf:2611.35430",
+      "doi": "https://arxiv.org/abs/2611.35430",
+      "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+      "publicationDate": "2026-11-25",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Samuel Teodoro et al.",
       "topics": [
-        "Islamic Studies & Finance"
+        "Tech"
       ],
-      "problem": "Research on zakat, waqf and sadaqah is scattered, so nobody could see how they help communities recover from hardship.",
-      "fix": "Across 93 studies, zakat gave short-term relief, waqf built long-term assets, and sadaqah gave flexible emergency help.",
-      "practicalUseCase": "When you design giving programs, combine all three tools, since the joint model worked best with strong governance.",
-      "limitation": "This review combines other people's studies, so it shows patterns, not proof that each tool caused the result.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3063"
+      "problem": "Video editors drop or mix up instructions when a user asks for several edits with reference images at once.",
+      "fix": "Without any training, TACO-Zero raised landed edits from 24.51 to 37.20 percent on Kiwi-Edit and 54.11 to 57.37 on JoyAI-Video-Edit.",
+      "practicalUseCase": "You can combine many edits using an existing editor without retraining, but expect gains to vary by editor.",
+      "limitation": "Gains differ by editor, and the test set has only 500 records.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.35430"
     },
     {
-      "id": "https://openalex.org/W7204848949",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.2582",
-      "title": "Determinants of Financial Inclusion in the OIC and OECD Countries: Are They Different?",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Tengku Roziana et al.",
-      "institution": "International Centre for Education in Islamic Finance",
+      "id": "hf:2611.32172",
+      "doi": "https://arxiv.org/abs/2611.32172",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "publicationDate": "2026-11-23",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Ming Ma et al.",
       "topics": [
-        "Islamic Studies & Finance"
+        "Tech"
       ],
-      "problem": "Many Muslim-majority countries still leave large groups outside formal finance, even as Islamic finance grew fast.",
-      "fix": "Across 35 countries, income, education, institution quality, internet access, population and age dependency shaped inclusion in OIC countries.",
-      "practicalUseCase": "OIC countries need to invest more in digital systems, young people, women and income to bring people into banking.",
-      "limitation": "The study covers 35 countries, so it shows links between factors and inclusion, not cause.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.2582"
-    },
-    {
-      "id": "https://openalex.org/W7204818985",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.3267",
-      "title": "Examining the Impact of Waqf Literacy on Waqf Behaviour",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Nashr Akbar et al.",
-      "institution": "International Islamic University Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Waqf collection stays low, and it was unclear whether knowing about waqf makes Muslims give more.",
-      "fix": "In a survey of 642 Indonesians, waqf literacy raised attitude, social norms, control and past giving, and so waqf intention.",
-      "practicalUseCase": "Teaching people about waqf can lift donations, so waqf bodies should invest in literacy first.",
-      "limitation": "The data are survey answers from Indonesia, so the result may not hold in other countries.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3267"
-    },
-    {
-      "id": "https://openalex.org/W7204756985",
-      "doi": "https://doi.org/10.21098/jimf.v12i3.3341",
-      "title": "Trends and Determinants of Sustainability Sukuk Issuance: Evidence from Global Markets",
-      "publicationDate": "2026-08-31",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Nazrul Hazizi Noordin",
-      "institution": "International Islamic University Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Little was known about how sustainability sukuk issuance grew or what makes an issue bigger.",
-      "fix": "Across 11,944 sukuk from 2012 to 2022, sustainability sukuk stayed tiny, and growth centred on Indonesia, Malaysia and Saudi Arabia.",
-      "practicalUseCase": "Issuers who want bigger sustainability sukuk should use equity-based contracts, strong security, major currencies and cheap outside reviews.",
-      "limitation": "The data end in 2022, so newer market changes are not covered.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i3.3341"
+      "problem": "Colorists lose the camera's Log curve when file metadata vanishes, and a wrong guess shifts all tones and colors.",
+      "fix": "Across 11 AI models, accuracy on real footage barely beat always guessing the most common curve.",
+      "practicalUseCase": "Do not trust AI to name a Log curve from pixels, so keep the metadata.",
+      "limitation": "The excerpt gives no limits; it tests one task, Log curve identification, on one studio's footage.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.32172"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -128,11 +92,62 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear whether consumer interest in halal products pushes Islamic banks to lend more.",
-      "fix": "In 16 OIC countries, higher halal search interest raised total Islamic financing, mainly through Murabaha and Ijarah.",
-      "practicalUseCase": "Banks can read online search interest as a demand signal, and should design simple Murabaha and Ijarah products first.",
-      "limitation": "The effect on Mudarabah and Musharakah was weak, and search interest only stands in for real awareness.",
+      "problem": "Nobody knew if more consumer interest in halal products drives more Islamic financing.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more halal search interest raised Islamic financing, mainly through Murabaha and Ijarah.",
+      "practicalUseCase": "Online search interest can signal demand for simple Islamic contracts, so banks can use it to plan those products.",
+      "limitation": "The effect on Mudarabah and Musharakah is weak, and search interest is only a proxy for awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
+    },
+    {
+      "id": "https://openalex.org/W7236250750",
+      "doi": "https://doi.org/10.21098/jimf.v12i4.2644",
+      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari’ah-Compliant Financial Solutions for Somali Enterprises",
+      "publicationDate": "2026-11-18",
+      "venue": "Journal of Islamic Monetary Economics and Finance",
+      "leadAuthor": "Ali Yassin Sheikh Ali et al.",
+      "institution": "SIMAD University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "It was unclear which parts of Shari'ah-compliant banking access help small businesses in Baidoa, Somalia.",
+      "fix": "Affordability and ease of access drove business performance most, general access helped modestly, and awareness alone had limited direct effect.",
+      "practicalUseCase": "Cheaper, easier Shari'ah-compliant services help small businesses more than awareness campaigns, so banks should cut cost and simplify service first.",
+      "limitation": "The survey covers one city, Baidoa, so results may not hold elsewhere.",
+      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
+    },
+    {
+      "id": "https://openalex.org/W7213873170",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1064",
+      "title": "Sharīʿah Compliance in Malaysia’s Digital Payment Systems: Evidence from Expert Interviews",
+      "publicationDate": "2026-09-22",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Wan Anis Wan Mohd Assrudin et al.",
+      "institution": "Universiti Utara Malaysia",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Malaysia has rules for digital payments, but experts still doubt how well providers follow Shari'ah in practice.",
+      "fix": "Ten Shari'ah experts worried most about non-bank payment providers, whose governance may be weaker, and also raised data safety concerns.",
+      "practicalUseCase": "Check a payment provider's Shari'ah governance yourself, especially non-bank apps, because rules alone do not prove compliance.",
+      "limitation": "It covers only Malaysia and ten interviews, so it shows expert opinion, not measured compliance.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
+    },
+    {
+      "id": "https://openalex.org/W7213880368",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1406",
+      "title": "Interest Prohibitions and Contract Design in Medieval Christianity and Islam",
+      "publicationDate": "2026-09-22",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "İbrahim Halil Sugözü et al.",
+      "institution": "Şırnak University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Medieval lenders in Europe and Islamic lands both faced interest bans, but few studies compared their workarounds.",
+      "fix": "European lenders hid returns inside indirect instruments, while Islamic contracts placed returns in trade and partnership with clear risk sharing.",
+      "practicalUseCase": "Compliance depends on contract form and who carries downside risk, so check documents, ownership transfer, and risk.",
+      "limitation": "It relies on doctrinal and secondary sources, with no new archives and no estimate of how common each method was.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
 }
