@@ -1,85 +1,53 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "papers": [
     {
-      "id": "hf:2611.34703",
-      "doi": "https://arxiv.org/abs/2611.34703",
-      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-      "publicationDate": "2026-11-25",
+      "id": "hf:2611.39968",
+      "doi": "https://arxiv.org/abs/2611.39968",
+      "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
+      "publicationDate": "2026-11-28",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jiacheng Zhang et al.",
+      "leadAuthor": "Tanmay Sah et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Training one AI agent on many task types at once is unstable and wastes compute.",
-      "fix": "A task-quota scheduler plus smart sample mixing lifted Qwen3.5-27B's score from 43.6 to 54.2, using less compute than single-task training.",
-      "practicalUseCase": "One mixed training run can replace many specialist models, so try mixed-task training before building separate agents.",
-      "limitation": "The excerpt gives no limits; results come from five benchmarks and one model family.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.34703"
+      "problem": "Self-improving AI agent loops often look good in tests but fail on new tasks and overspend tokens.",
+      "fix": "Tuning the reasoning effort of expensive routers cut budget violations from 38 of 72 to 2 of 72.",
+      "practicalUseCase": "Cheap effort routers beat prompt tweaks, so measure token use first and fix costly routers instead of discarding them.",
+      "limitation": "Results come from one benchmark, tau-bench, and six seeds of one model family.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.39968"
     },
     {
-      "id": "hf:2611.25214",
-      "doi": "https://arxiv.org/abs/2611.25214",
-      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
-      "publicationDate": "2026-11-21",
+      "id": "hf:2611.37211",
+      "doi": "https://arxiv.org/abs/2611.37211",
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "publicationDate": "2026-11-26",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Fangxu Yu et al.",
+      "leadAuthor": "Christian Bianchi et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "AI research agents make unsupported claims, explore few ideas, and keep beliefs that new evidence contradicts.",
-      "fix": "A scaffold tracking hypotheses, evidence, and beliefs beat baselines on three benchmarks and three models, with fewer unsupported claims.",
-      "practicalUseCase": "Agents that track what they believe and why make fewer false claims, so add belief tracking to any research agent.",
-      "limitation": "The excerpt gives no limits; testing covered three benchmarks and three language models.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.25214"
+      "problem": "Robot policies struggle to learn new long tasks that chain several skills in a new order.",
+      "fix": "SPELL builds skill adapters on the fly and beats single-policy and non-compositional baselines on held-out task chains.",
+      "practicalUseCase": "Robot teams can reuse trained skills for new task chains, so store skills as small adapters.",
+      "limitation": "The paper gives no numbers here, and tests cover two benchmarks, one simulator, and one real robot arm.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.37211"
     },
     {
-      "id": "hf:2611.35700",
-      "doi": "https://arxiv.org/abs/2611.35700",
-      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
-      "publicationDate": "2026-11-25",
+      "id": "hf:2611.40240",
+      "doi": "https://arxiv.org/abs/2611.40240",
+      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
+      "publicationDate": "2026-11-29",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Sicheng Yang et al.",
+      "leadAuthor": "Umberto Tomasini et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Blurry RAW camera photos are hard to fix because training pairs lack variety in scenes, motion, and cameras.",
-      "fix": "RawMoment trained only on synthetic pairs and improved perceptual quality by 33.2 percent on average over the strongest competitor.",
-      "practicalUseCase": "One model can sharpen blur across cameras without per-camera tuning, so synthetic data can replace costly real captures.",
-      "limitation": "The excerpt gives no limits; the score measures perceived quality, not exact pixel accuracy.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.35700"
-    },
-    {
-      "id": "hf:2611.35430",
-      "doi": "https://arxiv.org/abs/2611.35430",
-      "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
-      "publicationDate": "2026-11-25",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Samuel Teodoro et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Video editors drop or mix up instructions when a user asks for several edits with reference images at once.",
-      "fix": "Without any training, TACO-Zero raised landed edits from 24.51 to 37.20 percent on Kiwi-Edit and 54.11 to 57.37 on JoyAI-Video-Edit.",
-      "practicalUseCase": "You can combine many edits using an existing editor without retraining, but expect gains to vary by editor.",
-      "limitation": "Gains differ by editor, and the test set has only 500 records.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.35430"
-    },
-    {
-      "id": "hf:2611.32172",
-      "doi": "https://arxiv.org/abs/2611.32172",
-      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
-      "publicationDate": "2026-11-23",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Ming Ma et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Colorists lose the camera's Log curve when file metadata vanishes, and a wrong guess shifts all tones and colors.",
-      "fix": "Across 11 AI models, accuracy on real footage barely beat always guessing the most common curve.",
-      "practicalUseCase": "Do not trust AI to name a Log curve from pixels, so keep the metadata.",
-      "limitation": "The excerpt gives no limits; it tests one task, Log curve identification, on one studio's footage.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.32172"
+      "problem": "No small open model searched images, video, and long multilingual text well while also classifying them well.",
+      "fix": "Clipstral, a 1.2B open model, ranked first at retrieval across 37 benchmarks and second at classification.",
+      "practicalUseCase": "You can run one small open model for media search, so test it before paying for bigger ones.",
+      "limitation": "Every tested model scored within 10 points of chance on small details in full high-resolution images.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.40240"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -92,10 +60,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew if more consumer interest in halal products drives more Islamic financing.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more halal search interest raised Islamic financing, mainly through Murabaha and Ijarah.",
-      "practicalUseCase": "Online search interest can signal demand for simple Islamic contracts, so banks can use it to plan those products.",
-      "limitation": "The effect on Mudarabah and Musharakah is weak, and search interest is only a proxy for awareness.",
+      "problem": "Nobody knew whether online interest in halal products pushes banks to lend more Islamic finance.",
+      "fix": "Higher halal search interest raised total Islamic financing across 16 OIC countries, mainly through Murabaha and Ijarah contracts.",
+      "practicalUseCase": "Consumer demand leads Islamic financing, so banks should watch halal search trends and push simple contracts first.",
+      "limitation": "Search intensity only proxies awareness, and the effect on Mudarabah and Musharakah stayed weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -109,10 +77,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear which parts of Shari'ah-compliant banking access help small businesses in Baidoa, Somalia.",
-      "fix": "Affordability and ease of access drove business performance most, general access helped modestly, and awareness alone had limited direct effect.",
-      "practicalUseCase": "Cheaper, easier Shari'ah-compliant services help small businesses more than awareness campaigns, so banks should cut cost and simplify service first.",
-      "limitation": "The survey covers one city, Baidoa, so results may not hold elsewhere.",
+      "problem": "Somali small businesses lacked proof of which parts of Islamic banking access actually raise their performance.",
+      "fix": "Affordability and ease of access drove SME performance most, while awareness had little direct effect.",
+      "practicalUseCase": "Cheap and easy services beat awareness campaigns, so banks and regulators should cut costs and simplify service.",
+      "limitation": "A single-time survey of business owners in Baidoa, Somalia limits how far the result applies.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -126,10 +94,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, but experts still doubt how well providers follow Shari'ah in practice.",
-      "fix": "Ten Shari'ah experts worried most about non-bank payment providers, whose governance may be weaker, and also raised data safety concerns.",
-      "practicalUseCase": "Check a payment provider's Shari'ah governance yourself, especially non-bank apps, because rules alone do not prove compliance.",
-      "limitation": "It covers only Malaysia and ten interviews, so it shows expert opinion, not measured compliance.",
+      "problem": "Malaysia has rules for digital payments, yet experts doubt that non-bank payment providers really follow Sharia.",
+      "fix": "Ten Sharia experts flagged weak governance, data risks, low consumer awareness, and unclear Sharia use in payment apps.",
+      "practicalUseCase": "Check a payment app's Sharia governance yourself, because rules alone do not prove compliance.",
+      "limitation": "The study covers only Malaysia and ten expert interviews, with no regulators, providers, or consumers.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     },
     {
@@ -143,10 +111,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Medieval lenders in Europe and Islamic lands both faced interest bans, but few studies compared their workarounds.",
-      "fix": "European lenders hid returns inside indirect instruments, while Islamic contracts placed returns in trade and partnership with clear risk sharing.",
-      "practicalUseCase": "Compliance depends on contract form and who carries downside risk, so check documents, ownership transfer, and risk.",
-      "limitation": "It relies on doctrinal and secondary sources, with no new archives and no estimate of how common each method was.",
+      "problem": "People disagree on how medieval lenders in Europe and Islamic lands worked around interest bans.",
+      "fix": "European lenders hid return inside exchange or compensation, while Islamic contracts tied return to trade, assets, and shared risk.",
+      "practicalUseCase": "Contract form decides whether a deal is compliant, so check asset ownership and risk sharing, not just labels.",
+      "limitation": "It reviews doctrine and secondary sources only, with no new archive data or prevalence estimates.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
