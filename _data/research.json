@@ -1,53 +1,69 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "papers": [
     {
-      "id": "hf:2611.39968",
-      "doi": "https://arxiv.org/abs/2611.39968",
-      "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
-      "publicationDate": "2026-11-28",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Tanmay Sah et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Self-improving AI agent loops often look good in tests but fail on new tasks and overspend tokens.",
-      "fix": "Tuning the reasoning effort of expensive routers cut budget violations from 38 of 72 to 2 of 72.",
-      "practicalUseCase": "Cheap effort routers beat prompt tweaks, so measure token use first and fix costly routers instead of discarding them.",
-      "limitation": "Results come from one benchmark, tau-bench, and six seeds of one model family.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.39968"
-    },
-    {
-      "id": "hf:2611.37211",
-      "doi": "https://arxiv.org/abs/2611.37211",
-      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
-      "publicationDate": "2026-11-26",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Christian Bianchi et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Robot policies struggle to learn new long tasks that chain several skills in a new order.",
-      "fix": "SPELL builds skill adapters on the fly and beats single-policy and non-compositional baselines on held-out task chains.",
-      "practicalUseCase": "Robot teams can reuse trained skills for new task chains, so store skills as small adapters.",
-      "limitation": "The paper gives no numbers here, and tests cover two benchmarks, one simulator, and one real robot arm.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.37211"
-    },
-    {
-      "id": "hf:2611.40240",
-      "doi": "https://arxiv.org/abs/2611.40240",
-      "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
+      "id": "hf:2612.00565",
+      "doi": "https://arxiv.org/abs/2612.00565",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
       "publicationDate": "2026-11-29",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Umberto Tomasini et al.",
+      "leadAuthor": "Vikash Singh et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "No small open model searched images, video, and long multilingual text well while also classifying them well.",
-      "fix": "Clipstral, a 1.2B open model, ranked first at retrieval across 37 benchmarks and second at classification.",
-      "practicalUseCase": "You can run one small open model for media search, so test it before paying for bigger ones.",
-      "limitation": "Every tested model scored within 10 points of chance on small details in full high-resolution images.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.40240"
+      "problem": "AI agents can follow every rule and still charge a customer twice after a payment times out.",
+      "fix": "Checking whole recovery plans removed all 56 duplicate-write harms and raised safe completion from 72.8% to 80.7%.",
+      "practicalUseCase": "Single-call approval misses harm that builds across steps, so review the full recovery plan before an agent retries a payment.",
+      "limitation": "The test used 600 telecom episodes with ambiguous timeouts, so other domains may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.00565"
+    },
+    {
+      "id": "hf:2612.01514",
+      "doi": "https://arxiv.org/abs/2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "publicationDate": "2026-11-30",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "George Kaissis et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Top AI models solve tasks alone but work badly in teams because they tell partners too little.",
+      "fix": "When a model hid its private rules, partner takeovers fell from 100.0% to 45.6% while task scores stayed high.",
+      "practicalUseCase": "Task scores hide poor teamwork, so test handoffs between agents and make each agent share its key rules.",
+      "limitation": "The tests used seven models on four engineering tasks, so results may not cover other work.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.01514"
+    },
+    {
+      "id": "hf:2611.39870",
+      "doi": "https://arxiv.org/abs/2611.39870",
+      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+      "publicationDate": "2026-11-28",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Changsheng Zhao et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Small on-device language models have no clear training recipe for acting as agents within tight memory limits.",
+      "fix": "A 2.5B model trained on 1.2T tokens beat all tested models up to 7.3B, leading SWE-Bench Verified by 15.3 points.",
+      "practicalUseCase": "Agent skill comes mostly from pre-training data, so choose the data mix first; fine-tuning only sharpens it.",
+      "limitation": "The paper tests only models up to 7.3B parameters, so larger models may rank differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.39870"
+    },
+    {
+      "id": "hf:2611.40556",
+      "doi": "https://arxiv.org/abs/2611.40556",
+      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "publicationDate": "2026-11-30",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Jiayi Xu et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Driving simulators that make new camera views are slow, and their images drift over long videos.",
+      "fix": "DriveRender makes consistent new-trajectory views in only 1 to 4 denoising steps, guided by point-cloud geometry.",
+      "practicalUseCase": "Fewer steps make driving simulation data cheaper to generate, so teams can produce more test scenes for the same compute.",
+      "limitation": "The source gives no exact quality scores, so the quality claim is unmeasured here.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.40556"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -60,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether online interest in halal products pushes banks to lend more Islamic finance.",
-      "fix": "Higher halal search interest raised total Islamic financing across 16 OIC countries, mainly through Murabaha and Ijarah contracts.",
-      "practicalUseCase": "Consumer demand leads Islamic financing, so banks should watch halal search trends and push simple contracts first.",
-      "limitation": "Search intensity only proxies awareness, and the effect on Mudarabah and Musharakah stayed weak.",
+      "problem": "Banks lacked evidence on whether consumer interest in halal products drives Islamic financing volume.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches raised Islamic financing, mainly through Murabaha and Ijarah.",
+      "practicalUseCase": "Consumer demand pulls Islamic finance, so banks should offer simple products like Murabaha and Ijarah where halal interest rises.",
+      "limitation": "Online search is only a proxy for awareness, and the effect on Mudarabah and Musharakah is weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -77,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses lacked proof of which parts of Islamic banking access actually raise their performance.",
-      "fix": "Affordability and ease of access drove SME performance most, while awareness had little direct effect.",
-      "practicalUseCase": "Cheap and easy services beat awareness campaigns, so banks and regulators should cut costs and simplify service.",
-      "limitation": "A single-time survey of business owners in Baidoa, Somalia limits how far the result applies.",
+      "problem": "Nobody knew which access factors to Islamic banking help small business performance in Somalia.",
+      "fix": "Affordability and ease of access drive business performance most, general access helps modestly, and awareness has little direct effect.",
+      "practicalUseCase": "Cheaper and simpler services help small firms more than awareness campaigns, so banks should cut costs and streamline service.",
+      "limitation": "The survey covers only Baidoa, Somalia, at one point in time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -94,28 +110,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, yet experts doubt that non-bank payment providers really follow Sharia.",
-      "fix": "Ten Sharia experts flagged weak governance, data risks, low consumer awareness, and unclear Sharia use in payment apps.",
-      "practicalUseCase": "Check a payment app's Sharia governance yourself, because rules alone do not prove compliance.",
-      "limitation": "The study covers only Malaysia and ten expert interviews, with no regulators, providers, or consumers.",
+      "problem": "Malaysia has rules for digital payments, yet experts still doubt that providers follow Shariah in practice.",
+      "fix": "Ten Shariah experts said doubts are strongest at non-bank payment providers, whose governance is less established.",
+      "practicalUseCase": "Rules alone do not prove compliance, so choose providers with clear Shariah monitoring and ask how they check it.",
+      "limitation": "The study interviewed only ten experts in Malaysia, so it cannot speak for consumers or other countries.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
-    },
-    {
-      "id": "https://openalex.org/W7213880368",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1406",
-      "title": "Interest Prohibitions and Contract Design in Medieval Christianity and Islam",
-      "publicationDate": "2026-09-22",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "İbrahim Halil Sugözü et al.",
-      "institution": "Şırnak University",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "People disagree on how medieval lenders in Europe and Islamic lands worked around interest bans.",
-      "fix": "European lenders hid return inside exchange or compensation, while Islamic contracts tied return to trade, assets, and shared risk.",
-      "practicalUseCase": "Contract form decides whether a deal is compliant, so check asset ownership and risk sharing, not just labels.",
-      "limitation": "It reviews doctrine and secondary sources only, with no new archive data or prevalence estimates.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
 }
