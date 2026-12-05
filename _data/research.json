@@ -1,69 +1,69 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-05",
   "papers": [
     {
-      "id": "hf:2612.00565",
-      "doi": "https://arxiv.org/abs/2612.00565",
-      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
-      "publicationDate": "2026-11-29",
+      "id": "hf:2612.04936",
+      "doi": "https://arxiv.org/abs/2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "publicationDate": "2026-12-02",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Vikash Singh et al.",
+      "leadAuthor": "Xiaohe Bo et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "AI agents can follow every rule and still charge a customer twice after a payment times out.",
-      "fix": "Checking whole recovery plans removed all 56 duplicate-write harms and raised safe completion from 72.8% to 80.7%.",
-      "practicalUseCase": "Single-call approval misses harm that builds across steps, so review the full recovery plan before an agent retries a payment.",
-      "limitation": "The test used 600 telecom episodes with ambiguous timeouts, so other domains may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.00565"
+      "problem": "AI research agents get stuck on one idea, invent unchecked results, and give people no easy way to steer them.",
+      "fix": "Copanion keeps evidence trails and takes human steering; it scored 7.0% higher on paper reviews than the best baseline.",
+      "practicalUseCase": "You can check an AI agent's claims faster and correct it early; build agents that log evidence and accept steering.",
+      "limitation": "The paper reports gains against selected baselines and tasks, so results may differ on your own research work.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.04936"
     },
     {
-      "id": "hf:2612.01514",
-      "doi": "https://arxiv.org/abs/2612.01514",
-      "title": "Mighty Models, Terrible Teammates",
+      "id": "hf:2610.10703",
+      "doi": "https://arxiv.org/abs/2610.10703",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "publicationDate": "2026-11-20",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Tao Liu et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Glare from eyeglasses ruins photos and video calls, and old test sets cover too few kinds of glare.",
+      "fix": "OcuFlow removes glare around the eyes and won 67.32% of votes in a blind user study.",
+      "practicalUseCase": "Video calls and selfies can look clean with glasses on; test any fix on real glare.",
+      "limitation": "The authors built most test pairs synthetically, and the code and data were only promised for release.",
+      "fullTextUrl": "https://huggingface.co/papers/2610.10703"
+    },
+    {
+      "id": "hf:2612.02599",
+      "doi": "https://arxiv.org/abs/2612.02599",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
       "publicationDate": "2026-11-30",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "George Kaissis et al.",
+      "leadAuthor": "Nicolás Ugrinovic et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Top AI models solve tasks alone but work badly in teams because they tell partners too little.",
-      "fix": "When a model hid its private rules, partner takeovers fell from 100.0% to 45.6% while task scores stayed high.",
-      "practicalUseCase": "Task scores hide poor teamwork, so test handoffs between agents and make each agent share its key rules.",
-      "limitation": "The tests used seven models on four engineering tasks, so results may not cover other work.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.01514"
+      "problem": "Driving-scene 3D models miss the unseen sides of buildings and cars, and they merge objects together.",
+      "fix": "ARC3D lets an AI agent build, check, and fix each object, so scenes come out more complete.",
+      "practicalUseCase": "Simulators can get full 3D scenes from driving footage; add automatic checks so the agent fixes its own errors.",
+      "limitation": "It tests only on driving datasets, using building layouts taken from open maps as the answer key.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.02599"
     },
     {
-      "id": "hf:2611.39870",
-      "doi": "https://arxiv.org/abs/2611.39870",
-      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
-      "publicationDate": "2026-11-28",
+      "id": "hf:2612.06207",
+      "doi": "https://arxiv.org/abs/2612.06207",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "publicationDate": "2026-12-02",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Changsheng Zhao et al.",
+      "leadAuthor": "Jian Zhang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Small on-device language models have no clear training recipe for acting as agents within tight memory limits.",
-      "fix": "A 2.5B model trained on 1.2T tokens beat all tested models up to 7.3B, leading SWE-Bench Verified by 15.3 points.",
-      "practicalUseCase": "Agent skill comes mostly from pre-training data, so choose the data mix first; fine-tuning only sharpens it.",
-      "limitation": "The paper tests only models up to 7.3B parameters, so larger models may rank differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.39870"
-    },
-    {
-      "id": "hf:2611.40556",
-      "doi": "https://arxiv.org/abs/2611.40556",
-      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-      "publicationDate": "2026-11-30",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jiayi Xu et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Driving simulators that make new camera views are slow, and their images drift over long videos.",
-      "fix": "DriveRender makes consistent new-trajectory views in only 1 to 4 denoising steps, guided by point-cloud geometry.",
-      "practicalUseCase": "Fewer steps make driving simulation data cheaper to generate, so teams can produce more test scenes for the same compute.",
-      "limitation": "The source gives no exact quality scores, so the quality claim is unmeasured here.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.40556"
+      "problem": "Video models can already copy content between camera views but cannot control the camera precisely.",
+      "fix": "ViewNeXt trains only camera control on a frozen video model and wins on image quality in 650 GPU hours.",
+      "practicalUseCase": "You can add camera control to existing video AI cheaply; freeze the strong parts and train only what is missing.",
+      "limitation": "The excerpt names no scores, so check the benchmarks before trusting the quality claim.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.06207"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks lacked evidence on whether consumer interest in halal products drives Islamic financing volume.",
-      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches raised Islamic financing, mainly through Murabaha and Ijarah.",
-      "practicalUseCase": "Consumer demand pulls Islamic finance, so banks should offer simple products like Murabaha and Ijarah where halal interest rises.",
-      "limitation": "Online search is only a proxy for awareness, and the effect on Mudarabah and Musharakah is weak.",
+      "problem": "Nobody knew whether consumer interest in halal products actually pushes Islamic banks to lend more.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more halal search interest raised Islamic financing, mainly Murabaha and Ijarah.",
+      "practicalUseCase": "Demand follows awareness, so banks should lead with simple products like Murabaha and Ijarah; Mudarabah and Musharakah respond weakly.",
+      "limitation": "Search volume only stands in for awareness, and the data cover just 16 countries over ten years.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew which access factors to Islamic banking help small business performance in Somalia.",
-      "fix": "Affordability and ease of access drive business performance most, general access helps modestly, and awareness has little direct effect.",
-      "practicalUseCase": "Cheaper and simpler services help small firms more than awareness campaigns, so banks should cut costs and streamline service.",
-      "limitation": "The survey covers only Baidoa, Somalia, at one point in time, so it shows links, not cause.",
+      "problem": "It was unclear which part of Islamic banking access helps small businesses in Baidoa, Somalia most.",
+      "fix": "Affordability and ease of access drive business performance most; awareness of Shari'ah-compliant products has limited direct effect.",
+      "practicalUseCase": "Cheaper, easier banking helps small firms more than awareness campaigns, so banks should cut costs and simplify service.",
+      "limitation": "A one-time survey of business owners in one city shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,10 +110,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, yet experts still doubt that providers follow Shariah in practice.",
-      "fix": "Ten Shariah experts said doubts are strongest at non-bank payment providers, whose governance is less established.",
-      "practicalUseCase": "Rules alone do not prove compliance, so choose providers with clear Shariah monitoring and ask how they check it.",
-      "limitation": "The study interviewed only ten experts in Malaysia, so it cannot speak for consumers or other countries.",
+      "problem": "Malaysia has rules for digital payments, yet Shari'ah compliance in daily practice remains unclear.",
+      "fix": "Ten Shari'ah experts still doubt real compliance, especially at non-bank providers with weaker governance.",
+      "practicalUseCase": "Do not assume a non-bank e-wallet follows Shari'ah; regulators and providers need clearer monitoring.",
+      "limitation": "Only ten Malaysian experts were interviewed, so regulators, providers, developers, and consumers are not heard.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
