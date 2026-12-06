@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "papers": [
     {
       "id": "hf:2612.04936",
@@ -11,43 +11,11 @@
       "topics": [
         "Tech"
       ],
-      "problem": "AI research agents get stuck on one idea, invent unchecked results, and give people no easy way to steer them.",
-      "fix": "Copanion keeps evidence trails and takes human steering; it scored 7.0% higher on paper reviews than the best baseline.",
-      "practicalUseCase": "You can check an AI agent's claims faster and correct it early; build agents that log evidence and accept steering.",
-      "limitation": "The paper reports gains against selected baselines and tasks, so results may differ on your own research work.",
+      "problem": "AI research agents get stuck in small ideas, invent unchecked results, and give humans no clear way to steer.",
+      "fix": "Copanion adds human steering and evidence checks, and scores 7.0% higher on paper reviews than the best baseline.",
+      "practicalUseCase": "If you let an AI agent do research, make it show its evidence and let you step in.",
+      "limitation": "The results come from open research, ML engineering, and post-training tasks, not every kind of research.",
       "fullTextUrl": "https://huggingface.co/papers/2612.04936"
-    },
-    {
-      "id": "hf:2610.10703",
-      "doi": "https://arxiv.org/abs/2610.10703",
-      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-      "publicationDate": "2026-11-20",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Tao Liu et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Glare from eyeglasses ruins photos and video calls, and old test sets cover too few kinds of glare.",
-      "fix": "OcuFlow removes glare around the eyes and won 67.32% of votes in a blind user study.",
-      "practicalUseCase": "Video calls and selfies can look clean with glasses on; test any fix on real glare.",
-      "limitation": "The authors built most test pairs synthetically, and the code and data were only promised for release.",
-      "fullTextUrl": "https://huggingface.co/papers/2610.10703"
-    },
-    {
-      "id": "hf:2612.02599",
-      "doi": "https://arxiv.org/abs/2612.02599",
-      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "publicationDate": "2026-11-30",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Nicolás Ugrinovic et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Driving-scene 3D models miss the unseen sides of buildings and cars, and they merge objects together.",
-      "fix": "ARC3D lets an AI agent build, check, and fix each object, so scenes come out more complete.",
-      "practicalUseCase": "Simulators can get full 3D scenes from driving footage; add automatic checks so the agent fixes its own errors.",
-      "limitation": "It tests only on driving datasets, using building layouts taken from open maps as the answer key.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.02599"
     },
     {
       "id": "hf:2612.06207",
@@ -59,11 +27,59 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Video models can already copy content between camera views but cannot control the camera precisely.",
-      "fix": "ViewNeXt trains only camera control on a frozen video model and wins on image quality in 650 GPU hours.",
-      "practicalUseCase": "You can add camera control to existing video AI cheaply; freeze the strong parts and train only what is missing.",
-      "limitation": "The excerpt names no scores, so check the benchmarks before trusting the quality claim.",
+      "problem": "Video AI models that make new camera views either need 3D data or change the model too much.",
+      "fix": "ViewNeXt trains only camera control on a frozen model, steers cameras more accurately, and needs just 650 GPU hours.",
+      "practicalUseCase": "If a model already does most of the job, train only the missing part and save compute.",
+      "limitation": "The excerpt gives no limits, so check the full paper before relying on the benchmark claims.",
       "fullTextUrl": "https://huggingface.co/papers/2612.06207"
+    },
+    {
+      "id": "hf:2612.02599",
+      "doi": "https://arxiv.org/abs/2612.02599",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "publicationDate": "2026-11-30",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Nicolás Ugrinovic et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Building a full 3D driving scene from video and LiDAR leaves out roofs, rears, and other hidden parts.",
+      "fix": "ARC3D lets an AI agent build, check, and fix each object, and it recovers more complete geometry than existing methods.",
+      "practicalUseCase": "If an AI agent checks its own work with fixed rules, it makes fewer physical mistakes like floating cars.",
+      "limitation": "The tests use driving data sets, with building layouts added from open map data.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.02599"
+    },
+    {
+      "id": "hf:2610.10703",
+      "doi": "https://arxiv.org/abs/2610.10703",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "publicationDate": "2026-11-20",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Tao Liu et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Photos and video calls show glare on eyeglasses, and existing data sets cover too few reflection types.",
+      "fix": "OcuFlow removes eyeglass glare in one step, and 67.32% of blind user votes chose it, 6.2 times the next best.",
+      "practicalUseCase": "If you build face apps, targeted glare removal near the eyes gives cleaner video calls and photos.",
+      "limitation": "The excerpt gives no limits, and the user study result comes from the authors' own test.",
+      "fullTextUrl": "https://huggingface.co/papers/2610.10703"
+    },
+    {
+      "id": "hf:2612.06280",
+      "doi": "https://arxiv.org/abs/2612.06280",
+      "title": "IPE: Inverse Physics Engine for Video",
+      "publicationDate": "2026-12-02",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Nuo Chen et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Static video frames only bound physical properties like mass or friction, so exact values stay unknown.",
+      "fix": "IPE reads physical property maps straight from real videos, and it beats the strongest closed-source baseline on most benchmarks.",
+      "practicalUseCase": "If a model can read physics from video, robots and simulators can skip per-scene fitting.",
+      "limitation": "The excerpt gives no numbers or limits, so the size of the win is unclear.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.06280"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +92,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether consumer interest in halal products actually pushes Islamic banks to lend more.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more halal search interest raised Islamic financing, mainly Murabaha and Ijarah.",
-      "practicalUseCase": "Demand follows awareness, so banks should lead with simple products like Murabaha and Ijarah; Mudarabah and Musharakah respond weakly.",
-      "limitation": "Search volume only stands in for awareness, and the data cover just 16 countries over ten years.",
+      "problem": "Islamic banks lack proof that what consumers search for online drives how much Islamic financing grows.",
+      "fix": "More online halal searches led to higher total Islamic financing across 16 OIC countries, mainly through Murabaha and Ijarah contracts.",
+      "practicalUseCase": "If demand leads supply, banks should watch halal search trends and push simple, consumer-friendly contracts first.",
+      "limitation": "The study covers 16 countries from 2014 to 2023, and search volume only stands in for awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +109,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear which part of Islamic banking access helps small businesses in Baidoa, Somalia most.",
-      "fix": "Affordability and ease of access drive business performance most; awareness of Shari'ah-compliant products has limited direct effect.",
-      "practicalUseCase": "Cheaper, easier banking helps small firms more than awareness campaigns, so banks should cut costs and simplify service.",
-      "limitation": "A one-time survey of business owners in one city shows links, not cause.",
+      "problem": "Somali small businesses use Shari'ah-compliant banking, but nobody knew which access factors raise their performance.",
+      "fix": "Affordability and ease of access drive business performance most, while awareness of Shari'ah products has little direct effect.",
+      "practicalUseCase": "If cost and easy service matter most, banks should cut fees and simplify service, not run awareness campaigns.",
+      "limitation": "The survey covers business owners in one city, Baidoa, so results may not fit other places.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,10 +126,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, yet Shari'ah compliance in daily practice remains unclear.",
-      "fix": "Ten Shari'ah experts still doubt real compliance, especially at non-bank providers with weaker governance.",
-      "practicalUseCase": "Do not assume a non-bank e-wallet follows Shari'ah; regulators and providers need clearer monitoring.",
-      "limitation": "Only ten Malaysian experts were interviewed, so regulators, providers, developers, and consumers are not heard.",
+      "problem": "Malaysia has rules for digital payments, but experts doubt providers really follow Shari'ah in daily practice.",
+      "fix": "Experts say non-bank digital payment providers have weaker governance, and raise concerns about data safety and consumer awareness.",
+      "practicalUseCase": "If governance is weak at non-bank providers, regulators should monitor them more clearly and demand stronger Shari'ah oversight.",
+      "limitation": "The study covers only Malaysia and only ten Shari'ah professionals.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
