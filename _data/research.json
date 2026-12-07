@@ -1,85 +1,69 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "papers": [
     {
-      "id": "hf:2612.04936",
-      "doi": "https://arxiv.org/abs/2612.04936",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "publicationDate": "2026-12-02",
+      "id": "hf:2612.07271",
+      "doi": "https://arxiv.org/abs/2612.07271",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "publicationDate": "2026-12-03",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Xiaohe Bo et al.",
+      "leadAuthor": "Gongjie Zhang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "AI research agents get stuck in small ideas, invent unchecked results, and give humans no clear way to steer.",
-      "fix": "Copanion adds human steering and evidence checks, and scores 7.0% higher on paper reviews than the best baseline.",
-      "practicalUseCase": "If you let an AI agent do research, make it show its evidence and let you step in.",
-      "limitation": "The results come from open research, ML engineering, and post-training tasks, not every kind of research.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.04936"
+      "problem": "Phone agents touch payments and personal data, but no test checks app rules or when to ask.",
+      "fix": "The best model scores only 69.1% on 180 tasks; a small guardrail lifts another from 46.7% to 63.3%.",
+      "practicalUseCase": "Phone agents still break safety rules, so keep a human approving payments and settings changes.",
+      "limitation": "The result comes from 180 test tasks, so real phone use may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.07271"
     },
     {
-      "id": "hf:2612.06207",
-      "doi": "https://arxiv.org/abs/2612.06207",
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "publicationDate": "2026-12-02",
+      "id": "hf:2612.07395",
+      "doi": "https://arxiv.org/abs/2612.07395",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "publicationDate": "2026-12-03",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jian Zhang et al.",
+      "leadAuthor": "Xunhao Lai et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Video AI models that make new camera views either need 3D data or change the model too much.",
-      "fix": "ViewNeXt trains only camera control on a frozen model, steers cameras more accurately, and needs just 650 GPU hours.",
-      "practicalUseCase": "If a model already does most of the job, train only the missing part and save compute.",
-      "limitation": "The excerpt gives no limits, so check the full paper before relying on the benchmark claims.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.06207"
+      "problem": "Cutting attention math on paper often fails to speed up long-text models on real GPUs.",
+      "fix": "MSA2 cuts the per-token memory cache 4 times and runs prefill attention 4.48 times faster.",
+      "practicalUseCase": "Designing around GPU limits makes long-context models cheaper to run, so expect cheaper long inputs.",
+      "limitation": "The numbers come from the authors' own MiniMax models, so other models may gain less.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.07395"
     },
     {
-      "id": "hf:2612.02599",
-      "doi": "https://arxiv.org/abs/2612.02599",
-      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "publicationDate": "2026-11-30",
+      "id": "hf:2611.38624",
+      "doi": "https://arxiv.org/abs/2611.38624",
+      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+      "publicationDate": "2026-11-27",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Nicolás Ugrinovic et al.",
+      "leadAuthor": "Leo Fung et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Building a full 3D driving scene from video and LiDAR leaves out roofs, rears, and other hidden parts.",
-      "fix": "ARC3D lets an AI agent build, check, and fix each object, and it recovers more complete geometry than existing methods.",
-      "practicalUseCase": "If an AI agent checks its own work with fixed rules, it makes fewer physical mistakes like floating cars.",
-      "limitation": "The tests use driving data sets, with building layouts added from open map data.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.02599"
+      "problem": "Text-to-motion models slide the feet because motion data rarely marks where each action starts.",
+      "fix": "Contact-guided decoding cuts median foot speed during stance from 5.08 to 1.44 cm/s in real time.",
+      "practicalUseCase": "Robots and game characters can follow typed commands with less foot sliding, so motion looks natural.",
+      "limitation": "Results come from a few datasets and one humanoid robot, so other bodies may need tuning.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.38624"
     },
     {
-      "id": "hf:2610.10703",
-      "doi": "https://arxiv.org/abs/2610.10703",
-      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-      "publicationDate": "2026-11-20",
+      "id": "hf:2611.38824",
+      "doi": "https://arxiv.org/abs/2611.38824",
+      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+      "publicationDate": "2026-11-27",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Tao Liu et al.",
+      "leadAuthor": "Jack Yu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Photos and video calls show glare on eyeglasses, and existing data sets cover too few reflection types.",
-      "fix": "OcuFlow removes eyeglass glare in one step, and 67.32% of blind user votes chose it, 6.2 times the next best.",
-      "practicalUseCase": "If you build face apps, targeted glare removal near the eyes gives cleaner video calls and photos.",
-      "limitation": "The excerpt gives no limits, and the user study result comes from the authors' own test.",
-      "fullTextUrl": "https://huggingface.co/papers/2610.10703"
-    },
-    {
-      "id": "hf:2612.06280",
-      "doi": "https://arxiv.org/abs/2612.06280",
-      "title": "IPE: Inverse Physics Engine for Video",
-      "publicationDate": "2026-12-02",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Nuo Chen et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Static video frames only bound physical properties like mass or friction, so exact values stay unknown.",
-      "fix": "IPE reads physical property maps straight from real videos, and it beats the strongest closed-source baseline on most benchmarks.",
-      "practicalUseCase": "If a model can read physics from video, robots and simulators can skip per-scene fitting.",
-      "limitation": "The excerpt gives no numbers or limits, so the size of the win is unclear.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.06280"
+      "problem": "Talking avatars react badly because their models process speech and past motion separately.",
+      "fix": "InterMo scores 89.4 out of 100, while the best of six baselines scores 75.7.",
+      "practicalUseCase": "Avatars and robots can gesture in step with conversation, since each 80 ms step takes 14.6 ms.",
+      "limitation": "The test set mixes five public datasets, so other speakers or languages may give different results.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.38824"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -92,16 +76,16 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Islamic banks lack proof that what consumers search for online drives how much Islamic financing grows.",
-      "fix": "More online halal searches led to higher total Islamic financing across 16 OIC countries, mainly through Murabaha and Ijarah contracts.",
-      "practicalUseCase": "If demand leads supply, banks should watch halal search trends and push simple, consumer-friendly contracts first.",
-      "limitation": "The study covers 16 countries from 2014 to 2023, and search volume only stands in for awareness.",
+      "problem": "It was unclear whether public interest in halal products drives how much Islamic financing banks provide.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches meant more financing, mostly Murabaha and Ijarah.",
+      "practicalUseCase": "Demand leads supply, so banks can watch halal search trends to plan simple consumer products.",
+      "limitation": "Search volume is only a proxy for awareness, and the effect on Mudarabah and Musharakah is weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
       "id": "https://openalex.org/W7236250750",
       "doi": "https://doi.org/10.21098/jimf.v12i4.2644",
-      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari’ah-Compliant Financial Solutions for Somali Enterprises",
+      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari'ah-Compliant Financial Solutions for Somali Enterprises",
       "publicationDate": "2026-11-18",
       "venue": "Journal of Islamic Monetary Economics and Finance",
       "leadAuthor": "Ali Yassin Sheikh Ali et al.",
@@ -109,16 +93,16 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses use Shari'ah-compliant banking, but nobody knew which access factors raise their performance.",
-      "fix": "Affordability and ease of access drive business performance most, while awareness of Shari'ah products has little direct effect.",
-      "practicalUseCase": "If cost and easy service matter most, banks should cut fees and simplify service, not run awareness campaigns.",
-      "limitation": "The survey covers business owners in one city, Baidoa, so results may not fit other places.",
+      "problem": "It was unclear which parts of Shari'ah-compliant banking help small firms in Baidoa, Somalia.",
+      "fix": "Affordable, easy-to-reach products lift small firm performance most; awareness alone has little direct effect.",
+      "practicalUseCase": "Cheaper products and simpler service help more than awareness campaigns, so banks should fix cost first.",
+      "limitation": "The survey covers one Somali city at one point in time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
       "id": "https://openalex.org/W7213873170",
       "doi": "https://doi.org/10.55188/ijifsd.v18i3.1064",
-      "title": "Sharīʿah Compliance in Malaysia’s Digital Payment Systems: Evidence from Expert Interviews",
+      "title": "Sharī'ah Compliance in Malaysia's Digital Payment Systems: Evidence from Expert Interviews",
       "publicationDate": "2026-09-22",
       "venue": "International Journal of Islamic Finance and Sustainable Development",
       "leadAuthor": "Wan Anis Wan Mohd Assrudin et al.",
@@ -126,10 +110,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, but experts doubt providers really follow Shari'ah in daily practice.",
-      "fix": "Experts say non-bank digital payment providers have weaker governance, and raise concerns about data safety and consumer awareness.",
-      "practicalUseCase": "If governance is weak at non-bank providers, regulators should monitor them more clearly and demand stronger Shari'ah oversight.",
-      "limitation": "The study covers only Malaysia and only ten Shari'ah professionals.",
+      "problem": "Malaysia has digital finance rules, yet experts doubt payment apps follow Sharī'ah in practice.",
+      "fix": "Ten Sharī'ah experts worry that non-bank payment providers have weaker governance and unclear compliance.",
+      "practicalUseCase": "Check who governs your e-wallet, because non-bank providers may have weaker Sharī'ah oversight than banks.",
+      "limitation": "Only ten Malaysian experts were interviewed, so regulators, providers, and users may disagree.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
