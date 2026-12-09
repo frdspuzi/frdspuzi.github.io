@@ -1,69 +1,69 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-09",
   "papers": [
     {
-      "id": "hf:2612.07271",
-      "doi": "https://arxiv.org/abs/2612.07271",
-      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-      "publicationDate": "2026-12-03",
+      "id": "hf:2612.13205",
+      "doi": "https://arxiv.org/abs/2612.13205",
+      "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+      "publicationDate": "2026-12-07",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Gongjie Zhang et al.",
+      "leadAuthor": "Zhengxuan Wei et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Phone agents touch payments and personal data, but no test checks app rules or when to ask.",
-      "fix": "The best model scores only 69.1% on 180 tasks; a small guardrail lifts another from 46.7% to 63.3%.",
-      "practicalUseCase": "Phone agents still break safety rules, so keep a human approving payments and settings changes.",
-      "limitation": "The result comes from 180 test tasks, so real phone use may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.07271"
+      "problem": "Video world models forget earlier scenes when the camera returns, because frame picking and separate encoders lose detail.",
+      "fix": "JanusWorld lets one video model write and read its own memory, beating the best baseline by 7.56 points on MBench.",
+      "practicalUseCase": "One model can hold its own memory, so long video tools need no extra encoder; test this design first.",
+      "limitation": "The excerpt reports gains on two benchmarks only, so real-world long videos remain untested.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.13205"
     },
     {
-      "id": "hf:2612.07395",
-      "doi": "https://arxiv.org/abs/2612.07395",
-      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-      "publicationDate": "2026-12-03",
+      "id": "hf:2612.12225",
+      "doi": "https://arxiv.org/abs/2612.12225",
+      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "publicationDate": "2026-12-07",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Xunhao Lai et al.",
+      "leadAuthor": "Haoxiang Rao et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Cutting attention math on paper often fails to speed up long-text models on real GPUs.",
-      "fix": "MSA2 cuts the per-token memory cache 4 times and runs prefill attention 4.48 times faster.",
-      "practicalUseCase": "Designing around GPU limits makes long-context models cheaper to run, so expect cheaper long inputs.",
-      "limitation": "The numbers come from the authors' own MiniMax models, so other models may gain less.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.07395"
+      "problem": "Phone-sized image models struggle to handle both image creation and image editing while keeping quality high.",
+      "fix": "DreamLite2, a 0.39B-parameter model, makes and edits 1024 by 1024 images in under 3 seconds on an iPhone 17 Pro.",
+      "practicalUseCase": "Good image editing can now run on the phone itself, so apps can skip server calls for it.",
+      "limitation": "The authors say it beats other on-device models, but the excerpt gives no scores or tests on other phones.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.12225"
     },
     {
-      "id": "hf:2611.38624",
-      "doi": "https://arxiv.org/abs/2611.38624",
-      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
-      "publicationDate": "2026-11-27",
+      "id": "hf:2612.11651",
+      "doi": "https://arxiv.org/abs/2612.11651",
+      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+      "publicationDate": "2026-12-06",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Leo Fung et al.",
+      "leadAuthor": "Mubashir Ali Jamali et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Text-to-motion models slide the feet because motion data rarely marks where each action starts.",
-      "fix": "Contact-guided decoding cuts median foot speed during stance from 5.08 to 1.44 cm/s in real time.",
-      "practicalUseCase": "Robots and game characters can follow typed commands with less foot sliding, so motion looks natural.",
-      "limitation": "Results come from a few datasets and one humanoid robot, so other bodies may need tuning.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.38624"
+      "problem": "Small language models handle Sindhi badly, partly because the original word-piece vocabulary splits Sindhi words into many tiny pieces.",
+      "fix": "Sindhi training raised news sorting from 0.8605 to 0.9298 macro F1, but HellaSwag accuracy fell from 60.7% to 28.9%.",
+      "practicalUseCase": "New-language training helps sorting tasks but can hurt general skill, so recheck old benchmarks after adapting a model.",
+      "limitation": "Source overlap limits how far the results can be trusted, and the cause of the accuracy drop remains unresolved.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.11651"
     },
     {
-      "id": "hf:2611.38824",
-      "doi": "https://arxiv.org/abs/2611.38824",
-      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
-      "publicationDate": "2026-11-27",
+      "id": "hf:2612.11792",
+      "doi": "https://arxiv.org/abs/2612.11792",
+      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "publicationDate": "2026-11-21",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jack Yu et al.",
+      "leadAuthor": "Song Jin et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Talking avatars react badly because their models process speech and past motion separately.",
-      "fix": "InterMo scores 89.4 out of 100, while the best of six baselines scores 75.7.",
-      "practicalUseCase": "Avatars and robots can gesture in step with conversation, since each 80 ms step takes 14.6 ms.",
-      "limitation": "The test set mixes five public datasets, so other speakers or languages may give different results.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.38824"
+      "problem": "Many vision models write image box coordinates into their reasoning, but nobody tested fairly whether this makes answers more accurate.",
+      "fix": "On 17 benchmarks, boxes moved the average score by 0.2 points at most; trace source moved it 2.5.",
+      "practicalUseCase": "Box coordinates add little accuracy on their own, so put effort into better reasoning data instead of box formats.",
+      "limitation": "The only clear gain was on counting with synthesized traces, so other setups may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.11792"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,16 +76,16 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear whether public interest in halal products drives how much Islamic financing banks provide.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches meant more financing, mostly Murabaha and Ijarah.",
-      "practicalUseCase": "Demand leads supply, so banks can watch halal search trends to plan simple consumer products.",
-      "limitation": "Search volume is only a proxy for awareness, and the effect on Mudarabah and Musharakah is weak.",
+      "problem": "Nobody knew whether online interest in halal products pushes up how much Islamic financing banks give.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches raised total Islamic financing, mostly via Murabaha and Ijarah.",
+      "practicalUseCase": "Consumer demand pulls Islamic finance along, so banks should watch search trends and push simple Murabaha and Ijarah products first.",
+      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah stayed weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
       "id": "https://openalex.org/W7236250750",
       "doi": "https://doi.org/10.21098/jimf.v12i4.2644",
-      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari'ah-Compliant Financial Solutions for Somali Enterprises",
+      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari’ah-Compliant Financial Solutions for Somali Enterprises",
       "publicationDate": "2026-11-18",
       "venue": "Journal of Islamic Monetary Economics and Finance",
       "leadAuthor": "Ali Yassin Sheikh Ali et al.",
@@ -93,16 +93,16 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear which parts of Shari'ah-compliant banking help small firms in Baidoa, Somalia.",
-      "fix": "Affordable, easy-to-reach products lift small firm performance most; awareness alone has little direct effect.",
-      "practicalUseCase": "Cheaper products and simpler service help more than awareness campaigns, so banks should fix cost first.",
-      "limitation": "The survey covers one Somali city at one point in time, so it shows links, not cause.",
+      "problem": "Small businesses in Baidoa, Somalia, had little evidence on which parts of Shari'ah-compliant banking actually improve their performance.",
+      "fix": "Affordability and ease of access drove business performance most, general access helped modestly, and awareness had limited direct impact.",
+      "practicalUseCase": "Cheaper, easier Shari'ah-compliant services help small firms more than awareness campaigns, so banks should cut costs first.",
+      "limitation": "The data come from one survey in one city, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
       "id": "https://openalex.org/W7213873170",
       "doi": "https://doi.org/10.55188/ijifsd.v18i3.1064",
-      "title": "Sharī'ah Compliance in Malaysia's Digital Payment Systems: Evidence from Expert Interviews",
+      "title": "Sharīʿah Compliance in Malaysia’s Digital Payment Systems: Evidence from Expert Interviews",
       "publicationDate": "2026-09-22",
       "venue": "International Journal of Islamic Finance and Sustainable Development",
       "leadAuthor": "Wan Anis Wan Mohd Assrudin et al.",
@@ -110,11 +110,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has digital finance rules, yet experts doubt payment apps follow Sharī'ah in practice.",
-      "fix": "Ten Sharī'ah experts worry that non-bank payment providers have weaker governance and unclear compliance.",
-      "practicalUseCase": "Check who governs your e-wallet, because non-bank providers may have weaker Sharī'ah oversight than banks.",
-      "limitation": "Only ten Malaysian experts were interviewed, so regulators, providers, and users may disagree.",
+      "problem": "Malaysia has rules for digital payments, yet experts still doubt that payment providers follow Shari'ah rules in practice.",
+      "fix": "Ten Shari'ah experts said non-bank payment providers have weaker governance, plus gaps in operations, technology, and data safety.",
+      "practicalUseCase": "Weak oversight of non-bank payment apps can harm users, so regulators and providers should build Shari'ah checks into system design.",
+      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not represent regulators, providers, or users.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
+    },
+    {
+      "id": "https://openalex.org/W7213880368",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1406",
+      "title": "Interest Prohibitions and Contract Design in Medieval Christianity and Islam",
+      "publicationDate": "2026-09-22",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "İbrahim Halil Sugözü et al.",
+      "institution": "Şırnak University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Scholars lacked a clear explanation of how bans on interest shaped the way medieval lenders wrote credit contracts.",
+      "fix": "Medieval European lenders hid returns in indirect legal instruments; Islamic traditions placed returns in trade and partnerships with shared risk.",
+      "practicalUseCase": "Contract form and risk ownership decide whether a deal counts as interest, so check both in any financing deal.",
+      "limitation": "The study uses secondary historical sources only, with no new archive data and no estimate of practice frequency.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
 }
