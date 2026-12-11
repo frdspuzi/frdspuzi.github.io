@@ -1,69 +1,85 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "papers": [
     {
-      "id": "hf:2612.13205",
-      "doi": "https://arxiv.org/abs/2612.13205",
-      "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+      "id": "hf:2612.16508",
+      "doi": "https://arxiv.org/abs/2612.16508",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "publicationDate": "2026-12-09",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Lan Feng et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Teams that tune image and robot models with scores they cannot differentiate ignore how samples relate to each other.",
+      "fix": "FlowRDM pulls samples toward high-reward ones and raises total reward 59.7% on SD3.5-Medium and 14.1% on FLUX.1-dev.",
+      "practicalUseCase": "You can tune a model with a plain score and no reward gradients, so try this method.",
+      "limitation": "The authors report results on visual generation and robot control tasks only.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.16508"
+    },
+    {
+      "id": "hf:2612.13194",
+      "doi": "https://arxiv.org/abs/2612.13194",
+      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
       "publicationDate": "2026-12-07",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Zhengxuan Wei et al.",
+      "leadAuthor": "Wangze Xu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Video world models forget earlier scenes when the camera returns, because frame picking and separate encoders lose detail.",
-      "fix": "JanusWorld lets one video model write and read its own memory, beating the best baseline by 7.56 points on MBench.",
-      "practicalUseCase": "One model can hold its own memory, so long video tools need no extra encoder; test this design first.",
-      "limitation": "The excerpt reports gains on two benchmarks only, so real-world long videos remain untested.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.13205"
+      "problem": "Turning a 3D avatar into an art style used to take slow per-scene tuning and often lost the person's look.",
+      "fix": "TokenBrush redraws an avatar in a chosen style in under one second and keeps identity better than older methods.",
+      "practicalUseCase": "Fast restyling means games and film tools can offer many art styles live, so test it before building custom pipelines.",
+      "limitation": "The tests cover unseen people in only four styles, such as anime and oil painting.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.13194"
     },
     {
-      "id": "hf:2612.12225",
-      "doi": "https://arxiv.org/abs/2612.12225",
-      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "id": "hf:2612.16694",
+      "doi": "https://arxiv.org/abs/2612.16694",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "publicationDate": "2026-12-09",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Daneul Kim et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Image editors redraw every token at every step, so a small local edit costs as much as a full redraw.",
+      "fix": "SLICE edits only the chosen tokens and runs 2.24 times faster on Qwen-Image-Edit and 2.35 times faster on FLUX.1 Kontext.",
+      "practicalUseCase": "Local edits can cost far less, so add sparse editing and caching to reach 4.37 times speedup.",
+      "limitation": "Speed gains come with editing quality described only as competitive, not better.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.16694"
+    },
+    {
+      "id": "hf:2612.16400",
+      "doi": "https://arxiv.org/abs/2612.16400",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "publicationDate": "2026-12-09",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Minsung Kim et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Agents that paste retrieved skills into their prompt can follow steps that do not fit the task.",
+      "fix": "B-MEM keeps a written belief about task progress to judge each skill, and reaches 98.8% success on ALFWorld.",
+      "practicalUseCase": "Agents waste steps on bad skills, so make your agent check each skill against its current state first.",
+      "limitation": "Results come from ALFWorld, WebShop and SkillsBench, so other task types remain untested.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.16400"
+    },
+    {
+      "id": "hf:2612.07307",
+      "doi": "https://arxiv.org/abs/2612.07307",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
       "publicationDate": "2026-12-07",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Haoxiang Rao et al.",
+      "leadAuthor": "Peiyang Liu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Phone-sized image models struggle to handle both image creation and image editing while keeping quality high.",
-      "fix": "DreamLite2, a 0.39B-parameter model, makes and edits 1024 by 1024 images in under 3 seconds on an iPhone 17 Pro.",
-      "practicalUseCase": "Good image editing can now run on the phone itself, so apps can skip server calls for it.",
-      "limitation": "The authors say it beats other on-device models, but the excerpt gives no scores or tests on other phones.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.12225"
-    },
-    {
-      "id": "hf:2612.11651",
-      "doi": "https://arxiv.org/abs/2612.11651",
-      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-      "publicationDate": "2026-12-06",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Mubashir Ali Jamali et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Small language models handle Sindhi badly, partly because the original word-piece vocabulary splits Sindhi words into many tiny pieces.",
-      "fix": "Sindhi training raised news sorting from 0.8605 to 0.9298 macro F1, but HellaSwag accuracy fell from 60.7% to 28.9%.",
-      "practicalUseCase": "New-language training helps sorting tasks but can hurt general skill, so recheck old benchmarks after adapting a model.",
-      "limitation": "Source overlap limits how far the results can be trusted, and the cause of the accuracy drop remains unresolved.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.11651"
-    },
-    {
-      "id": "hf:2612.11792",
-      "doi": "https://arxiv.org/abs/2612.11792",
-      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
-      "publicationDate": "2026-11-21",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Song Jin et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Many vision models write image box coordinates into their reasoning, but nobody tested fairly whether this makes answers more accurate.",
-      "fix": "On 17 benchmarks, boxes moved the average score by 0.2 points at most; trace source moved it 2.5.",
-      "practicalUseCase": "Box coordinates add little accuracy on their own, so put effort into better reasoning data instead of box formats.",
-      "limitation": "The only clear gain was on counting with synthesized traces, so other setups may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.11792"
+      "problem": "Coding benchmarks check only whether tests pass, so nobody measures if AI code stays easy to maintain.",
+      "fix": "Across 1,300 runs, 90.2% of patches pass tests, yet 51.5% of those fail review and only 43.8% win unanimous approval.",
+      "practicalUseCase": "Green tests do not mean good code, so review AI patches by hand for leftover duplicates and half-done changes.",
+      "limitation": "The benchmark has 100 tasks, and AI judges grade the patches.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.07307"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +92,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether online interest in halal products pushes up how much Islamic financing banks give.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches raised total Islamic financing, mostly via Murabaha and Ijarah.",
-      "practicalUseCase": "Consumer demand pulls Islamic finance along, so banks should watch search trends and push simple Murabaha and Ijarah products first.",
-      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah stayed weak.",
+      "problem": "Banks and regulators do not know if consumer interest in halal products drives how much Islamic financing grows.",
+      "fix": "In 16 OIC countries, halal search interest raises Islamic financing, mostly through Murabaha and Ijarah, not Mudarabah or Musharakah.",
+      "practicalUseCase": "Demand follows consumer interest, so Islamic banks should track search trends and push simple Murabaha and Ijarah products first.",
+      "limitation": "Search intensity only stands in for halal awareness, and the data cover 16 countries from 2014 to 2023.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +109,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia, had little evidence on which parts of Shari'ah-compliant banking actually improve their performance.",
-      "fix": "Affordability and ease of access drove business performance most, general access helped modestly, and awareness had limited direct impact.",
-      "practicalUseCase": "Cheaper, easier Shari'ah-compliant services help small firms more than awareness campaigns, so banks should cut costs first.",
-      "limitation": "The data come from one survey in one city, so it shows links, not cause.",
+      "problem": "Somali small businesses lack clear evidence on which parts of Shari'ah-compliant banking actually help their performance.",
+      "fix": "Affordability and ease of access drive business performance most, access helps a little, and awareness has little direct effect.",
+      "practicalUseCase": "Lower cost and simpler service help small firms more than awareness drives, so banks should cut fees and paperwork.",
+      "limitation": "The survey covers business owners in one city, Baidoa, at one point in time.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,10 +126,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, yet experts still doubt that payment providers follow Shari'ah rules in practice.",
-      "fix": "Ten Shari'ah experts said non-bank payment providers have weaker governance, plus gaps in operations, technology, and data safety.",
-      "practicalUseCase": "Weak oversight of non-bank payment apps can harm users, so regulators and providers should build Shari'ah checks into system design.",
-      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not represent regulators, providers, or users.",
+      "problem": "Malaysia has rules for digital payments, but experts doubt providers follow Shari'ah in real practice.",
+      "fix": "Ten Shari'ah experts say compliance worries remain, especially at non-bank payment providers with weaker governance.",
+      "practicalUseCase": "Your e-wallet may not follow Shari'ah just because rules exist, so check who governs the provider before you use it.",
+      "limitation": "Only ten experts were interviewed, and the study covers Malaysia's digital payments only.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     },
     {
@@ -127,10 +143,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Scholars lacked a clear explanation of how bans on interest shaped the way medieval lenders wrote credit contracts.",
-      "fix": "Medieval European lenders hid returns in indirect legal instruments; Islamic traditions placed returns in trade and partnerships with shared risk.",
-      "practicalUseCase": "Contract form and risk ownership decide whether a deal counts as interest, so check both in any financing deal.",
-      "limitation": "The study uses secondary historical sources only, with no new archive data and no estimate of practice frequency.",
+      "problem": "People assume interest bans worked the same way in medieval Christian Europe and Islamic law, but the methods differed.",
+      "fix": "European lenders hid returns inside exchange or compensation, while Islamic contracts placed returns in trade and partnerships with shared risk.",
+      "practicalUseCase": "Contract design shows how a ban shapes credit, so judge a product by its structure, not its label.",
+      "limitation": "The method is historical comparison, so it shows how contracts worked, not exact measured outcomes.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
