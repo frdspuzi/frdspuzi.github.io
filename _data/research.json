@@ -1,85 +1,85 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "papers": [
     {
-      "id": "hf:2612.16508",
-      "doi": "https://arxiv.org/abs/2612.16508",
-      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "id": "hf:2612.09231",
+      "doi": "https://arxiv.org/abs/2612.09231",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "publicationDate": "2026-12-04",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Jason Toskov et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Most big AI models learn from text and flat images, so they handle 3D objects poorly.",
+      "fix": "OmniDiMM trains one model on text, images, and many 3D formats, and it matches or beats specialist 3D methods.",
+      "practicalUseCase": "One model may replace separate 3D tools, so test it on your own 3D tasks.",
+      "limitation": "The excerpt gives no exact scores, so the size of the gains stays unclear.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.09231"
+    },
+    {
+      "id": "hf:2612.08451",
+      "doi": "https://arxiv.org/abs/2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "publicationDate": "2026-12-04",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Hongjun Liu et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "AI agents that read past screenshots pay rising memory and compute costs as tasks get longer.",
+      "fix": "EffiMem keeps task performance while cutting run time by 61-87%, and joint planning cuts memory tokens by 50.2%.",
+      "practicalUseCase": "Long agent tasks cost less if you shrink old screenshots and reuse cache, so test this before you scale up.",
+      "limitation": "The authors tested only two benchmarks, so other agent tasks may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.08451"
+    },
+    {
+      "id": "hf:2612.14114",
+      "doi": "https://arxiv.org/abs/2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "publicationDate": "2026-12-08",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Runsheng Yu et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Language models that train on self-made tasks can get better overall but forget rules they once followed.",
+      "fix": "RGSP replays old reference tasks during training and gains 4.61 percentage points on Qwen API-Bank over Skill Self-Play.",
+      "practicalUseCase": "Self-improving models can quietly lose old rules, so check rule-following alongside scores when you train them.",
+      "limitation": "The authors tested four task sets with Qwen and Gemma models only.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.14114"
+    },
+    {
+      "id": "hf:2612.17284",
+      "doi": "https://arxiv.org/abs/2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
       "publicationDate": "2026-12-09",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Lan Feng et al.",
+      "leadAuthor": "Jessica Bader et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Teams that tune image and robot models with scores they cannot differentiate ignore how samples relate to each other.",
-      "fix": "FlowRDM pulls samples toward high-reward ones and raises total reward 59.7% on SD3.5-Medium and 14.1% on FLUX.1-dev.",
-      "practicalUseCase": "You can tune a model with a plain score and no reward gradients, so try this method.",
-      "limitation": "The authors report results on visual generation and robot control tasks only.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.16508"
+      "problem": "Tests of whether video models understand time order may reward models that spot compression marks instead.",
+      "fix": "Video compression marks give shortcuts, so some scores once credited to real time understanding came from those marks.",
+      "practicalUseCase": "A good score on time-order tests may not prove real understanding, so test models on video without compression marks.",
+      "limitation": "The authors checked two common test styles, and the excerpt gives no exact score drops.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.17284"
     },
     {
-      "id": "hf:2612.13194",
-      "doi": "https://arxiv.org/abs/2612.13194",
-      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
-      "publicationDate": "2026-12-07",
+      "id": "hf:2611.38678",
+      "doi": "https://arxiv.org/abs/2611.38678",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "publicationDate": "2026-11-27",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Wangze Xu et al.",
+      "leadAuthor": "Jingyang Ou et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Turning a 3D avatar into an art style used to take slow per-scene tuning and often lost the person's look.",
-      "fix": "TokenBrush redraws an avatar in a chosen style in under one second and keeps identity better than older methods.",
-      "practicalUseCase": "Fast restyling means games and film tools can offer many art styles live, so test it before building custom pipelines.",
-      "limitation": "The tests cover unseen people in only four styles, such as anime and oil painting.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.13194"
-    },
-    {
-      "id": "hf:2612.16694",
-      "doi": "https://arxiv.org/abs/2612.16694",
-      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-      "publicationDate": "2026-12-09",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Daneul Kim et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Image editors redraw every token at every step, so a small local edit costs as much as a full redraw.",
-      "fix": "SLICE edits only the chosen tokens and runs 2.24 times faster on Qwen-Image-Edit and 2.35 times faster on FLUX.1 Kontext.",
-      "practicalUseCase": "Local edits can cost far less, so add sparse editing and caching to reach 4.37 times speedup.",
-      "limitation": "Speed gains come with editing quality described only as competitive, not better.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.16694"
-    },
-    {
-      "id": "hf:2612.16400",
-      "doi": "https://arxiv.org/abs/2612.16400",
-      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-      "publicationDate": "2026-12-09",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Minsung Kim et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Agents that paste retrieved skills into their prompt can follow steps that do not fit the task.",
-      "fix": "B-MEM keeps a written belief about task progress to judge each skill, and reaches 98.8% success on ALFWorld.",
-      "practicalUseCase": "Agents waste steps on bad skills, so make your agent check each skill against its current state first.",
-      "limitation": "Results come from ALFWorld, WebShop and SkillsBench, so other task types remain untested.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.16400"
-    },
-    {
-      "id": "hf:2612.07307",
-      "doi": "https://arxiv.org/abs/2612.07307",
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "publicationDate": "2026-12-07",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Peiyang Liu et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Coding benchmarks check only whether tests pass, so nobody measures if AI code stays easy to maintain.",
-      "fix": "Across 1,300 runs, 90.2% of patches pass tests, yet 51.5% of those fail review and only 43.8% win unanimous approval.",
-      "practicalUseCase": "Green tests do not mean good code, so review AI patches by hand for leftover duplicates and half-done changes.",
-      "limitation": "The benchmark has 100 tasks, and AI judges grade the patches.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.07307"
+      "problem": "Small fast video models trained from a time-aware teacher have done worse than ones trained from a bidirectional teacher.",
+      "fix": "Causal Self Forcing scores student videos under noisy history, and its student beats matched baselines and its own multi-step teacher.",
+      "practicalUseCase": "Teacher choice matters less than how the teacher scores, so try noisy history when you distill video models.",
+      "limitation": "The authors built on one base model, Wan2.2-5B, so other models may not gain the same.",
+      "fullTextUrl": "https://huggingface.co/papers/2611.38678"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -92,10 +92,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks and regulators do not know if consumer interest in halal products drives how much Islamic financing grows.",
-      "fix": "In 16 OIC countries, halal search interest raises Islamic financing, mostly through Murabaha and Ijarah, not Mudarabah or Musharakah.",
-      "practicalUseCase": "Demand follows consumer interest, so Islamic banks should track search trends and push simple Murabaha and Ijarah products first.",
-      "limitation": "Search intensity only stands in for halal awareness, and the data cover 16 countries from 2014 to 2023.",
+      "problem": "Nobody knew if online interest in halal products pushes Islamic financing up across Muslim-majority countries.",
+      "fix": "Across 16 countries, halal search interest raises Islamic financing, mostly through Murabaha and Ijarah, and barely through Mudarabah.",
+      "practicalUseCase": "Banks may sell more simple sales and leasing products when demand rises, so watch search trends before you launch products.",
+      "limitation": "Search volume stands in for awareness, so the result may not capture real consumer demand.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -109,10 +109,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses lack clear evidence on which parts of Shari'ah-compliant banking actually help their performance.",
-      "fix": "Affordability and ease of access drive business performance most, access helps a little, and awareness has little direct effect.",
-      "practicalUseCase": "Lower cost and simpler service help small firms more than awareness drives, so banks should cut fees and paperwork.",
-      "limitation": "The survey covers business owners in one city, Baidoa, at one point in time.",
+      "problem": "Somali small businesses lacked evidence on which parts of Shariah-compliant banking actually lift their results.",
+      "fix": "Affordability and ease of access drive business performance most, general access helps a little, and awareness has little direct effect.",
+      "practicalUseCase": "Lower costs and simpler service help small firms more than awareness drives, so push cheaper and easier products first.",
+      "limitation": "The study surveyed owners in one city, Baidoa, at one point in time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -126,28 +126,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, but experts doubt providers follow Shari'ah in real practice.",
-      "fix": "Ten Shari'ah experts say compliance worries remain, especially at non-bank payment providers with weaker governance.",
-      "practicalUseCase": "Your e-wallet may not follow Shari'ah just because rules exist, so check who governs the provider before you use it.",
-      "limitation": "Only ten experts were interviewed, and the study covers Malaysia's digital payments only.",
+      "problem": "Experts worry that Malaysian digital payment firms, especially non-bank ones, may not follow Shariah rules in practice.",
+      "fix": "Ten Shariah experts say rules exist, but non-bank payment providers have weak governance, data risks, and little consumer awareness.",
+      "practicalUseCase": "Non-bank payment apps may carry hidden Shariah gaps, so check who oversees an app before you use it.",
+      "limitation": "Only ten experts in Malaysia were interviewed, so the views do not cover users, regulators, or other countries.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
-    },
-    {
-      "id": "https://openalex.org/W7213880368",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1406",
-      "title": "Interest Prohibitions and Contract Design in Medieval Christianity and Islam",
-      "publicationDate": "2026-09-22",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "İbrahim Halil Sugözü et al.",
-      "institution": "Şırnak University",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "People assume interest bans worked the same way in medieval Christian Europe and Islamic law, but the methods differed.",
-      "fix": "European lenders hid returns inside exchange or compensation, while Islamic contracts placed returns in trade and partnerships with shared risk.",
-      "practicalUseCase": "Contract design shows how a ban shapes credit, so judge a product by its structure, not its label.",
-      "limitation": "The method is historical comparison, so it shows how contracts worked, not exact measured outcomes.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
 }
