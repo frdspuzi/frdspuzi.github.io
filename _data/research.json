@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "papers": [
     {
       "id": "hf:2612.09231",
@@ -11,10 +11,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Most big AI models learn from text and flat images, so they handle 3D objects poorly.",
-      "fix": "OmniDiMM trains one model on text, images, and many 3D formats, and it matches or beats specialist 3D methods.",
-      "practicalUseCase": "One model may replace separate 3D tools, so test it on your own 3D tasks.",
-      "limitation": "The excerpt gives no exact scores, so the size of the gains stays unclear.",
+      "problem": "Most large AI models learn from text and flat images, so they handle 3D objects poorly.",
+      "fix": "One model trained on text, images, and many 3D formats matches or beats specialist methods on 3D generation.",
+      "practicalUseCase": "If this holds, one model can replace several single-purpose 3D tools, so test it before you build your own.",
+      "limitation": "Training scale is 1 billion parameters and 1 million objects, so larger or messier scenes remain untested.",
       "fullTextUrl": "https://huggingface.co/papers/2612.09231"
     },
     {
@@ -27,10 +27,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "AI agents that read past screenshots pay rising memory and compute costs as tasks get longer.",
-      "fix": "EffiMem keeps task performance while cutting run time by 61-87%, and joint planning cuts memory tokens by 50.2%.",
-      "practicalUseCase": "Long agent tasks cost less if you shrink old screenshots and reuse cache, so test this before you scale up.",
-      "limitation": "The authors tested only two benchmarks, so other agent tasks may behave differently.",
+      "problem": "AI agents that keep long visual histories pay growing costs in memory, cache, and run time.",
+      "fix": "A joint memory and cache controller matched full-history performance and cut run time by 61-87%.",
+      "practicalUseCase": "If this holds, long-running screen agents get much cheaper, so compress old visual history instead of keeping all of it.",
+      "limitation": "Tests cover two benchmarks only, so real apps may behave differently.",
       "fullTextUrl": "https://huggingface.co/papers/2612.08451"
     },
     {
@@ -43,10 +43,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Language models that train on self-made tasks can get better overall but forget rules they once followed.",
-      "fix": "RGSP replays old reference tasks during training and gains 4.61 percentage points on Qwen API-Bank over Skill Self-Play.",
-      "practicalUseCase": "Self-improving models can quietly lose old rules, so check rule-following alongside scores when you train them.",
-      "limitation": "The authors tested four task sets with Qwen and Gemma models only.",
+      "problem": "Language models that teach themselves with self-made tasks can forget rules they already followed.",
+      "fix": "A method that checks new learning against saved reference tasks gained 4.61 points on Qwen API-Bank.",
+      "practicalUseCase": "If this holds, self-improving models need checks for forgotten rules, so track rule adherence next to accuracy.",
+      "limitation": "Tests cover four benchmarks and two model families, so other models may differ.",
       "fullTextUrl": "https://huggingface.co/papers/2612.14114"
     },
     {
@@ -59,10 +59,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Tests of whether video models understand time order may reward models that spot compression marks instead.",
-      "fix": "Video compression marks give shortcuts, so some scores once credited to real time understanding came from those marks.",
-      "practicalUseCase": "A good score on time-order tests may not prove real understanding, so test models on video without compression marks.",
-      "limitation": "The authors checked two common test styles, and the excerpt gives no exact score drops.",
+      "problem": "Tests that check if video models understand time direction may reward compression tricks instead.",
+      "fix": "Video compression leaves clues about time direction, and part of past test scores came from those clues.",
+      "practicalUseCase": "If this holds, some video model scores overstate real understanding, so test on videos without compression clues.",
+      "limitation": "The paper shows the shortcut exists, but it does not say how much score each model loses.",
       "fullTextUrl": "https://huggingface.co/papers/2612.17284"
     },
     {
@@ -75,62 +75,11 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Small fast video models trained from a time-aware teacher have done worse than ones trained from a bidirectional teacher.",
-      "fix": "Causal Self Forcing scores student videos under noisy history, and its student beats matched baselines and its own multi-step teacher.",
-      "practicalUseCase": "Teacher choice matters less than how the teacher scores, so try noisy history when you distill video models.",
-      "limitation": "The authors built on one base model, Wan2.2-5B, so other models may not gain the same.",
+      "problem": "Teaching small video models from a causal teacher gave weaker students than a bidirectional teacher.",
+      "fix": "Scoring student videos under noisy history let a causal teacher produce a student that beats its own teacher.",
+      "practicalUseCase": "If this holds, causal teachers are viable for interactive video, so hide teacher context errors when distilling.",
+      "limitation": "Results come from one base model, Wan2.2-5B, so other models may not match.",
       "fullTextUrl": "https://huggingface.co/papers/2611.38678"
-    },
-    {
-      "id": "https://openalex.org/W7236194377",
-      "doi": "https://doi.org/10.21098/jimf.v12i4.3350",
-      "title": "From Clicks to Credit: AI-Measured Halal Product Awareness and Halal Financing Depth across OIC Countries",
-      "publicationDate": "2026-11-18",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Ismail Aremu Muhammed et al.",
-      "institution": "Universiti Brunei Darussalam",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Nobody knew if online interest in halal products pushes Islamic financing up across Muslim-majority countries.",
-      "fix": "Across 16 countries, halal search interest raises Islamic financing, mostly through Murabaha and Ijarah, and barely through Mudarabah.",
-      "practicalUseCase": "Banks may sell more simple sales and leasing products when demand rises, so watch search trends before you launch products.",
-      "limitation": "Search volume stands in for awareness, so the result may not capture real consumer demand.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
-    },
-    {
-      "id": "https://openalex.org/W7236250750",
-      "doi": "https://doi.org/10.21098/jimf.v12i4.2644",
-      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari’ah-Compliant Financial Solutions for Somali Enterprises",
-      "publicationDate": "2026-11-18",
-      "venue": "Journal of Islamic Monetary Economics and Finance",
-      "leadAuthor": "Ali Yassin Sheikh Ali et al.",
-      "institution": "SIMAD University",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Somali small businesses lacked evidence on which parts of Shariah-compliant banking actually lift their results.",
-      "fix": "Affordability and ease of access drive business performance most, general access helps a little, and awareness has little direct effect.",
-      "practicalUseCase": "Lower costs and simpler service help small firms more than awareness drives, so push cheaper and easier products first.",
-      "limitation": "The study surveyed owners in one city, Baidoa, at one point in time, so it shows links, not cause.",
-      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
-    },
-    {
-      "id": "https://openalex.org/W7213873170",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1064",
-      "title": "Sharīʿah Compliance in Malaysia’s Digital Payment Systems: Evidence from Expert Interviews",
-      "publicationDate": "2026-09-22",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Wan Anis Wan Mohd Assrudin et al.",
-      "institution": "Universiti Utara Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Experts worry that Malaysian digital payment firms, especially non-bank ones, may not follow Shariah rules in practice.",
-      "fix": "Ten Shariah experts say rules exist, but non-bank payment providers have weak governance, data risks, and little consumer awareness.",
-      "practicalUseCase": "Non-bank payment apps may carry hidden Shariah gaps, so check who oversees an app before you use it.",
-      "limitation": "Only ten experts in Malaysia were interviewed, so the views do not cover users, regulators, or other countries.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
 }
