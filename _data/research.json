@@ -1,85 +1,153 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "papers": [
     {
-      "id": "hf:2612.09231",
-      "doi": "https://arxiv.org/abs/2612.09231",
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "publicationDate": "2026-12-04",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jason Toskov et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Most large AI models learn from text and flat images, so they handle 3D objects poorly.",
-      "fix": "One model trained on text, images, and many 3D formats matches or beats specialist methods on 3D generation.",
-      "practicalUseCase": "If this holds, one model can replace several single-purpose 3D tools, so test it before you build your own.",
-      "limitation": "Training scale is 1 billion parameters and 1 million objects, so larger or messier scenes remain untested.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.09231"
-    },
-    {
-      "id": "hf:2612.08451",
-      "doi": "https://arxiv.org/abs/2612.08451",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "publicationDate": "2026-12-04",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Hongjun Liu et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "AI agents that keep long visual histories pay growing costs in memory, cache, and run time.",
-      "fix": "A joint memory and cache controller matched full-history performance and cut run time by 61-87%.",
-      "practicalUseCase": "If this holds, long-running screen agents get much cheaper, so compress old visual history instead of keeping all of it.",
-      "limitation": "Tests cover two benchmarks only, so real apps may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.08451"
-    },
-    {
-      "id": "hf:2612.14114",
-      "doi": "https://arxiv.org/abs/2612.14114",
-      "title": "Preserving Task Principles in Recursive Self-Play",
+      "id": "hf:2612.12697",
+      "doi": "https://arxiv.org/abs/2612.12697",
+      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
       "publicationDate": "2026-12-08",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Runsheng Yu et al.",
+      "leadAuthor": "Dingcheng Zhen et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Language models that teach themselves with self-made tasks can forget rules they already followed.",
-      "fix": "A method that checks new learning against saved reference tasks gained 4.61 points on Qwen API-Bank.",
-      "practicalUseCase": "If this holds, self-improving models need checks for forgotten rules, so track rule adherence next to accuracy.",
-      "limitation": "Tests cover four benchmarks and two model families, so other models may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.14114"
+      "problem": "Live video tools cannot swap a performer for a new character fast enough while keeping motion and looks steady.",
+      "fix": "Loxi-Edit swaps a live performer for a reference character at 41 frames per second, with 397 ms delay per frame.",
+      "practicalUseCase": "Live character swaps now run in real time, so streamers can try them on multi-GPU hardware.",
+      "limitation": "The speed result needs four high-end GPUs, so a single home graphics card will not match it.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.12697"
     },
     {
-      "id": "hf:2612.17284",
-      "doi": "https://arxiv.org/abs/2612.17284",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "id": "hf:2612.18922",
+      "doi": "https://arxiv.org/abs/2612.18922",
+      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+      "publicationDate": "2026-12-10",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Shiyun Lang et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Image forgery detectors work only on one fake type, so new fake types slip past them.",
+      "fix": "TRACER raises evidence localization by 8.5% and judgment accuracy by 21.7%, with 93.6% zero-shot accuracy on new generators.",
+      "practicalUseCase": "One detector can now check many fake image types, so prefer such tools over one tool per type.",
+      "limitation": "The results come from benchmarks, so real-world fakes from future generators may still fool it.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.18922"
+    },
+    {
+      "id": "hf:2612.03355",
+      "doi": "https://arxiv.org/abs/2612.03355",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "publicationDate": "2026-12-01",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Yicheng Tao et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Teams cannot tell whether agents that pass hidden model states beat plain text messages.",
+      "fix": "No hidden-state method beat text; the best one trailed text by 11.81 points and sent 12,700 times more data.",
+      "practicalUseCase": "Plain text between agents is cheaper and scores better, so keep text messages in multi-agent apps for now.",
+      "limitation": "The test covered seven methods in two settings, so future designs may still change the result.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.03355"
+    },
+    {
+      "id": "hf:2612.17323",
+      "doi": "https://arxiv.org/abs/2612.17323",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
       "publicationDate": "2026-12-09",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jessica Bader et al.",
+      "leadAuthor": "Deheng Zhang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Tests that check if video models understand time direction may reward compression tricks instead.",
-      "fix": "Video compression leaves clues about time direction, and part of past test scores came from those clues.",
-      "practicalUseCase": "If this holds, some video model scores overstate real understanding, so test on videos without compression clues.",
-      "limitation": "The paper shows the shortcut exists, but it does not say how much score each model loses.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.17284"
+      "problem": "Video models can guess spatial answers from training bias instead of finding the real evidence in the frames.",
+      "fix": "Training the model to predict 3D boxes first, then answer from them, adds 13.1 points on ReVSI.",
+      "practicalUseCase": "Models that show their evidence answer spatial questions better, so ask for proof steps before trusting an answer.",
+      "limitation": "The gain is measured on one benchmark against one baseline, so other tasks may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.17323"
     },
     {
-      "id": "hf:2611.38678",
-      "doi": "https://arxiv.org/abs/2611.38678",
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-      "publicationDate": "2026-11-27",
+      "id": "hf:2612.18769",
+      "doi": "https://arxiv.org/abs/2612.18769",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "publicationDate": "2026-12-10",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jingyang Ou et al.",
+      "leadAuthor": "Lucian Gu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Teaching small video models from a causal teacher gave weaker students than a bidirectional teacher.",
-      "fix": "Scoring student videos under noisy history let a causal teacher produce a student that beats its own teacher.",
-      "practicalUseCase": "If this holds, causal teachers are viable for interactive video, so hide teacher context errors when distilling.",
-      "limitation": "Results come from one base model, Wan2.2-5B, so other models may not match.",
-      "fullTextUrl": "https://huggingface.co/papers/2611.38678"
+      "problem": "Existing tests grade a frozen AI agent on one task, so they miss whether agents improve themselves.",
+      "fix": "No single top research agent wins everywhere, and self-improvement lets a mid-tier agent match stronger fixed ones.",
+      "practicalUseCase": "A self-improving mid-tier agent can match a stronger fixed one, so test update loops before you buy a bigger model.",
+      "limitation": "Aggressive updates hurt results when the target model grows, so gains do not always carry over.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.18769"
+    },
+    {
+      "id": "https://openalex.org/W7236194377",
+      "doi": "https://doi.org/10.21098/jimf.v12i4.3350",
+      "title": "From Clicks to Credit: AI-Measured Halal Product Awareness and Halal Financing Depth across OIC Countries",
+      "publicationDate": "2026-11-18",
+      "venue": "Journal of Islamic Monetary Economics and Finance",
+      "leadAuthor": "Ismail Aremu Muhammed et al.",
+      "institution": "Universiti Brunei Darussalam",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Nobody knew if more online interest in halal products leads to more Islamic financing.",
+      "fix": "Across 16 OIC countries, more halal search interest raised total Islamic financing, mainly through Murabaha and Ijarah.",
+      "practicalUseCase": "Consumer demand drives simple Islamic contracts, so banks can track halal search trends to plan products.",
+      "limitation": "Effects on Mudarabah and Musharakah are weak, and search volume only stands in for real awareness.",
+      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
+    },
+    {
+      "id": "https://openalex.org/W7236250750",
+      "doi": "https://doi.org/10.21098/jimf.v12i4.2644",
+      "title": "Islamic Banking Products Accessibility and SME Performance: Evaluating Shari’ah-Compliant Financial Solutions for Somali Enterprises",
+      "publicationDate": "2026-11-18",
+      "venue": "Journal of Islamic Monetary Economics and Finance",
+      "leadAuthor": "Ali Yassin Sheikh Ali et al.",
+      "institution": "SIMAD University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Somali small businesses use Islamic banking, but it is unclear which access factors help their performance.",
+      "fix": "Low cost and easy access lift business performance most, access helps a little, and awareness alone adds little.",
+      "practicalUseCase": "Cheaper and easier Islamic banking helps small firms more than awareness drives, so banks should cut costs first.",
+      "limitation": "A one-time survey of owners in Baidoa shows links, not cause.",
+      "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
+    },
+    {
+      "id": "https://openalex.org/W7213873170",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1064",
+      "title": "Sharīʿah Compliance in Malaysia’s Digital Payment Systems: Evidence from Expert Interviews",
+      "publicationDate": "2026-09-22",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Wan Anis Wan Mohd Assrudin et al.",
+      "institution": "Universiti Utara Malaysia",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Malaysia has digital payment rules, but experts doubt that payment providers truly follow Shariah.",
+      "fix": "Ten experts said non-bank payment providers have weaker Shariah governance, and also raised data risks and low consumer awareness.",
+      "practicalUseCase": "Non-bank wallets may carry more Shariah risk, so check who audits a provider before you use it.",
+      "limitation": "Only ten interviews took part, so the views may not match the whole industry.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
+    },
+    {
+      "id": "https://openalex.org/W7213880368",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1406",
+      "title": "Interest Prohibitions and Contract Design in Medieval Christianity and Islam",
+      "publicationDate": "2026-09-22",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "İbrahim Halil Sugözü et al.",
+      "institution": "Şırnak University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Both medieval Christian and Islamic law banned interest, yet credit still grew, and nobody compared how.",
+      "fix": "Western Europe hid returns inside indirect contracts, while Islamic law placed returns in trade and partnership with clear risk sharing.",
+      "practicalUseCase": "Contract form decides if a deal avoids interest, so check who owns the asset and who bears the loss.",
+      "limitation": "It reads doctrine and secondary history only, with no new archives or counts of how common each form was.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
 }
