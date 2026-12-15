@@ -1,85 +1,53 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "papers": [
     {
-      "id": "hf:2612.12697",
-      "doi": "https://arxiv.org/abs/2612.12697",
-      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
-      "publicationDate": "2026-12-08",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Dingcheng Zhen et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Live video tools cannot swap a performer for a new character fast enough while keeping motion and looks steady.",
-      "fix": "Loxi-Edit swaps a live performer for a reference character at 41 frames per second, with 397 ms delay per frame.",
-      "practicalUseCase": "Live character swaps now run in real time, so streamers can try them on multi-GPU hardware.",
-      "limitation": "The speed result needs four high-end GPUs, so a single home graphics card will not match it.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.12697"
-    },
-    {
-      "id": "hf:2612.18922",
-      "doi": "https://arxiv.org/abs/2612.18922",
-      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
-      "publicationDate": "2026-12-10",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Shiyun Lang et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Image forgery detectors work only on one fake type, so new fake types slip past them.",
-      "fix": "TRACER raises evidence localization by 8.5% and judgment accuracy by 21.7%, with 93.6% zero-shot accuracy on new generators.",
-      "practicalUseCase": "One detector can now check many fake image types, so prefer such tools over one tool per type.",
-      "limitation": "The results come from benchmarks, so real-world fakes from future generators may still fool it.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.18922"
-    },
-    {
-      "id": "hf:2612.03355",
-      "doi": "https://arxiv.org/abs/2612.03355",
-      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "id": "hf:2612.04027",
+      "doi": "https://arxiv.org/abs/2612.04027",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
       "publicationDate": "2026-12-01",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yicheng Tao et al.",
+      "leadAuthor": "Sergio Burdisso et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Teams cannot tell whether agents that pass hidden model states beat plain text messages.",
-      "fix": "No hidden-state method beat text; the best one trailed text by 11.81 points and sent 12,700 times more data.",
-      "practicalUseCase": "Plain text between agents is cheaper and scores better, so keep text messages in multi-agent apps for now.",
-      "limitation": "The test covered seven methods in two settings, so future designs may still change the result.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.03355"
+      "problem": "Audio models with fixed answer slots lose accuracy when a question has more options than training did.",
+      "fix": "Optio scores options with a marker token and keeps 86-90% accuracy at 50 options; the old method fell to 22-24%.",
+      "practicalUseCase": "Audio models can now handle choice lists far longer than their training, so try it on large sorting tasks.",
+      "limitation": "The test used sound-clip questions and two model families, so other audio tasks may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.04027"
     },
     {
-      "id": "hf:2612.17323",
-      "doi": "https://arxiv.org/abs/2612.17323",
-      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
-      "publicationDate": "2026-12-09",
+      "id": "hf:2612.20086",
+      "doi": "https://arxiv.org/abs/2612.20086",
+      "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+      "publicationDate": "2026-12-11",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Deheng Zhang et al.",
+      "leadAuthor": "Krishna Rani et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Video models can guess spatial answers from training bias instead of finding the real evidence in the frames.",
-      "fix": "Training the model to predict 3D boxes first, then answer from them, adds 13.1 points on ReVSI.",
-      "practicalUseCase": "Models that show their evidence answer spatial questions better, so ask for proof steps before trusting an answer.",
-      "limitation": "The gain is measured on one benchmark against one baseline, so other tasks may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.17323"
+      "problem": "Teams lacked a real high school exam test for AI models that read both text and images.",
+      "fix": "On 9,856 real exam questions, reasoning models lead multiple-choice, but open-ended, image-based and worked-solution tasks stay hard across 22 models.",
+      "practicalUseCase": "Do not trust an AI model's answers on diagram or open-ended homework without checking them by hand.",
+      "limitation": "The results cover 22 models, and extra examples in the prompt helped only inconsistently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.20086"
     },
     {
-      "id": "hf:2612.18769",
-      "doi": "https://arxiv.org/abs/2612.18769",
-      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "id": "hf:2612.18270",
+      "doi": "https://arxiv.org/abs/2612.18270",
+      "title": "Continual Facial Deepfake Detection Using Relative Representations",
       "publicationDate": "2026-12-10",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Lucian Gu et al.",
+      "leadAuthor": "Gianluca Giuliani et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Existing tests grade a frozen AI agent on one task, so they miss whether agents improve themselves.",
-      "fix": "No single top research agent wins everywhere, and self-improvement lets a mid-tier agent match stronger fixed ones.",
-      "practicalUseCase": "A self-improving mid-tier agent can match a stronger fixed one, so test update loops before you buy a bigger model.",
-      "limitation": "Aggressive updates hurt results when the target model grows, so gains do not always carry over.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.18769"
+      "problem": "Deepfake detectors forget old fakes when they learn new ones, because new fake methods leave different traces.",
+      "fix": "CFD-RR compares each face to fixed real-face anchors, so detectors forget less and train only a small classifier.",
+      "practicalUseCase": "Teams can update detectors for new fake types without storing old samples, so updates stay light.",
+      "limitation": "Results come from two benchmarks and a few rival methods, so real-world performance is unproven.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.18270"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -92,10 +60,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew if more online interest in halal products leads to more Islamic financing.",
-      "fix": "Across 16 OIC countries, more halal search interest raised total Islamic financing, mainly through Murabaha and Ijarah.",
-      "practicalUseCase": "Consumer demand drives simple Islamic contracts, so banks can track halal search trends to plan products.",
-      "limitation": "Effects on Mudarabah and Musharakah are weak, and search volume only stands in for real awareness.",
+      "problem": "Nobody knew whether consumer interest in halal products drives how much Islamic financing banks provide.",
+      "fix": "Across 16 OIC countries in 2014-2023, more halal online searches raised Islamic financing, mainly through Murabaha and Ijarah.",
+      "practicalUseCase": "Consumer demand leads financing, so lenders should watch search trends and offer simple contracts first.",
+      "limitation": "The effect on partnership contracts like Mudarabah and Musharakah is weak, and search volume only proxies awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -109,10 +77,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses use Islamic banking, but it is unclear which access factors help their performance.",
-      "fix": "Low cost and easy access lift business performance most, access helps a little, and awareness alone adds little.",
-      "practicalUseCase": "Cheaper and easier Islamic banking helps small firms more than awareness drives, so banks should cut costs first.",
-      "limitation": "A one-time survey of owners in Baidoa shows links, not cause.",
+      "problem": "Somali small businesses lacked evidence on which parts of Shari'ah-compliant banking access actually lift their performance.",
+      "fix": "In Baidoa, affordability and ease of access drive small-business performance most, while general access helps less and awareness helps little.",
+      "practicalUseCase": "Cheaper, easier Islamic banking helps firms more than awareness campaigns, so banks should cut costs and simplify service.",
+      "limitation": "One survey in Baidoa shows links, not cause, and may not fit other places.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -126,28 +94,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has digital payment rules, but experts doubt that payment providers truly follow Shariah.",
-      "fix": "Ten experts said non-bank payment providers have weaker Shariah governance, and also raised data risks and low consumer awareness.",
-      "practicalUseCase": "Non-bank wallets may carry more Shariah risk, so check who audits a provider before you use it.",
-      "limitation": "Only ten interviews took part, so the views may not match the whole industry.",
+      "problem": "Malaysia's digital payment services have unclear Shari'ah compliance, especially among non-bank providers with weaker governance.",
+      "fix": "Ten Shari'ah experts found compliance gaps remain, mainly among non-bank payment providers, plus data and technology weaknesses.",
+      "practicalUseCase": "Providers need stronger Shari'ah governance and clearer monitoring, so check who audits your payment app.",
+      "limitation": "Only ten Shari'ah professionals in Malaysia were interviewed, so views of regulators, providers and users are missing.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
-    },
-    {
-      "id": "https://openalex.org/W7213880368",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1406",
-      "title": "Interest Prohibitions and Contract Design in Medieval Christianity and Islam",
-      "publicationDate": "2026-09-22",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "İbrahim Halil Sugözü et al.",
-      "institution": "Şırnak University",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Both medieval Christian and Islamic law banned interest, yet credit still grew, and nobody compared how.",
-      "fix": "Western Europe hid returns inside indirect contracts, while Islamic law placed returns in trade and partnership with clear risk sharing.",
-      "practicalUseCase": "Contract form decides if a deal avoids interest, so check who owns the asset and who bears the loss.",
-      "limitation": "It reads doctrine and secondary history only, with no new archives or counts of how common each form was.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1406"
     }
   ]
 }
