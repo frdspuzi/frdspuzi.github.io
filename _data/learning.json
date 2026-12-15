@@ -1,12 +1,12 @@
 {
   "learnings": [
     {
-      "question": "Which researcher is credited with the 1971 observation that \"a wealth of information creates a poverty of attention\" — that abundant information inevitably consumes the scarce resource of human attention?",
+      "question": "Which 20th-century social scientist and Nobel laureate is credited with a 1971 observation that in an information-rich world, information consumes the attention of its recipients?",
       "options": [
         "Herbert Simon",
-        "Alvin Toffler",
         "Daniel Kahneman",
-        "Nicholas Carr"
+        "Milton Friedman",
+        "Peter Drucker"
       ],
       "correctIndex": 0,
       "learning": "Herbert Simon observed in 1971 that in an information-rich world, the wealth of information creates a scarcity of attention, since information consumes the attention of its recipients.",
@@ -15,127 +15,127 @@
       "category": "general"
     },
     {
-      "question": "A software engineer built an automated script that pulls new videos from his trusted YouTube channels every day and filters out any that fail one specific test before they reach his feed. What does that filtering question check for?",
+      "question": "In the collection known as 40 Hadith an-Nawawi, Hadith 12 states that part of the perfection of a person's Islam is doing what?",
       "options": [
-        "Whether the video runs under 20 minutes",
-        "Whether the channel uploads daily",
-        "Whether a Muslim, Malaysian software engineer early in his career would actually benefit from watching it",
-        "Whether the video has over 10,000 views"
+        "Giving charity daily",
+        "Reciting the Quran daily",
+        "Leaving that which does not concern him",
+        "Visiting the sick often"
       ],
       "correctIndex": 2,
-      "learning": "A daily automated script asks one question of every new video before letting it through: \"Would a Muslim, Malaysian software engineer early in his career actually benefit from watching this?\" If the answer is no, the video is dropped.",
+      "learning": "Hadith 12 of 40 Hadith an-Nawawi states: \"Part of the perfection of one's Islam is his leaving that which does not concern him,\" used as a basis for limiting distractions that don't deserve one's attention.",
       "articleTitle": "Everybody wants your attention, but not everything deserves it.",
       "articleUrl": "https://medium.com/@frdspuzi/everybody-wants-your-attention-but-not-everything-deserves-it-bc77dd20079b?source=rss-57690523ab0c------2",
       "category": "general"
     },
     {
-      "question": "Which 19th-century psychologist is credited with first demonstrating that people forget roughly 80% of newly learned information within 24 hours unless they actively work to recall it?",
+      "question": "Which 19th-century German psychologist, working in the 1880s, demonstrated that people forget roughly 80% of newly learned information within 24 hours unless they actively recall it?",
       "options": [
-        "B.F. Skinner",
         "Hermann Ebbinghaus",
         "Ivan Pavlov",
-        "William James"
+        "B.F. Skinner",
+        "Wilhelm Wundt"
       ],
-      "correctIndex": 1,
-      "learning": "Back in the 1880s, Hermann Ebbinghaus proved that we forget about 80% of what we learn within 24 hours unless we actively force ourselves to recall it — which is why re-reading notes is far weaker than being quizzed on them.",
+      "correctIndex": 0,
+      "learning": "Hermann Ebbinghaus proved in the 1880s that we forget about 80% of what we learn within 24 hours unless we actively force ourselves to recall it, the basis for spaced repetition.",
       "articleTitle": "Is Your Brain the Worst Place to Store Ideas? Why I Built a Second One",
       "articleUrl": "https://medium.com/@frdspuzi/is-your-brain-the-worst-place-to-store-ideas-why-i-built-a-second-one-82aba770b097?source=rss-57690523ab0c------2",
       "category": "productivity"
     },
     {
-      "question": "In the Scrum framework, which artifact visualizes a Sprint's progress by showing the remaining work and helping the team track whether it's on schedule?",
+      "question": "In the Scrum agile framework, which artifact visualizes a sprint's progress and shows how much work remains, helping track whether the team is on schedule?",
       "options": [
-        "Sprint Backlog",
-        "Burndown Chart",
         "Product Backlog",
+        "Burndown Chart",
+        "Sprint Backlog",
         "Kanban Board"
       ],
       "correctIndex": 1,
-      "learning": "The Burndown Chart is one of Scrum's three artifacts; it visualizes the progress of the Sprint, shows remaining work, and helps track whether the team is on schedule.",
+      "learning": "The Burndown Chart is one of Scrum's three key artifacts; it visualizes the progress of the Sprint and shows remaining work to help track if the team is on schedule.",
       "articleTitle": "What is Scrum?",
       "articleUrl": "https://medium.com/@frdspuzi/what-is-scrum-b1a27cd34327?source=rss-57690523ab0c------2",
       "category": "software"
     },
     {
-      "question": "In Islamic theology, what is the Arabic term for humanity's role as steward or caretaker of the Earth, responsible for preserving faith and fostering unity?",
+      "question": "In Islamic theology, what is the Arabic term for humanity's role as steward or caretaker of the Earth, referenced in Quran 2:30?",
       "options": [
-        "Ummah",
         "Shura",
-        "Taqwa",
-        "Khalifah"
-      ],
-      "correctIndex": 3,
-      "learning": "Khalifah refers to the role of humans as caretakers of Allah's creation, a responsibility that goes beyond personal actions to preserving faith and fostering unity within the community.",
-      "articleTitle": "Ever Wondered Why We’re Here?",
-      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "A framework describing life's purpose through worship and stewardship identifies a third role centered on free will and accountability. What is that third role?",
-      "options": [
-        "Building generational wealth",
-        "Performing pilgrimage",
-        "Seeking advanced religious knowledge",
-        "Life as a test of faith and conduct"
-      ],
-      "correctIndex": 3,
-      "learning": "Beyond worship and stewardship (khalifah), life itself is framed as a test of faith and conduct, where free will brings accountability and every action shapes one's eternal outcome.",
-      "articleTitle": "Ever Wondered Why We’re Here?",
-      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "In the PCIe power management specification, which link state represents a device that is fully powered on and actively transmitting data, with no power saving applied at all?",
-      "options": [
-        "L2",
-        "L1.0",
-        "L0",
-        "L0s"
+        "Ummah",
+        "Khalifah",
+        "Taqwa"
       ],
       "correctIndex": 2,
-      "learning": "L0 is the active state in PCIe power management: the device is fully operational and transmitting data, comparable to a computer fully powered on with no power saving.",
+      "learning": "Khalifah refers to humanity's role as caretaker of Allah's creation, a responsibility that goes beyond personal actions to preserving faith and fostering unity within the community, per Quran 2:30.",
+      "articleTitle": "Ever Wondered Why We’re Here?",
+      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "Quran 99:7-8 teaches that even the smallest unit of good or evil, measured using which unit of weight, will be seen and accounted for?",
+      "options": [
+        "A mustard seed",
+        "A grain of sand",
+        "An atom's weight",
+        "A drop of water"
+      ],
+      "correctIndex": 2,
+      "learning": "Quran 99:7-8 states: \"So whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it,\" emphasizing that no deed, however small, goes unaccounted for.",
+      "articleTitle": "Ever Wondered Why We’re Here?",
+      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "In PCIe link power management, which sub-state of L1 powers down the most components for maximum energy savings, at the cost of the longest wake-up delay within L1?",
+      "options": [
+        "L0s",
+        "L1.1",
+        "L1.0",
+        "L1.2"
+      ],
+      "correctIndex": 3,
+      "learning": "L1.2 is the deepest power-saving sub-state within L1, where even more components are turned off than L1.0 or L1.1, maximizing power savings at the cost of the longest delay in resuming activity within L1.",
       "articleTitle": "Power Management States in the context of PCIe",
       "articleUrl": "https://medium.com/@frdspuzi/power-management-states-in-the-context-of-pcie-b6af49e24856?source=rss-57690523ab0c------2",
       "category": "uncategorized"
     },
     {
-      "question": "In Islamic theology, what term refers to Allah's complete, pre-written, eternal plan encompassing every event that will ever happen?",
+      "question": "In Islamic theology, what term describes the actual unfolding of events in a person's life as they happen, shaped by their actions and decisions — as distinct from Allah's eternal, preordained plan?",
       "options": [
-        "Qada'",
-        "Taqwa",
         "Qadr",
-        "Tawakkul"
+        "Qada'",
+        "Tawakkul",
+        "Taqwa"
+      ],
+      "correctIndex": 1,
+      "learning": "Qada' refers to the actual occurrence of events in our lives as they unfold through our actions and decisions, distinct from Qadr, which is Allah's complete and eternal preordained knowledge of all events.",
+      "articleTitle": "The Art of Qada’ and Qadr",
+      "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "The Quranic verse stating that Allah does not change the condition of a people until they change what is within themselves is found in which chapter?",
+      "options": [
+        "Surah Yusuf",
+        "Surah Al-Baqarah",
+        "Surah Ar-Ra'd",
+        "Surah Al-Kahf"
       ],
       "correctIndex": 2,
-      "learning": "Qadr is everything Allah has planned and written for life, including all events big or small — encompassing His complete and eternal knowledge of everything that will ever happen.",
+      "learning": "Surah Ar-Ra'd (13:11) states: \"Indeed, Allah does not change the condition of a people until they change what is in themselves,\" cited as the basis for how one's actions can alter their Qada'.",
       "articleTitle": "The Art of Qada’ and Qadr",
       "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "According to the concept of Qada' in Islamic theology, what is capable of actually influencing or altering the events that unfold in a person's life?",
+      "question": "A data analysis applying the 80/20 Pareto Principle to word frequency in the Quran found that the 20 most frequently occurring Arabic words account for approximately what percentage of the entire text?",
       "options": [
-        "Only the ruling of a religious scholar",
-        "Sincere supplication (dua) and one's own actions",
-        "Nothing — Qada' is entirely fixed and unchangeable",
-        "Astrological timing"
+        "20.83%",
+        "50%",
+        "80%",
+        "35%"
       ],
-      "correctIndex": 1,
-      "learning": "Qada', the actual unfolding of events, can be influenced or altered by sincere dua and one's own actions — though that very change was always already known to Allah as part of His Qadr.",
-      "articleTitle": "The Art of Qada’ and Qadr",
-      "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "A Python-based word-frequency analysis of the Quran found that the top 20 most frequently occurring words account for roughly what percentage of its total word count?",
-      "options": [
-        "~35%",
-        "~20.83%",
-        "~50%",
-        "~80%"
-      ],
-      "correctIndex": 1,
-      "learning": "Applying the 80/20 Pareto Principle to the Quran's word frequency showed the top 20 most-repeated words only accumulate to about 20.83% of the text, not the 80% the Pareto Principle might suggest.",
+      "correctIndex": 0,
+      "learning": "Despite the Pareto Principle's usual 80/20 pattern, the top 20 most frequent words in the Quran accumulate to only about 20.83% of the text, not 80%.",
       "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
       "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
       "category": "islam"
@@ -143,73 +143,73 @@
     {
       "question": "In Arabic script, what is the term for the small diacritical marks placed above or below letters to indicate vowel sounds and pronunciation?",
       "options": [
-        "Tafsir",
-        "Tajwid",
+        "Tajweed",
+        "Hamza",
         "Tashkeel",
-        "Isnad"
+        "Naskh"
       ],
       "correctIndex": 2,
-      "learning": "Tashkeel are small markings placed above or below Arabic letters to indicate which vowel sound to use; without them, reading Arabic text correctly becomes much trickier.",
+      "learning": "Tashkeel are small markings placed above or below Arabic letters to indicate vowel sounds; without them, Arabic text can be ambiguous since identical spellings can carry different pronunciations.",
       "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
       "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "In a personal framework for recognizing \"barakah\" (blessing) in one's life, growth isn't the only sign it's present. Which of the following is also listed as a sign of barakah?",
+      "question": "In a personal reflection on career transitions, what professional role did the writer complete a one-year traineeship contract in, immediately before receiving a full-time Software Engineer job offer?",
       "options": [
-        "A promotion at work",
-        "Doors opening when they shouldn't have",
-        "A sudden spike in income",
-        "Viral social media attention"
+        "Mechanical Engineer",
+        "Validation Engineer",
+        "Business Analyst",
+        "Quality Assurance Engineer"
       ],
       "correctIndex": 1,
-      "learning": "Barakah doesn't only look like growth — it can also show up as stability, small efforts that never stop, or things you can't see: peace, ease, and doors opening when they shouldn't.",
+      "learning": "A personal reflection describes finishing a one-year graduate traineeship contract as a Validation Engineer without another job lined up, then receiving a full-time Software Engineer offer, seen as an example of Barakah showing up as continuity.",
       "articleTitle": "The Barakah Effect",
       "articleUrl": "/books/the-barakah-effect/",
       "category": "Books"
     },
     {
-      "question": "A reflection on \"Hustle Culture\" traces it to five root pillars: materialism, individualism, capitalism, consumerism, and one more. What is that fifth pillar?",
+      "question": "A personal reflection on \"Hustle Culture\" traces it back to five pillars: materialism, individualism, capitalism, consumerism, and which fifth factor?",
       "options": [
-        "Fear of death",
-        "Envy",
-        "Greed",
-        "Pride"
+        "Social comparison",
+        "Scarcity mindset",
+        "Desire for fame",
+        "Fear of death"
       ],
-      "correctIndex": 0,
-      "learning": "When work becomes the centre of life, it crowds out faith, family and health — this \"Hustle Culture\" is traced to five pillars: materialism, individualism, capitalism, consumerism, and fear of death.",
+      "correctIndex": 3,
+      "learning": "Hustle Culture is traced to five pillars: materialism, individualism, capitalism, consumerism and fear of death, contrasted with Barakah Culture where the goal is accumulating good deeds rather than wealth.",
       "articleTitle": "The Barakah Effect",
       "articleUrl": "/books/the-barakah-effect/",
       "category": "Books"
     },
     {
-      "question": "A reflection on unearned, hard-to-copy advantages that help people get ahead describes the core concept using an analogy to something that defends a castle. What is that analogy?",
+      "question": "In a personal reflection on \"unfair advantages,\" which specific trait does the writer identify as the one he actually puts to active use, developed from moving between many places and schools and meeting many kinds of people?",
       "options": [
-        "A moat",
-        "A drawbridge",
-        "A watchtower",
-        "A fortress wall"
+        "Curiosity",
+        "Discipline",
+        "Empathy",
+        "Patience"
       ],
-      "correctIndex": 0,
-      "learning": "An unfair advantage puts you ahead and can't easily be copied or bought — it's described as being like a moat around a castle.",
+      "correctIndex": 2,
+      "learning": "The writer identifies empathy as the unfair advantage he actually uses, developed from moving place to place and school to school and meeting all kinds of people, which helps him understand users who think differently than he does.",
       "articleTitle": "The Unfair Advantage",
       "articleUrl": "/books/the-unfair-advantage/",
       "category": "Books"
     },
     {
-      "question": "A reflection on talent versus skill argues that one specific trait comes before talent and determines whether someone pours in the hours needed to get good at something. What is that trait?",
+      "question": "According to a personal account of launching a halal-food-focused mapping app, approximately how many unique visitors did it reach in its first month, after being featured in an online article?",
       "options": [
-        "Luck",
-        "Discipline",
-        "Interest",
-        "Confidence"
+        "9,000+",
+        "90,000+",
+        "1,000+",
+        "900+"
       ],
-      "correctIndex": 2,
-      "learning": "What comes naturally isn't talent, it's interest — if you're interested in something you'll pour hours into it and eventually get good at it, and exposure to new things is what leads to that interest in the first place.",
+      "correctIndex": 0,
+      "learning": "A personal account describes the app reaching 9k+ unique visitors in its first month after being featured in an article, taken as proof the idea was worth keeping.",
       "articleTitle": "The Unfair Advantage",
       "articleUrl": "/books/the-unfair-advantage/",
       "category": "Books"
     }
   ],
-  "fetchedAt": "2026-12-14T22:33:45.131Z"
+  "fetchedAt": "2026-12-15T22:34:29.405Z"
 }
