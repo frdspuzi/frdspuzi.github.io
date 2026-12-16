@@ -1,53 +1,69 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "papers": [
     {
-      "id": "hf:2612.04027",
-      "doi": "https://arxiv.org/abs/2612.04027",
-      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
-      "publicationDate": "2026-12-01",
+      "id": "hf:2612.21921",
+      "doi": "https://arxiv.org/abs/2612.21921",
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "publicationDate": "2026-12-13",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Sergio Burdisso et al.",
+      "leadAuthor": "Yifan Cheng et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Audio models with fixed answer slots lose accuracy when a question has more options than training did.",
-      "fix": "Optio scores options with a marker token and keeps 86-90% accuracy at 50 options; the old method fell to 22-24%.",
-      "practicalUseCase": "Audio models can now handle choice lists far longer than their training, so try it on large sorting tasks.",
-      "limitation": "The test used sound-clip questions and two model families, so other audio tasks may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.04027"
+      "problem": "Voice agents struggle to know when a person has finished speaking, so they talk over users or wait too long.",
+      "fix": "Fish Audio's open detector takes 7.5 ms per chunk alone and 53.3 ms (99th percentile) across 640 sessions.",
+      "practicalUseCase": "Real-time voice apps can now detect turn ends at low delay, so test it before building your own.",
+      "limitation": "Timing comes from the authors' own server on one NVIDIA H200, so other hardware may give different numbers.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.21921"
     },
     {
-      "id": "hf:2612.20086",
-      "doi": "https://arxiv.org/abs/2612.20086",
-      "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
-      "publicationDate": "2026-12-11",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Krishna Rani et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Teams lacked a real high school exam test for AI models that read both text and images.",
-      "fix": "On 9,856 real exam questions, reasoning models lead multiple-choice, but open-ended, image-based and worked-solution tasks stay hard across 22 models.",
-      "practicalUseCase": "Do not trust an AI model's answers on diagram or open-ended homework without checking them by hand.",
-      "limitation": "The results cover 22 models, and extra examples in the prompt helped only inconsistently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.20086"
-    },
-    {
-      "id": "hf:2612.18270",
-      "doi": "https://arxiv.org/abs/2612.18270",
-      "title": "Continual Facial Deepfake Detection Using Relative Representations",
+      "id": "hf:2612.18018",
+      "doi": "https://arxiv.org/abs/2612.18018",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
       "publicationDate": "2026-12-10",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Gianluca Giuliani et al.",
+      "leadAuthor": "Ting Sun et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Deepfake detectors forget old fakes when they learn new ones, because new fake methods leave different traces.",
-      "fix": "CFD-RR compares each face to fixed real-face anchors, so detectors forget less and train only a small classifier.",
-      "practicalUseCase": "Teams can update detectors for new fake types without storing old samples, so updates stay light.",
-      "limitation": "Results come from two benchmarks and a few rival methods, so real-world performance is unproven.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.18270"
+      "problem": "Many new language models lack fast runtime support, because engines need custom code for each model design.",
+      "fix": "InferGen builds fast code in under 30 seconds and speeds up unsupported models by up to 789.1 times.",
+      "practicalUseCase": "New models no longer wait for engine support, so try InferGen on any model you want to serve.",
+      "limitation": "The 789.1 times gain compares against a slow baseline, and tests covered only nine models.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.18018"
+    },
+    {
+      "id": "hf:2612.20218",
+      "doi": "https://arxiv.org/abs/2612.20218",
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "publicationDate": "2026-12-11",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Faisal Ahmed et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Tests for AI that tracks objects as cameras turn report one score, which hides guessing from the stated turn alone.",
+      "fix": "A blind system seeing only the turn scored 72.3%; no top model beats 50% at 90 or 180 degrees.",
+      "practicalUseCase": "Models look better at tracking objects than they are, so judge them by accuracy per camera turn.",
+      "limitation": "The 12,786 questions come from simulated indoor scenes, so real-world video may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.20218"
+    },
+    {
+      "id": "hf:2612.24482",
+      "doi": "https://arxiv.org/abs/2612.24482",
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "publicationDate": "2026-12-14",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Filip Wolf et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Satellite image models usually get heavy add-on decoders, which assume features already suit the task, but they do not always.",
+      "fix": "A light add-on beat standard UPerNet fine-tuning on seven satellite datasets while using much less memory and compute.",
+      "practicalUseCase": "Heavy decoders may waste compute on satellite maps, so try a light add-on first.",
+      "limitation": "Tests covered only optical and multispectral images, so radar or other sensor data may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.24482"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -60,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether consumer interest in halal products drives how much Islamic financing banks provide.",
-      "fix": "Across 16 OIC countries in 2014-2023, more halal online searches raised Islamic financing, mainly through Murabaha and Ijarah.",
-      "practicalUseCase": "Consumer demand leads financing, so lenders should watch search trends and offer simple contracts first.",
-      "limitation": "The effect on partnership contracts like Mudarabah and Musharakah is weak, and search volume only proxies awareness.",
+      "problem": "Nobody knew whether more online interest in halal products leads to more Islamic financing in OIC countries.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches raised total Islamic financing, mostly through Murabaha and Ijarah.",
+      "practicalUseCase": "Banks can read halal search interest as a demand signal, so push simple Murabaha and Ijarah products first.",
+      "limitation": "Search volume stands in for awareness, and shared-risk contracts like Mudarabah and Musharakah showed only weak effects.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -77,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses lacked evidence on which parts of Shari'ah-compliant banking access actually lift their performance.",
-      "fix": "In Baidoa, affordability and ease of access drive small-business performance most, while general access helps less and awareness helps little.",
-      "practicalUseCase": "Cheaper, easier Islamic banking helps firms more than awareness campaigns, so banks should cut costs and simplify service.",
-      "limitation": "One survey in Baidoa shows links, not cause, and may not fit other places.",
+      "problem": "Owners of small firms in Baidoa, Somalia could not tell which parts of Islamic banking access improve results.",
+      "fix": "A survey of small business owners found affordability and ease of access drive performance most; awareness has little direct effect.",
+      "practicalUseCase": "Cheaper, simpler Islamic banking helps small firms more than awareness campaigns, so banks and regulators should cut costs and steps.",
+      "limitation": "The survey covers one city, Baidoa, at one point in time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -94,10 +110,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia's digital payment services have unclear Shari'ah compliance, especially among non-bank providers with weaker governance.",
-      "fix": "Ten Shari'ah experts found compliance gaps remain, mainly among non-bank payment providers, plus data and technology weaknesses.",
-      "practicalUseCase": "Providers need stronger Shari'ah governance and clearer monitoring, so check who audits your payment app.",
-      "limitation": "Only ten Shari'ah professionals in Malaysia were interviewed, so views of regulators, providers and users are missing.",
+      "problem": "Studies of Malaysia's digital payments cover adoption and rules, but not whether firms follow Shari'ah in practice.",
+      "fix": "Ten Shari'ah experts still doubt compliance in practice, mainly at non-bank payment providers with less established governance.",
+      "practicalUseCase": "Payment firms need stronger Shari'ah governance and clearer monitoring, so ask non-bank payment apps how they check compliance.",
+      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not match regulators, providers, or users.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
