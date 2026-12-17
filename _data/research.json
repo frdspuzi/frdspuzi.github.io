@@ -1,69 +1,85 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "papers": [
     {
-      "id": "hf:2612.21921",
-      "doi": "https://arxiv.org/abs/2612.21921",
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "publicationDate": "2026-12-13",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yifan Cheng et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Voice agents struggle to know when a person has finished speaking, so they talk over users or wait too long.",
-      "fix": "Fish Audio's open detector takes 7.5 ms per chunk alone and 53.3 ms (99th percentile) across 640 sessions.",
-      "practicalUseCase": "Real-time voice apps can now detect turn ends at low delay, so test it before building your own.",
-      "limitation": "Timing comes from the authors' own server on one NVIDIA H200, so other hardware may give different numbers.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.21921"
-    },
-    {
-      "id": "hf:2612.18018",
-      "doi": "https://arxiv.org/abs/2612.18018",
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "id": "hf:2612.14252",
+      "doi": "https://arxiv.org/abs/2612.14252",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
       "publicationDate": "2026-12-10",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Ting Sun et al.",
+      "leadAuthor": "Daniel Wang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Many new language models lack fast runtime support, because engines need custom code for each model design.",
-      "fix": "InferGen builds fast code in under 30 seconds and speeds up unsupported models by up to 789.1 times.",
-      "practicalUseCase": "New models no longer wait for engine support, so try InferGen on any model you want to serve.",
-      "limitation": "The 789.1 times gain compares against a slow baseline, and tests covered only nine models.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.18018"
+      "problem": "Robots and vision agents cannot tell where objects are in 3D when the views show them only in part.",
+      "fix": "BEEP predicts each object's 3D position, size, and angle with uncertainty, and beats prior methods by 8.1 points on ReVSI.",
+      "practicalUseCase": "Agents can now know when they are unsure and look again, so test uncertainty-based exploration in your own agent.",
+      "limitation": "The authors report results on benchmarks, including one they built themselves, so real-world scenes may score lower.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.14252"
     },
     {
-      "id": "hf:2612.20218",
-      "doi": "https://arxiv.org/abs/2612.20218",
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "id": "hf:2612.22634",
+      "doi": "https://arxiv.org/abs/2612.22634",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "publicationDate": "2026-12-13",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Zifei Shan et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Agents make many small decisions, like picking skills and checking answers, but no test covers all of them.",
+      "fix": "AS1Bench has 15,696 items; 18 decision models score 44.3% to 76.2%, and 17 score lower on agent-native items.",
+      "practicalUseCase": "Small decision models still fail at checking long task runs, so do not trust them blindly as agent judges.",
+      "limitation": "Two frontier language models checked the items, so their own blind spots may shape the test.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.22634"
+    },
+    {
+      "id": "hf:2612.19799",
+      "doi": "https://arxiv.org/abs/2612.19799",
+      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
       "publicationDate": "2026-12-11",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Faisal Ahmed et al.",
+      "leadAuthor": "Denys Iliash et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Tests for AI that tracks objects as cameras turn report one score, which hides guessing from the stated turn alone.",
-      "fix": "A blind system seeing only the turn scored 72.3%; no top model beats 50% at 90 or 180 degrees.",
-      "practicalUseCase": "Models look better at tracking objects than they are, so judge them by accuracy per camera turn.",
-      "limitation": "The 12,786 questions come from simulated indoor scenes, so real-world video may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.20218"
+      "problem": "Computer models struggle to move a whole body and fingers together while opening doors and drawers.",
+      "fix": "FullDexArt reaches 87% replay success on ParaHome, versus 30% for the best baseline.",
+      "practicalUseCase": "Animation and robot teams get far more reliable hand-object motion, so try it for synthetic training data.",
+      "limitation": "Most results come from simulation, and the real-robot test is only a demonstration.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.19799"
     },
     {
-      "id": "hf:2612.24482",
-      "doi": "https://arxiv.org/abs/2612.24482",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "id": "hf:2612.24939",
+      "doi": "https://arxiv.org/abs/2612.24939",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
       "publicationDate": "2026-12-14",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Filip Wolf et al.",
+      "leadAuthor": "Jixin Yan et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Satellite image models usually get heavy add-on decoders, which assume features already suit the task, but they do not always.",
-      "fix": "A light add-on beat standard UPerNet fine-tuning on seven satellite datasets while using much less memory and compute.",
-      "practicalUseCase": "Heavy decoders may waste compute on satellite maps, so try a light add-on first.",
-      "limitation": "Tests covered only optical and multispectral images, so radar or other sensor data may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.24482"
+      "problem": "Robots cannot safely trial and error in the real world, because mistakes can be costly and permanent.",
+      "fix": "RehearseBot rehearses each program in a simulated copy of the scene and reaches 75% task success versus 40%.",
+      "practicalUseCase": "Testing robot code in a sandbox first beats acting blind, so add a rehearsal step before real execution.",
+      "limitation": "Tests ran on eight long tasks and twelve safety tasks in three simulated benchmarks, not real robots.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.24939"
+    },
+    {
+      "id": "hf:2612.25016",
+      "doi": "https://arxiv.org/abs/2612.25016",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "publicationDate": "2026-12-14",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Yidong Huang et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Video editing tools cannot tell wanted changes from damage, because current scores miss small shape and motion errors.",
+      "fix": "IDEdit scores 0.835 AUROC at spotting damage, and its data filter lifts Kiwi-Edit accuracy from 42.4% to 58.2%.",
+      "practicalUseCase": "A better damage score gives better training data, so filter your edit data with a structure-aware score.",
+      "limitation": "Results come from about 2,000 edited videos and one base model, Kiwi-Edit.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.25016"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +92,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether more online interest in halal products leads to more Islamic financing in OIC countries.",
-      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches raised total Islamic financing, mostly through Murabaha and Ijarah.",
-      "practicalUseCase": "Banks can read halal search interest as a demand signal, so push simple Murabaha and Ijarah products first.",
-      "limitation": "Search volume stands in for awareness, and shared-risk contracts like Mudarabah and Musharakah showed only weak effects.",
+      "problem": "Banks and regulators do not know whether consumer interest in halal products drives demand for Islamic financing.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches raised Islamic financing, mostly through Murabaha and Ijarah.",
+      "practicalUseCase": "Demand follows consumer interest, so push simple, consumer-friendly contracts first where halal search interest is rising.",
+      "limitation": "Search intensity only stands in for awareness, and the sample covers 16 countries.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +109,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Owners of small firms in Baidoa, Somalia could not tell which parts of Islamic banking access improve results.",
-      "fix": "A survey of small business owners found affordability and ease of access drive performance most; awareness has little direct effect.",
-      "practicalUseCase": "Cheaper, simpler Islamic banking helps small firms more than awareness campaigns, so banks and regulators should cut costs and steps.",
-      "limitation": "The survey covers one city, Baidoa, at one point in time, so it shows links, not cause.",
+      "problem": "Somali small businesses do not know which parts of Shari'ah-compliant banking actually help their results.",
+      "fix": "Affordability and ease of access drive business performance most, while awareness alone has little direct effect.",
+      "practicalUseCase": "Cheaper and simpler services help small firms more than awareness drives, so banks should cut costs and steps first.",
+      "limitation": "The survey covers business owners in one city, Baidoa, so results may not hold elsewhere.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,10 +126,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Studies of Malaysia's digital payments cover adoption and rules, but not whether firms follow Shari'ah in practice.",
-      "fix": "Ten Shari'ah experts still doubt compliance in practice, mainly at non-bank payment providers with less established governance.",
-      "practicalUseCase": "Payment firms need stronger Shari'ah governance and clearer monitoring, so ask non-bank payment apps how they check compliance.",
-      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not match regulators, providers, or users.",
+      "problem": "Malaysia has rules for digital payments, but experts doubt that payment providers follow Shari'ah in practice.",
+      "fix": "Ten Shari'ah experts say compliance worries remain, mostly at non-bank payment providers with weaker governance.",
+      "practicalUseCase": "Weak oversight at non-bank apps puts users at risk, so check a provider's Shari'ah governance before you use it.",
+      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not match regulators or users.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
