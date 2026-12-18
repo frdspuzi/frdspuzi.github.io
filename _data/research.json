@@ -1,85 +1,69 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "papers": [
     {
-      "id": "hf:2612.14252",
-      "doi": "https://arxiv.org/abs/2612.14252",
-      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-      "publicationDate": "2026-12-10",
+      "id": "hf:2612.26671",
+      "doi": "https://arxiv.org/abs/2612.26671",
+      "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
+      "publicationDate": "2026-12-15",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Daniel Wang et al.",
+      "leadAuthor": "Mingyi Shi et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Robots and vision agents cannot tell where objects are in 3D when the views show them only in part.",
-      "fix": "BEEP predicts each object's 3D position, size, and angle with uncertainty, and beats prior methods by 8.1 points on ReVSI.",
-      "practicalUseCase": "Agents can now know when they are unsure and look again, so test uncertainty-based exploration in your own agent.",
-      "limitation": "The authors report results on benchmarks, including one they built themselves, so real-world scenes may score lower.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.14252"
+      "problem": "Computer-generated character motion often looks like moves no real body could perform.",
+      "fix": "Training the generator and its tracker together made characters fall about ten times less often on flat ground.",
+      "practicalUseCase": "Joint training can replace a separate physics fix, so try it before you bolt one on.",
+      "limitation": "The results come from simulated bodies, not real robots.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.26671"
     },
     {
-      "id": "hf:2612.22634",
-      "doi": "https://arxiv.org/abs/2612.22634",
-      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-      "publicationDate": "2026-12-13",
+      "id": "hf:2612.26110",
+      "doi": "https://arxiv.org/abs/2612.26110",
+      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
+      "publicationDate": "2026-12-16",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Zifei Shan et al.",
+      "leadAuthor": "Danshu Yan et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Agents make many small decisions, like picking skills and checking answers, but no test covers all of them.",
-      "fix": "AS1Bench has 15,696 items; 18 decision models score 44.3% to 76.2%, and 17 score lower on agent-native items.",
-      "practicalUseCase": "Small decision models still fail at checking long task runs, so do not trust them blindly as agent judges.",
-      "limitation": "Two frontier language models checked the items, so their own blind spots may shape the test.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.22634"
+      "problem": "Self-driving sensors drift badly inside road tunnels, where GPS fails, cars move fast, and traffic fills the view.",
+      "fix": "AA-LIO beat nine other methods on all 17 tunnel recordings and runs in real time on a CPU alone.",
+      "practicalUseCase": "Tunnel tracking runs on a plain CPU, so try the open code before buying extra sensors.",
+      "limitation": "Tests used 17 recorded tunnel sequences from two datasets, so other tunnels may give different errors.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.26110"
     },
     {
-      "id": "hf:2612.19799",
-      "doi": "https://arxiv.org/abs/2612.19799",
-      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
-      "publicationDate": "2026-12-11",
+      "id": "hf:2612.25719",
+      "doi": "https://arxiv.org/abs/2612.25719",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "publicationDate": "2026-12-15",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Denys Iliash et al.",
+      "leadAuthor": "Guohao Huo et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Computer models struggle to move a whole body and fingers together while opening doors and drawers.",
-      "fix": "FullDexArt reaches 87% replay success on ParaHome, versus 30% for the best baseline.",
-      "practicalUseCase": "Animation and robot teams get far more reliable hand-object motion, so try it for synthetic training data.",
-      "limitation": "Most results come from simulation, and the real-robot test is only a demonstration.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.19799"
+      "problem": "An ultrasound robot must pick each probe move before seeing the image, and clear views can repeat old information.",
+      "fix": "Scoring moves by error reduction cut lower-back point error to 37.07 mm in simulation, against 46.30 mm for random scanning.",
+      "practicalUseCase": "Ranking next moves by expected error gain beats random scanning, so do not pick views by clarity alone.",
+      "limitation": "All tests ran in simulation, and the edge over atlas guidance depended on the test setup.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.25719"
     },
     {
-      "id": "hf:2612.24939",
-      "doi": "https://arxiv.org/abs/2612.24939",
-      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-      "publicationDate": "2026-12-14",
+      "id": "hf:2612.06925",
+      "doi": "https://arxiv.org/abs/2612.06925",
+      "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
+      "publicationDate": "2026-12-03",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jixin Yan et al.",
+      "leadAuthor": "Jiayi Wu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Robots cannot safely trial and error in the real world, because mistakes can be costly and permanent.",
-      "fix": "RehearseBot rehearses each program in a simulated copy of the scene and reaches 75% task success versus 40%.",
-      "practicalUseCase": "Testing robot code in a sandbox first beats acting blind, so add a rehearsal step before real execution.",
-      "limitation": "Tests ran on eight long tasks and twelve safety tasks in three simulated benchmarks, not real robots.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.24939"
-    },
-    {
-      "id": "hf:2612.25016",
-      "doi": "https://arxiv.org/abs/2612.25016",
-      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-      "publicationDate": "2026-12-14",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yidong Huang et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Video editing tools cannot tell wanted changes from damage, because current scores miss small shape and motion errors.",
-      "fix": "IDEdit scores 0.835 AUROC at spotting damage, and its data filter lifts Kiwi-Edit accuracy from 42.4% to 58.2%.",
-      "practicalUseCase": "A better damage score gives better training data, so filter your edit data with a structure-aware score.",
-      "limitation": "Results come from about 2,000 edited videos and one base model, Kiwi-Edit.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.25016"
+      "problem": "Video tools that fix reference images through middle keyframes lose detail and pass errors to later steps.",
+      "fix": "OmniStage uses one video model to place separate reference images on 3D object models, matching or beating top baselines.",
+      "practicalUseCase": "You can direct a video scene with rough 3D shapes and reference images, so try it for storyboards.",
+      "limitation": "The authors give no scores in their summary, so the size of the gain stays unknown.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.06925"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -92,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks and regulators do not know whether consumer interest in halal products drives demand for Islamic financing.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches raised Islamic financing, mostly through Murabaha and Ijarah.",
-      "practicalUseCase": "Demand follows consumer interest, so push simple, consumer-friendly contracts first where halal search interest is rising.",
-      "limitation": "Search intensity only stands in for awareness, and the sample covers 16 countries.",
+      "problem": "It was unclear whether online halal interest pushes up Islamic financing across member countries of the OIC.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches came with more Islamic financing, mainly Murabaha and Ijarah.",
+      "practicalUseCase": "Banks can read search trends as a demand signal, so push simple Murabaha and Ijarah products first.",
+      "limitation": "Search volume stands in for awareness, and the effect on Mudarabah and Musharakah stayed weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -109,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses do not know which parts of Shari'ah-compliant banking actually help their results.",
-      "fix": "Affordability and ease of access drive business performance most, while awareness alone has little direct effect.",
-      "practicalUseCase": "Cheaper and simpler services help small firms more than awareness drives, so banks should cut costs and steps first.",
-      "limitation": "The survey covers business owners in one city, Baidoa, so results may not hold elsewhere.",
+      "problem": "Small businesses in Baidoa, Somalia, lacked evidence on which parts of Shari'ah-compliant banking help their performance.",
+      "fix": "Affordability and ease of access drove performance most, while plain access helped less and awareness had little direct effect.",
+      "practicalUseCase": "Cheap, easy products matter more than awareness campaigns, so cut fees and simplify service before you advertise.",
+      "limitation": "The data come from one survey of SME owners in one Somali city, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -126,10 +110,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has rules for digital payments, but experts doubt that payment providers follow Shari'ah in practice.",
-      "fix": "Ten Shari'ah experts say compliance worries remain, mostly at non-bank payment providers with weaker governance.",
-      "practicalUseCase": "Weak oversight at non-bank apps puts users at risk, so check a provider's Shari'ah governance before you use it.",
-      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not match regulators or users.",
+      "problem": "Malaysia has digital payment rules, yet experts still doubt that payment providers follow Shari'ah in practice.",
+      "fix": "Ten Shari'ah experts flagged weaker governance at non-bank payment providers, plus gaps in operations, consumer awareness, and data safety.",
+      "practicalUseCase": "Check whether your e-wallet's provider has a clear Shari'ah board, since non-bank providers may have looser oversight.",
+      "limitation": "Only ten experts in Malaysia were interviewed, and no regulators, providers, or consumers were included.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     }
   ]
