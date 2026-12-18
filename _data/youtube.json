@@ -1,395 +1,395 @@
 {
   "videos": [
     {
-      "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
-      "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
-      "videoId": "K5_ST-kMrvY",
+      "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+      "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+      "videoId": "ENfIOhcxbWg",
       "channel": "AI Engineer",
       "category": "Tech & Engineering",
-      "summary": "Most AI product steps—such as query routing, search ranking, and citation checks—aren't text generation problems at all, yet teams needlessly burn compute budgets and endure punishing latency treating them as such. Glean engineer Chinmay Goyal reveals how ditching heavy LLMs for dedicated decision models slashed system latency by up to 8x, boosted safety recall from 31% to 90%, and eliminated hallucinated edge cases entirely. If you want to stop overpaying for bounded choices and build enterprise AI that is dramatically faster, cheaper, and more reliable, this talk provides the battle-tested blueprint.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
+      "summary": "You don't need a venture-backed startup to run your own personal AI assistant—80% of commercial agents like Grokbot and Instinct boil down to just four basic building blocks: an LLM, persistent memory, real-time web search, and browser automation. In this hands-on workshop, Exa engineer Jacob Plicque demystifies the production architecture and demonstrates how to wire together an open-source, local agent that can browse the live web, retain conversational context, and text you directly via messaging apps with rich cards and voice notes. If you want to skip the high-level hype and actually deploy a practical, autonomous assistant on your own machine today, this guide is an absolute must-watch.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
       "timestamps": [
         {
-          "startTime": 34,
-          "endTime": 125,
-          "topic": "Bounded Decisions vs. Text Generation: Why LLMs Are Overkill"
-        },
-        {
-          "startTime": 400,
-          "endTime": 515,
-          "topic": "Eliminating Latency Bottlenecks and Output Failures in Production Rankers"
-        },
-        {
-          "startTime": 765,
-          "endTime": 870,
-          "topic": "Scaling Enterprise Guardrails: Boosting Recall from 31% to 90%"
-        }
-      ]
-    },
-    {
-      "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
-      "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo",
-      "videoId": "cYcYfM9Mvwo",
-      "channel": "AI Engineer",
-      "category": "Tech & Engineering",
-      "summary": "Relying on massive LLMs to handle every simple agent decision and text extraction task is quietly draining your budget and choking your app's speed. In this compelling talk, Cloudflare product lead Michelle Chen reveals how pairing ultra-fast, single-pass 'System 1' models like Clef and Cleric with frontier LLMs slashes token consumption by 94% and cuts latency in half. If you are building autonomous agents or AI-powered features, this breakdown provides the exact blueprint for building faster, dramatically cheaper systems.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
-      "timestamps": [
-        {
-          "startTime": 488,
-          "endTime": 665,
-          "topic": "Why single-pass System 1 models outperform giant LLMs for autonomous decisions"
-        },
-        {
-          "startTime": 708,
-          "endTime": 800,
-          "topic": "Introducing Cleric: Converting messy, unstructured inputs into structured JSON"
-        },
-        {
-          "startTime": 869,
-          "endTime": 1055,
-          "topic": "Live benchmark demo: Slashing tokens by 94% and cutting costs by 72%"
-        }
-      ]
-    },
-    {
-      "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI",
-      "url": "https://www.youtube.com/watch?v=bFcob2p6u3A",
-      "videoId": "bFcob2p6u3A",
-      "channel": "AI Engineer",
-      "category": "Tech & Engineering",
-      "summary": "In an era where writing code is becoming virtually free, your technical edge is no longer your ability to build, but your ability to define what is genuinely worth building. OpenAI's Jason reveals why the biggest threat to engineers isn't AI replacement or 'slop,' but creative self-erasure—and how treating yourself as an artist and director rather than a mere coder unlocks unprecedented potential. Watch this talk to learn why cultivating refined taste and cross-pollinating your skills into other disciplines is the ultimate moat in the AI revolution.",
-      "dateAdded": "2026-11-27T03:53:27.752Z",
-      "timestamps": [
-        {
-          "startTime": 318,
-          "endTime": 405,
-          "topic": "Painter vs. Artist: Why the true risk of AI is self-erasure, not slop"
-        },
-        {
-          "startTime": 512,
-          "endTime": 605,
-          "topic": "The Generator-Discriminator Gap: Why developing refined taste is your real moat"
-        },
-        {
-          "startTime": 925,
-          "endTime": 1025,
-          "topic": "Becoming a modern polymath: Using AI to break into entirely new fields"
-        }
-      ]
-    },
-    {
-      "title": "5 developer tips for working with Gemini 4",
-      "url": "https://www.youtube.com/watch?v=WN5O4vWCa54",
-      "videoId": "WN5O4vWCa54",
-      "channel": "Google for Developers",
-      "category": "Tech & Engineering",
-      "summary": "Stop micromanaging AI prompts turn-by-turn—if you want an AI agent to execute complex software builds autonomously for hours without derailing, you must transform how you structure your engineering workflow. In this practical guide, Google DeepMind engineers unveil five essential strategies to make models align on intent upfront, self-correct errors via automated verification loops, and delegate tasks across specialized sub-agents. Watching this will fundamentally upgrade how you develop with frontier models, saving you countless debugging hours while drastically speeding up production.",
-      "dateAdded": "2026-11-26T03:52:21.958Z",
-      "timestamps": [
-        {
-          "startTime": 23,
-          "endTime": 60,
-          "topic": "Aligning on intent upfront for autonomous multi-hour runs"
-        },
-        {
-          "startTime": 60,
-          "endTime": 113,
-          "topic": "Creating automated feedback loops for AI self-verification"
-        },
-        {
-          "startTime": 164,
-          "endTime": 202,
-          "topic": "Orchestrating parallel sub-agents to boost speed and cut costs"
-        }
-      ]
-    },
-    {
-      "title": "5 perubahan KWSP mulai 2027",
-      "url": "https://www.youtube.com/shorts/eVADLq4jmjY",
-      "videoId": "eVADLq4jmjY",
-      "channel": "Financial Faiz",
-      "category": "Finance",
-      "summary": "Major EPF policy shifts are rolling out that directly impact your retirement withdrawals, healthcare coverage, and monthly paycheck deductions. In under three minutes, discover the five vital KWSP updates you cannot afford to ignore—from tapping Akaun Sejahtera for medical insurance to the jump in mandatory minimum contributions. Watch this breakdown now to optimize your retirement strategy before these new thresholds catch your finances off guard.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
-      "timestamps": [
-        {
-          "startTime": 41,
-          "endTime": 73,
-          "topic": "How higher basic savings targets restrict i-Invest withdrawals"
-        },
-        {
-          "startTime": 73,
-          "endTime": 104,
-          "topic": "Using Akaun Sejahtera to fund MediAsas health coverage without cash"
-        },
-        {
-          "startTime": 104,
-          "endTime": 144,
-          "topic": "The calculation behind the RM480 minimum monthly EPF contribution"
-        }
-      ]
-    },
-    {
-      "title": "KLCI berubah dari 30 ke 50 saham",
-      "url": "https://www.youtube.com/shorts/EHn9s_wzXlk",
-      "videoId": "EHn9s_wzXlk",
-      "channel": "Financial Faiz",
-      "category": "Finance",
-      "summary": "For the first time since 2009, Malaysia's benchmark index is expanding from 30 to 50 stocks—and the ripple effects on local share prices could be massive. Watch this breakdown to discover why the banking sector's monopoly on the index is fading and how 20 incoming companies could trigger a surge of automated buying from passive institutional funds. In under three minutes, you'll understand exactly how this historic shake-up works and what it means for your investments.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
-      "timestamps": [
-        {
-          "startTime": 33,
-          "endTime": 75,
-          "topic": "Why KLCI is expanding to break banking dominance and cover 70% of the market"
-        },
-        {
-          "startTime": 75,
-          "endTime": 125,
-          "topic": "How weightage dilution and passive fund inflows will impact stock liquidity"
-        },
-        {
-          "startTime": 125,
-          "endTime": 168,
-          "topic": "The domino effect on FBM Mid 70 and selection criteria for new entrants"
-        }
-      ]
-    },
-    {
-      "title": "Beribadah dari hasil haram",
-      "url": "https://www.youtube.com/shorts/haZzowIyYIM",
-      "videoId": "haZzowIyYIM",
-      "channel": "Financial Faiz Podcast",
-      "category": "Finance",
-      "summary": "Just because an act of worship is technically valid doesn't mean it is accepted—you could be completing all the rituals of Hajj yet walking away with zero spiritual reward. Drawing from Imam Ibn al-Jawzi's timeless work *Talbis Iblis*, this eye-opening discussion uncovers how subtle traps like illicit earnings and the thirst for social prestige can completely nullify your deeds. Watch this essential wake-up call to protect your intentions and ensure your greatest sacrifices aren't secretly sabotaged by ego and deceptive shortcuts.",
-      "dateAdded": "2026-11-26T03:52:21.958Z",
-      "timestamps": [
-        {
-          "startTime": 10,
-          "endTime": 52,
-          "topic": "The Critical Difference Between 'Valid' (Sah) and 'Accepted' (Mabrur) Worship"
-        },
-        {
-          "startTime": 53,
-          "endTime": 90,
-          "topic": "Satan's Deceptions in Hajj: Insights from Ibn al-Jawzi's Talbis Iblis"
-        },
-        {
-          "startTime": 91,
-          "endTime": 138,
-          "topic": "The Trap of Riya': Chasing Titles and Bragging Rights Instead of Allah's Pleasure"
-        }
-      ]
-    },
-    {
-      "title": "Sponsor keluarga pergi haji",
-      "url": "https://www.youtube.com/shorts/l3sSUsQ1HJ8",
-      "videoId": "l3sSUsQ1HJ8",
-      "channel": "Financial Faiz Podcast",
-      "category": "Finance",
-      "summary": "If you have the financial means, should you keep performing Hajj repeatedly or use those resources to sponsor someone who can't afford it? Grounded in the Islamic jurisprudence of priorities (Fiqh al-Awlawiyyat), this video reveals the immense spiritual multiplier of funding someone else's pilgrimage—earning their full reward alongside your own. Watch to discover the nuanced balance between personal spiritual retreat and maximizing your impact for the Ummah.",
-      "dateAdded": "2026-11-24T05:41:22.124Z",
-      "timestamps": [
-        {
-          "startTime": 10,
-          "endTime": 49,
-          "topic": "The spiritual multiplier: Why sponsoring someone else's pilgrimage yields immense reward"
-        },
-        {
-          "startTime": 49,
-          "endTime": 78,
-          "topic": "Why some busy professionals still choose to perform pilgrimage annually for spiritual healing"
-        },
-        {
-          "startTime": 78,
-          "endTime": 105,
-          "topic": "Balancing pure intentions, avoiding ostentation, and choosing to lift others up"
-        }
-      ]
-    },
-    {
-      "title": "Bayar zakat untuk dipuji?",
-      "url": "https://www.youtube.com/shorts/0u7uH0QM2qs",
-      "videoId": "0u7uH0QM2qs",
-      "channel": "Financial Faiz Podcast",
-      "category": "Finance",
-      "summary": "Is flaunting multi-million ringgit zakat payments an inspiring act of dakwah, or just thinly veiled riya' feeding an oversized ego? This eye-opening discussion exposes the dangerously thin line between encouraging others to give and demanding red carpets, mock checks, and royal recognition for fulfilling a basic Islamic obligation. Watch this to learn why treating your charitable dues like an investment for worldly prestige completely corrupts the spirit of giving.",
-      "dateAdded": "2026-11-21T02:56:18.757Z",
-      "timestamps": [
-        {
-          "startTime": 12,
-          "endTime": 44,
-          "topic": "Publicizing zakat payments and the unique tax rebate dynamics in Malaysia"
-        },
-        {
-          "startTime": 44,
-          "endTime": 65,
-          "topic": "The razor-thin line between inspiring charity (dakwah) and showing off (riya')"
-        },
-        {
-          "startTime": 66,
-          "endTime": 102,
-          "topic": "When giving turns toxic: Demanding stage ceremonies, mock checks, and worldly ROI"
-        }
-      ]
-    },
-    {
-      "title": "#120 | Replace People or Develop Them? (Leon Jala)",
-      "url": "https://www.youtube.com/watch?v=e9-gkQaR6rk",
-      "videoId": "e9-gkQaR6rk",
-      "channel": "The Game Of Impossible",
-      "category": "General Ideas",
-      "summary": "The greatest bottleneck in the AI era isn't a shortage of computing power or disappearing jobs—it's the trap of using technology merely to cut costs rather than multiplying human capability. This episode shatters common workforce myths to reveal how you can transition from vulnerable task execution to high-leverage problem solving. If you want to future-proof your career and ensure AI makes you indispensable instead of obsolete, this roadmap is an absolute must-watch.",
-      "dateAdded": "2026-11-26T03:52:21.958Z",
-      "timestamps": [
-        {
-          "startTime": 171,
-          "endTime": 250,
-          "topic": "Training vs. Capability: Why Most AI Reskilling Confuses Activity with Real Outcomes"
-        },
-        {
-          "startTime": 690,
-          "endTime": 800,
-          "topic": "Diminishers vs. Multipliers: The Leadership Choice That Decides the Fate of AI"
-        },
-        {
-          "startTime": 801,
-          "endTime": 978,
-          "topic": "A 3-Step Actionable Playbook for Employees, Leaders, and Parents"
-        }
-      ]
-    },
-    {
-      "title": "#119 | How To Build Trust (Gavin Liew, The Makeover Guys)",
-      "url": "https://www.youtube.com/watch?v=i-oA9axU4zI",
-      "videoId": "i-oA9axU4zI",
-      "channel": "The Game Of Impossible",
-      "category": "General Ideas",
-      "summary": "Ever wondered why traditional service businesses get trapped in exhausting pitch cycles while customers constantly fear getting burned? Serial entrepreneur Gavin Liew reveals how he cracked the code by productizing home renovations into an ultra-transparent, 'menu-driven' model—turning an industry plagued by deep trust deficits into a scalable, tech-backed empire. If you run a service business or want to turn chaotic, bespoke work into predictable and profitable systems, this interview delivers an indispensable playbook.",
-      "dateAdded": "2026-11-27T03:53:27.752Z",
-      "timestamps": [
-        {
-          "startTime": 860,
-          "endTime": 1025,
-          "topic": "Escaping the endless pitch trap by turning custom services into a menu"
-        },
-        {
-          "startTime": 1145,
-          "endTime": 1340,
-          "topic": "Overcoming the 'trust deficit' in service industries using e-commerce principles"
-        },
-        {
-          "startTime": 1905,
-          "endTime": 2075,
-          "topic": "Scaling beyond 100 employees: Managing toxic high-performers vs. likeable underperformers"
-        }
-      ]
-    },
-    {
-      "title": "How to Handle Anxiety About the Future, After COVID, Gaza, and AI | NEW Lecture by Dr. Omar Suleiman",
-      "url": "https://www.youtube.com/watch?v=gYrru2A2-sc",
-      "videoId": "gYrru2A2-sc",
-      "channel": "Yaqeen Institute",
-      "category": "Islamic Studies",
-      "summary": "If modern crises and future uncertainty have left you feeling paralyzed, this talk delivers a game-changing perspective: anxiety is obsessing over the million ways things could go wrong, while true spiritual power lies in actively preparing the few ways things can go right. Dr. Omar Suleiman exposes why chronic pessimists achieve nothing despite being 'right' about disaster, showing how relinquishing the illusion of control unlocks real inner peace. Watch this to replace paralyzing dread with actionable purpose, grounding your mind in unwavering resilience and trust.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
-      "timestamps": [
-        {
-          "startTime": 835,
-          "endTime": 985,
-          "topic": "Shattering the illusion of control and finding peace in divine decree"
-        },
-        {
-          "startTime": 1000,
-          "endTime": 1105,
-          "topic": "The trap of chronic pessimism: why cynics achieve nothing"
-        },
-        {
-          "startTime": 1190,
-          "endTime": 1335,
-          "topic": "Anxiety vs. preparation: shifting from fear to strategic action"
-        }
-      ]
-    },
-    {
-      "title": "The 4 Rules the Prophet ﷺ Followed in Every Argument",
-      "url": "https://www.youtube.com/watch?v=0D0o7gGJMo4",
-      "videoId": "0D0o7gGJMo4",
-      "channel": "Sh. Abdullah Oduro",
-      "category": "Islamic Studies",
-      "summary": "Every marital disagreement quickly spirals into two exhausting battles: the actual issue itself, and the long-term damage caused by how poorly you reacted to it. This video reveals four practical, Sunnah-backed strategies that show men how to de-escalate volatile moments, shield their spouse's dignity, and conquer emotional flooding before saying something irreversible. If you are tired of winning petty arguments only to erode your home's peace, this masterclass will fundamentally transform how you lead and resolve conflict in your marriage.",
-      "dateAdded": "2026-11-25T04:42:01.417Z",
-      "timestamps": [
-        {
-          "startTime": 108,
-          "endTime": 250,
-          "topic": "Rule 1: Lowering the emotional temperature and restraining anger before it explodes"
-        },
-        {
-          "startTime": 680,
-          "endTime": 850,
-          "topic": "Rule 2: Protecting your spouse's dignity and handling conflict with grace in front of children"
-        },
-        {
-          "startTime": 1025,
-          "endTime": 1220,
-          "topic": "Rule 4: Why winning an argument destroys trust and how to initiate repair instead"
-        }
-      ]
-    },
-    {
-      "title": "I am (Politely) Begging You to To Take Your Deen Seriously Before It's Too Late",
-      "url": "https://www.youtube.com/watch?v=uV3FoPrpR8s",
-      "videoId": "uV3FoPrpR8s",
-      "channel": "Sh. Abdullah Oduro",
-      "category": "Islamic Studies",
-      "summary": "Most men mistakenly wait for life to slow down before taking their faith and family seriously, ignoring the sobering reality that time is actively running out and death never negotiates. This powerful wake-up call dismantles the trap of spiritual procrastination, proving that you don't need to have your life perfectly together to return to God and hold yourself accountable. If you have been caught on the exhausting treadmill of worldly success while neglecting your soul and the people who depend on you, this talk will shake you out of passive complacency before regret sets in.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
-      "timestamps": [
-        {
-          "startTime": 225,
-          "endTime": 395,
-          "topic": "The trap of spiritual procrastination and why 'someday' never comes"
+          "startTime": 509,
+          "endTime": 620,
+          "topic": "The 80/20 Architecture Behind Modern Personal AI Agents"
         },
         {
           "startTime": 815,
           "endTime": 935,
-          "topic": "Why wasting time is worse than death and the danger of modern distractions"
+          "topic": "Token-Efficient Web Grounding: Why Extractive Highlights Beat Full-Page Scraping"
         },
         {
-          "startTime": 1630,
-          "endTime": 1820,
-          "topic": "Overcoming shame, repairing fractured family relationships, and trusting God's mercy"
+          "startTime": 3470,
+          "endTime": 3655,
+          "topic": "Native Messaging UX, Voice Notes, and the Blueprint for Proactive Agents"
         }
       ]
     },
     {
-      "title": "I'm 48, Things I Wish I Would Have Told My Younger Self",
-      "url": "https://www.youtube.com/watch?v=SM3tFqhItXs",
-      "videoId": "SM3tFqhItXs",
-      "channel": "Sh. Abdullah Oduro",
-      "category": "Islamic Studies",
-      "summary": "Most men mistakenly believe their prime peaks in their twenties, but your true season of influence and mastery begins in your forties—if you spend your thirties building the right foundation. This video breaks down an essential, faith-grounded blueprint covering why combat sports, financial literacy, and Quranic memorization are indispensable for masculine character and leadership. Watch this to stop drifting through your professional years and start forging the mental, spiritual, and practical resilience your family needs.",
-      "dateAdded": "2026-11-28T03:38:55.035Z",
+      "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+      "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+      "videoId": "d9EXwn1Eshs",
+      "channel": "AI Engineer",
+      "category": "Tech & Engineering",
+      "summary": "AI coding agents can generate code faster than any human team can review, creating overwhelming pull request bottlenecks and slipping critical business-logic flaws into production. This hands-on workshop demonstrates how Sonar's verification agent, Guitar, solves this crisis by going beyond basic static analysis to catch exploitable logical loopholes, diagnose broken CI test suites, and autonomously commit working fixes until tests pass. If you want to harness the blinding speed of AI development without compromising on software reliability, this practical guide gives you the exact blueprint to automate your quality gate.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
       "timestamps": [
         {
-          "startTime": 100,
-          "endTime": 185,
-          "topic": "Mastering one high-value skill to hit your true prime in your 40s"
+          "startTime": 270,
+          "endTime": 465,
+          "topic": "The AI Review Bottleneck and Why Deterministic Code Review Fails"
         },
         {
-          "startTime": 235,
-          "endTime": 365,
-          "topic": "Why building a daily Quran habit humbles and anchors a man's leadership"
+          "startTime": 1425,
+          "endTime": 1725,
+          "topic": "Teaching Agents Unwritten Business Logic and Custom Review Rules"
         },
         {
-          "startTime": 410,
-          "endTime": 590,
-          "topic": "Understanding money and value so wealth stays in your hand, not your heart"
+          "startTime": 2060,
+          "endTime": 2245,
+          "topic": "Autonomous CI Failure Diagnosis, Self-Healing Bug Fixes, and Automerge"
+        }
+      ]
+    },
+    {
+      "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+      "videoId": "5jxA7FRxFso",
+      "channel": "AI Engineer",
+      "category": "Tech & Engineering",
+      "summary": "Endlessly prompting AI chatbots to triage GitHub issues is an exhausting bottleneck—chat simply isn't the right interface for scalable software engineering. This hands-on workshop reveals how to build a visual 'agentic software factory' using Kiro Crew, deploying specialized sub-agents that autonomously reproduce CLI bugs, loop code fixes, and stage production-ready diffs. If you want to escape chat window chaos and watch autonomous agents turn messy backlogs into reviewed pull requests, this walkthrough is an essential watch.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 171,
+          "endTime": 245,
+          "topic": "Why Chat Interfaces Fail for Complex Multi-Agent Workflows"
+        },
+        {
+          "startTime": 1290,
+          "endTime": 1435,
+          "topic": "Integrating an Autonomous CLI Reproducer Sub-Agent"
+        },
+        {
+          "startTime": 1850,
+          "endTime": 2010,
+          "topic": "The Agentic Software Factory: Automated Bug Fixing and PR Reviews in a Loop"
+        }
+      ]
+    },
+    {
+      "title": "How to Actually Achieve Your Goals in 2027 (Evidence-Based)",
+      "url": "https://www.youtube.com/watch?v=GjAMvuopeD8",
+      "videoId": "GjAMvuopeD8",
+      "channel": "Ali Abdaal",
+      "category": "Productivity",
+      "summary": "Most goals fail not from a lack of willpower, but because vague ambitions give your brain no concrete finish line or action plan to follow. In this video, Ali Abdaal unpacks the evidence-backed 'SPARK' framework to reveal how simple psychological shifts—like flipping avoidance goals into approach targets and pre-empting friction before it happens—can radically boost your follow-through. If you want to bridge the painful gap between having great intentions and actually executing them, this guide is an absolute must-watch.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 72,
+          "endTime": 142,
+          "topic": "Why avoidance goals fail and how to reframe them into positive approach targets"
+        },
+        {
+          "startTime": 428,
+          "endTime": 522,
+          "topic": "Closing the execution gap by anticipating roadblocks with the crystal ball method"
+        },
+        {
+          "startTime": 528,
+          "endTime": 635,
+          "topic": "How weekly progress tracking and accountability sustain long-term consistency"
+        }
+      ]
+    },
+    {
+      "title": "ASB boleh bayarkan zakat?",
+      "url": "https://www.youtube.com/shorts/kQVlKmRg1ak",
+      "videoId": "kQVlKmRg1ak",
+      "channel": "Financial Faiz",
+      "category": "Finance",
+      "summary": "Wondering why ASB announced two different dividend rates this year and which option you should choose? This essential breakdown unpacks the vital split between Class A and Class B—explaining how collective zakat deduction impacts your net payout, provides tax rebates, and carries an irreversible rule you cannot undo. Watch this before updating your MyASNB app so you don't lock your investments into the wrong tier by mistake.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 10,
+          "endTime": 51,
+          "topic": "Class A vs Class B: Why ASB introduced two dividend tiers"
+        },
+        {
+          "startTime": 51,
+          "endTime": 84,
+          "topic": "Why zakat is calculated at 2.57% instead of the usual 2.5%"
+        },
+        {
+          "startTime": 113,
+          "endTime": 147,
+          "topic": "The Class A zakat misconception and the permanent nature of Class B"
+        }
+      ]
+    },
+    {
+      "title": "[S04:E07] Industri M&E & AI factory: Perjalanan ATA menuju Bursa Malaysia - Mr. Ong, MD ATA",
+      "url": "https://www.youtube.com/watch?v=ZQZDv8g3kcg",
+      "videoId": "ZQZDv8g3kcg",
+      "channel": "Financial Faiz",
+      "category": "Finance",
+      "summary": "While retail investors obsess over volatile chip stocks, the real, tangible cash flow in the AI boom is flowing directly to the mechanical and electrical infrastructure companies keeping power-hungry data halls running. In this revealing pre-IPO deep dive, ATA's founder lays bare how high-barrier M&E certifications, 24/7 recurring maintenance contracts, and Malaysia's massive pipeline of 117 approved data centers are unlocking double-digit profit growth. Watch this interview to cut through the AI hype and discover how the picks-and-shovels backbone of the digital economy actually prints cash.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 645,
+          "endTime": 755,
+          "topic": "Why M&E infrastructure is the true foundational backbone of AI"
+        },
+        {
+          "startTime": 1000,
+          "endTime": 1165,
+          "topic": "How 24/7 mission-critical data center maintenance locks in recurring revenue"
+        },
+        {
+          "startTime": 2590,
+          "endTime": 2730,
+          "topic": "Evaluating Malaysia's 3-to-5 year growth runway against US export controls"
+        }
+      ]
+    },
+    {
+      "title": "Lepasan graduan bersaing dengan AI?",
+      "url": "https://www.youtube.com/shorts/lYMTCLykNZ4",
+      "videoId": "lYMTCLykNZ4",
+      "channel": "Financial Faiz Podcast",
+      "category": "Finance",
+      "summary": "If AI eliminates entry-level grunt work, fresh graduates risk becoming mere 'button-pushers' who have no clue how systems actually work when things break. This insightful discussion breaks down the hidden dilemma facing modern junior developers and intern training programs in the age of automation. Watch this to discover whether skipping the fundamentals with AI makes you more efficient or dangerously unequipped for real-world crises.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 0,
+          "endTime": 58,
+          "topic": "The danger of AI eliminating intern training grounds and core understanding"
+        },
+        {
+          "startTime": 59,
+          "endTime": 105,
+          "topic": "Why new programmers risk bypassing critical coding fundamentals"
+        },
+        {
+          "startTime": 105,
+          "endTime": 147,
+          "topic": "Veteran experience vs. fast execution: The business owner's dilemma"
+        }
+      ]
+    },
+    {
+      "title": "Building A One Man Soda Brand (Ep124)",
+      "url": "https://www.youtube.com/watch?v=NBrlzqQg8cg",
+      "videoId": "NBrlzqQg8cg",
+      "channel": "The Game Of Impossible",
+      "category": "General Ideas",
+      "summary": "You don't need a massive team or venture capital millions to build a booming consumer brand—Supergulp founder Julian Co scaled his prebiotic soda company into over 1,000 regional outlets and hit profitability in year two as a solopreneur. By bypassing brutal supermarket listing fees to conquer cafe menus first and automating back-office operations with AI agents, he cracked the modern FMCG playbook. If you want to know how an agile, one-person business can outmaneuver entrenched multinational giants, this episode is an absolute must-watch.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 1210,
+          "endTime": 1355,
+          "topic": "Why customer demands for more flavors are a trap (The 'Less is More' product rule)"
+        },
+        {
+          "startTime": 1530,
+          "endTime": 1710,
+          "topic": "The Horeca distribution hack: Sidestepping supermarket slotting fees for rapid profitability"
+        },
+        {
+          "startTime": 1820,
+          "endTime": 2060,
+          "topic": "The AI Solopreneur setup: Automating purchase orders, lead gen, and marketing workflows"
+        }
+      ]
+    },
+    {
+      "title": "Is Malaysia Building or Just Hosting the AI Boom? (Ep123)",
+      "url": "https://www.youtube.com/watch?v=RODUZiRbq2Q",
+      "videoId": "RODUZiRbq2Q",
+      "channel": "The Game Of Impossible",
+      "category": "General Ideas",
+      "summary": "Malaysia has secured record billions in data center investments, but hosting global tech infrastructure isn't the same as owning it—if foreign export curbs can disrupt the industry overnight, the nation risks being trapped as low-cost labor cooking someone else's recipe. This incisive breakdown exposes the critical vulnerabilities behind headline-grabbing capital inflows and reveals how domestic firms must pivot to capture high-margin niches like advanced packaging and precision engineering. Watch this to discover the practical, 'three-foot level' execution blueprint required to transform passive foreign dependency into irreplaceable economic leverage in the AI age.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 695,
+          "endTime": 785,
+          "topic": "The 'restaurant' trap: Hosting multinational giants vs. building world-class domestic companies"
+        },
+        {
+          "startTime": 805,
+          "endTime": 935,
+          "topic": "The TSMC playbook: Becoming irreplaceable in high-value niches without needing to build Nvidia"
+        },
+        {
+          "startTime": 1045,
+          "endTime": 1145,
+          "topic": "Solving at the 3-foot level: Converting foreign investment proximity into concrete local procurement"
+        }
+      ]
+    },
+    {
+      "title": "Dawud Alston: A Beautiful Ending | Sh. Ibrahim Hindy",
+      "url": "https://www.youtube.com/shorts/Q4BF6UurFm8",
+      "videoId": "Q4BF6UurFm8",
+      "channel": "Yaqeen Institute",
+      "category": "Islamic Studies",
+      "summary": "Why would a grieving mother confess she is jealous of her 21-year-old son just days after his tragic death? Discover the heroic story of Dawoud Alston, who stood between worshippers and danger, and uncover the profound spiritual status promised to those who put their lives on the line to guard their community. This unforgettable reflection will completely transform how you view everyday protectors and inspire you to rethink what true sacrifice looks like.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 8,
+          "endTime": 31,
+          "topic": "The heroic sacrifice of 21-year-old Dawoud Alston"
+        },
+        {
+          "startTime": 31,
+          "endTime": 60,
+          "topic": "The Prophetic tradition of standing guard in Medina"
+        },
+        {
+          "startTime": 60,
+          "endTime": 83,
+          "topic": "The immense spiritual reward and honor of a protector"
+        }
+      ]
+    },
+    {
+      "title": "If You Want 2027 to Be Your Best Year With Allah, Watch This",
+      "url": "https://www.youtube.com/watch?v=kumXU907Yx8",
+      "videoId": "kumXU907Yx8",
+      "channel": "Sh. Abdullah Oduro",
+      "category": "Islamic Studies",
+      "summary": "If you feel trapped in an endless loop of broken resolutions and quiet resentment, this video delivers the exact psychological and spiritual wake-up call needed to shatter the cycle. Grounded in timeless Islamic wisdom, it reveals the fundamental difference between true transformation and toxic complacency—contrasting how Adam (AS) took radical ownership of his faults while Satan trapped himself in victimhood and blame. Watch this to replace defensive, hollow apologies with a concrete blueprint of self-accountability and decisive action before another year slips away.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 155,
+          "endTime": 255,
+          "topic": "The Adam vs. Satan mindset: Radical self-ownership versus victim mentality"
+        },
+        {
+          "startTime": 495,
+          "endTime": 565,
+          "topic": "Why apologies without decisive action are hollow and erode trust"
+        },
+        {
+          "startTime": 800,
+          "endTime": 940,
+          "topic": "Intensity through increments: Breaking inertia with bold, immediate change"
+        }
+      ]
+    },
+    {
+      "title": "The Lonely Stage is where you find yourself as a man",
+      "url": "https://www.youtube.com/watch?v=Nhzd9tfbDBI",
+      "videoId": "Nhzd9tfbDBI",
+      "channel": "Sh. Abdullah Oduro",
+      "category": "Islamic Studies",
+      "summary": "Feeling isolated isn't a sign that your life is falling apart—it is a spiritual forge designed to rebuild your character if you stop trying to escape it. This video delivers a powerful blueprint on how to channel solitude through outward contemplation, hard-hitting reflection, and honest introspection to break generational cycles and sharpen your discipline. Watch this to stop viewing your loneliness as a punishment and start wielding it as your greatest source of inner strength and purpose.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 20,
+          "endTime": 110,
+          "topic": "Reframing Solitude from a Punishment to Divine Preparation"
+        },
+        {
+          "startTime": 452,
+          "endTime": 630,
+          "topic": "Using 'Ibrah (Reflection) as a Bridge to Break Destructive Habits"
+        },
+        {
+          "startTime": 710,
+          "endTime": 880,
+          "topic": "Introspection and the Danger of Losing Yourself by Forgetting Allah"
+        }
+      ]
+    },
+    {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8",
+      "videoId": "ASQOSHacnS8",
+      "channel": "The Pragmatic Engineer",
+      "category": "Tech & Engineering",
+      "summary": "If you fear AI is making software engineers obsolete, you're missing the real shift: the future isn't about using AI to write code, but mastering the architectural craft of building reliable systems around inherently non-deterministic models. Former Block tech leader and Java Champion Angie Jones reveals the critical agentic primitives—including agent loops, harnesses, and MCP—that separate everyday prompt users from high-value AI systems engineers. Watch this masterclass to discover why manual coding is fading, how to regain your builder flow state, and the concrete framework needed to future-proof your tech career.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 1530,
+          "endTime": 1810,
+          "topic": "The Agentic Primitives: Deconstructing the agent loop, harness, and stateless models"
+        },
+        {
+          "startTime": 3140,
+          "endTime": 3270,
+          "topic": "The Black Box Trap: Why relying solely on model reasoning wastes money and breaks reliability"
+        },
+        {
+          "startTime": 3450,
+          "endTime": 3650,
+          "topic": "Automated Tests vs. Evals: How to systematically test and debug non-deterministic systems"
+        }
+      ]
+    },
+    {
+      "title": "Picnic CTO's Rules for Engineering With Coding Agents",
+      "url": "https://www.youtube.com/watch?v=qUNCUpouHV8",
+      "videoId": "qUNCUpouHV8",
+      "channel": "Beyond Coding",
+      "category": "Tech & Engineering",
+      "summary": "If AI tools actually made developers 10x faster, teams would finish their entire year's roadmap by mid-February—yet unstructured automation is actually drowning engineers in cognitive overload and brittle AI slop. Picnic CTO Daniel Gebler reveals the real playbook for massive leverage, showing why the future belongs to system designers who spend their last 30 minutes of the day orchestrating an autonomous 16-hour overnight agent run while keeping codebases radically simple. Packed with counterintuitive strategies on managing non-technical 'vibe coders' and redefining technical debt as the literal cost of change, this masterclass is an essential blueprint for anyone looking to build production-grade software in the agentic era.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 770,
+          "endTime": 855,
+          "topic": "The 16-Hour Overnight Agent Strategy: Structuring work for autonomous execution"
+        },
+        {
+          "startTime": 2070,
+          "endTime": 2235,
+          "topic": "Redefining Technical Debt: Why optionality beats over-generalized architecture"
+        },
+        {
+          "startTime": 2735,
+          "endTime": 2950,
+          "topic": "Governing Enterprise Vibe-Coding: The sandbox and throwaway rebuild rule"
+        }
+      ]
+    },
+    {
+      "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
+      "url": "https://www.youtube.com/watch?v=jVBlkOF8sHk",
+      "videoId": "jVBlkOF8sHk",
+      "channel": "Matt Pocock",
+      "category": "Tech & Engineering",
+      "summary": "If you give AI coding agents open-ended autonomy, they will inevitably make poor architectural decisions and clutter your codebase with messy workarounds—unless you ruthlessly eliminate their decision space upfront. In this masterclass, Matt Pocock reveals how front-loading your effort into domain modeling, precise project glossaries, and throwaway prototyping allows an agent to autonomously build and ship a massive 20,000-line feature without going off the rails. Watching this walkthrough will fundamentally transform how you orchestrate AI, shifting your role from micromanaging line-by-line syntax to driving architectural alignment and locking down systemic coding standards.",
+      "dateAdded": "2026-12-18T01:05:48.397Z",
+      "timestamps": [
+        {
+          "startTime": 1535,
+          "endTime": 1595,
+          "topic": "Why precise domain language and glossaries prevent bad AI data models"
+        },
+        {
+          "startTime": 2715,
+          "endTime": 2775,
+          "topic": "Eliminating the agent's decision space to guarantee reliable AFK code generation"
+        },
+        {
+          "startTime": 3510,
+          "endTime": 3630,
+          "topic": "Running post-build retrospectives to turn human review comments into ratcheted lint rules"
         }
       ]
     }
   ],
-  "lastUpdated": "2026-11-28T03:50:05.158Z"
+  "lastUpdated": "2026-12-18T01:11:41.623Z"
 }
