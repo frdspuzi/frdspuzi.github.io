@@ -1,69 +1,69 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "papers": [
     {
-      "id": "hf:2612.26671",
-      "doi": "https://arxiv.org/abs/2612.26671",
-      "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
-      "publicationDate": "2026-12-15",
+      "id": "hf:2612.23707",
+      "doi": "https://arxiv.org/abs/2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "publicationDate": "2026-12-14",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Mingyi Shi et al.",
+      "leadAuthor": "Mickel Liu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Computer-generated character motion often looks like moves no real body could perform.",
-      "fix": "Training the generator and its tracker together made characters fall about ten times less often on flat ground.",
-      "practicalUseCase": "Joint training can replace a separate physics fix, so try it before you bolt one on.",
-      "limitation": "The results come from simulated bodies, not real robots.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.26671"
+      "problem": "Chat models refuse bad requests asked outright, but attackers split them across many turns and win.",
+      "fix": "Training an attacker and defender together cut attack success by 31 to 47 percentage points on three models.",
+      "practicalUseCase": "Safety training that uses live multi-turn attacks works without stored attack chats, so use it for chat models.",
+      "limitation": "The test used one attack framework and three open model families.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.23707"
     },
     {
-      "id": "hf:2612.26110",
-      "doi": "https://arxiv.org/abs/2612.26110",
-      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
-      "publicationDate": "2026-12-16",
+      "id": "hf:2612.22924",
+      "doi": "https://arxiv.org/abs/2612.22924",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "publicationDate": "2026-12-14",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Danshu Yan et al.",
+      "leadAuthor": "Khiem Vuong et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Self-driving sensors drift badly inside road tunnels, where GPS fails, cars move fast, and traffic fills the view.",
-      "fix": "AA-LIO beat nine other methods on all 17 tunnel recordings and runs in real time on a CPU alone.",
-      "practicalUseCase": "Tunnel tracking runs on a plain CPU, so try the open code before buying extra sensors.",
-      "limitation": "Tests used 17 recorded tunnel sequences from two datasets, so other tunnels may give different errors.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.26110"
+      "problem": "Making a 360 degree video from a few photos failed, because older methods gave narrow views or needed a panorama.",
+      "fix": "Surround builds 360 degree video from unordered photos, and a fast version streams up to 6.8 frames per second.",
+      "practicalUseCase": "You can make walkable scene videos from a few photos, so try it for virtual tours.",
+      "limitation": "The authors tested video quality and camera control only, not real-world tour apps.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.22924"
     },
     {
-      "id": "hf:2612.25719",
-      "doi": "https://arxiv.org/abs/2612.25719",
-      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-      "publicationDate": "2026-12-15",
+      "id": "hf:2612.28290",
+      "doi": "https://arxiv.org/abs/2612.28290",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "publicationDate": "2026-12-17",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Guohao Huo et al.",
+      "leadAuthor": "Siqi Miao et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "An ultrasound robot must pick each probe move before seeing the image, and clear views can repeat old information.",
-      "fix": "Scoring moves by error reduction cut lower-back point error to 37.07 mm in simulation, against 46.30 mm for random scanning.",
-      "practicalUseCase": "Ranking next moves by expected error gain beats random scanning, so do not pick views by clarity alone.",
-      "limitation": "All tests ran in simulation, and the edge over atlas guidance depended on the test setup.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.25719"
+      "problem": "Search agents need hard practice questions, but live web searches cost too much and questions get easy fast.",
+      "fix": "A 35B agent trained on self-made questions reached 85.6% on BrowseComp and 88.0% on DeepSearchQA.",
+      "practicalUseCase": "Small models can match big ones when their own search results shape their training questions, so copy that loop.",
+      "limitation": "The 73.1% result came from an internal test set, not an outside benchmark.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.28290"
     },
     {
-      "id": "hf:2612.06925",
-      "doi": "https://arxiv.org/abs/2612.06925",
-      "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
-      "publicationDate": "2026-12-03",
+      "id": "hf:2612.29393",
+      "doi": "https://arxiv.org/abs/2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "publicationDate": "2026-12-17",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jiayi Wu et al.",
+      "leadAuthor": "Boyang Deng et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Video tools that fix reference images through middle keyframes lose detail and pass errors to later steps.",
-      "fix": "OmniStage uses one video model to place separate reference images on 3D object models, matching or beating top baselines.",
-      "practicalUseCase": "You can direct a video scene with rough 3D shapes and reference images, so try it for storyboards.",
-      "limitation": "The authors give no scores in their summary, so the size of the gain stays unknown.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.06925"
+      "problem": "No test showed whether AI models can solve physical puzzles in 3D rooms using only first-person vision.",
+      "fix": "Frontier model success on 283 puzzles rose from 25.6% to 98.1% in six months, above humans at 92.9%.",
+      "practicalUseCase": "Vision agents now solve unfamiliar physical puzzles as well as people, so expect them in real tasks soon.",
+      "limitation": "The puzzles are staged in simulated rooms, so real-world results may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.29393"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "It was unclear whether online halal interest pushes up Islamic financing across member countries of the OIC.",
-      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches came with more Islamic financing, mainly Murabaha and Ijarah.",
-      "practicalUseCase": "Banks can read search trends as a demand signal, so push simple Murabaha and Ijarah products first.",
-      "limitation": "Search volume stands in for awareness, and the effect on Mudarabah and Musharakah stayed weak.",
+      "problem": "Banks do not know if public interest in halal products pushes up Islamic financing.",
+      "fix": "In 16 countries, halal awareness raised Islamic financing, mainly through Murabaha and Ijarah, but barely through Mudarabah and Musharakah.",
+      "practicalUseCase": "Rising halal interest signals demand for simple contracts, so Islamic banks should offer Murabaha and Ijarah first.",
+      "limitation": "Online search volume stands in for awareness, and the data covers only 16 countries from 2014 to 2023.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia, lacked evidence on which parts of Shari'ah-compliant banking help their performance.",
-      "fix": "Affordability and ease of access drove performance most, while plain access helped less and awareness had little direct effect.",
-      "practicalUseCase": "Cheap, easy products matter more than awareness campaigns, so cut fees and simplify service before you advertise.",
-      "limitation": "The data come from one survey of SME owners in one Somali city, so it shows links, not cause.",
+      "problem": "Somali small businesses had Shari'ah-compliant banks available, but nobody knew which bank features help firms grow.",
+      "fix": "Affordability and ease of access drove business performance most, while awareness of products had little direct effect.",
+      "practicalUseCase": "Banks should cut costs and simplify service, because advertising Islamic products alone will not help firms.",
+      "limitation": "The survey covers one city, Baidoa, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,11 +110,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia has digital payment rules, yet experts still doubt that payment providers follow Shari'ah in practice.",
-      "fix": "Ten Shari'ah experts flagged weaker governance at non-bank payment providers, plus gaps in operations, consumer awareness, and data safety.",
-      "practicalUseCase": "Check whether your e-wallet's provider has a clear Shari'ah board, since non-bank providers may have looser oversight.",
-      "limitation": "Only ten experts in Malaysia were interviewed, and no regulators, providers, or consumers were included.",
+      "problem": "Malaysia's digital payment rules exist, but experts doubt that payment firms follow Shari'ah in practice.",
+      "fix": "Ten Shari'ah experts said non-bank payment providers have weaker governance, and also named gaps in operations, awareness, and data safety.",
+      "practicalUseCase": "Choose payment apps with clear Shari'ah governance, and ask providers who audits them.",
+      "limitation": "The study interviewed only ten experts in Malaysia, so it cannot speak for consumers or regulators.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
+    },
+    {
+      "id": "https://openalex.org/W7252402942",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1512",
+      "title": "Sovereign Ṣukūk: A Structured Narrative Review and Bond-Literature Benchmark",
+      "publicationDate": "2026-12-15",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Muneer Maher Alshater",
+      "institution": "University of Jordan",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Studies of government Sukuk are scattered, so nobody knows if Sukuk really beat normal bonds.",
+      "fix": "Across 31 studies, Sukuk benefits depend on context, and legal studies show no better recovery in default.",
+      "practicalUseCase": "Do not assume Sukuk are safer or cheaper, so compare them with bonds of similar risk first.",
+      "limitation": "The review covers only 31 English-language studies, mostly from Indonesia and Malaysia.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1512"
     }
   ]
 }
