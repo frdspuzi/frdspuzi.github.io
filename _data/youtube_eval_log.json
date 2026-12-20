@@ -3,420 +3,466 @@
     "videoId": "ENfIOhcxbWg",
     "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
     "selected": true,
-    "reasoning": "Highly practical, code-level walkthrough on integrating web search, memory, and messaging into an autonomous agent.",
-    "summary": "Learn how to assemble an end-to-end personal AI agent using modern developer tooling like Exa, Mem0, and messaging webhooks. It is a practical, code-first tutorial that gives you actionable patterns for your own fullstack software projects."
+    "reasoning": "A highly practical, hands-on tutorial demonstrating how to integrate web search, memory, and messaging into an AI agent using modern developer tooling.",
+    "summary": "Step into the weeds of building an autonomous personal agent that actually interacts with the real web and pings you via Telegram. If you want to move past simple API wrappers and wire up persistent memory with live search, this workshop delivers the exact blueprint."
   },
   {
     "videoId": "d9EXwn1Eshs",
     "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
     "selected": true,
-    "reasoning": "Directly tackles real-world software engineering, automated code review, and CI/CD pipelines using AI tooling.",
-    "summary": "Discover how automated AI verification agents can catch business logic violations in pull requests before they hit production. This hands-on session shows junior engineers how to bridge the gap between automated testing and real business intent in CI pipelines."
+    "reasoning": "Directly targets applied software engineering by demonstrating automated AI code review and verification inside CI/CD pipelines.",
+    "summary": "Passing unit tests doesn't guarantee your code honors business logic. Discover how AI verification agents can be plugged directly into CI pipelines to catch subtle regressions, hidden fees, and behavioral bugs before they ever hit production."
   },
   {
     "videoId": "5jxA7FRxFso",
     "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
     "selected": true,
-    "reasoning": "Practical developer workshop building multi-agent software engineering workflows for bug triage and fixes.",
-    "summary": "See how to design multi-agent workflows that turn backlog tickets directly into bug reproductions and proposed pull requests. It offers junior developers a concrete look at building team-ready developer tooling beyond simple chat interfaces."
+    "reasoning": "Concrete, hands-on workshop showing fullstack engineers how to build multi-agent workflows integrated into developer issue boards.",
+    "summary": "Tired of basic chat interfaces for AI? Learn how to architect an end-to-end agentic application that turns Jira-style backlog tickets into automated bug reproductions, code fixes, and human-in-the-loop merge requests."
+  },
+  {
+    "videoId": "jr2zC2LRjcU",
+    "title": "Proof AI agents have no judgment",
+    "channel": "Ryan Peterman",
+    "selected": false,
+    "reasoning": "Short snippet from an interview; lacks depth and actionable engineering application.",
+    "summary": ""
+  },
+  {
+    "videoId": "6bz57rtLNow",
+    "title": "His most controversial view on AI",
+    "channel": "Ryan Peterman",
+    "selected": false,
+    "reasoning": "Short conversational clip without substantial technical implementation or depth.",
+    "summary": ""
   },
   {
     "videoId": "QJK2XIlQcjk",
     "title": "The holy grail of performance wins",
+    "channel": "Ryan Peterman",
     "selected": false,
-    "reasoning": "A brief, fragmented Short lacking actionable engineering depth.",
+    "reasoning": "Brief short clip discussing terminal parsing; too bite-sized to be actionable.",
     "summary": ""
   },
   {
-    "videoId": "lP-iVhaTmZk",
-    "title": "Life is a game you can win",
+    "videoId": "82PQOgyYASk",
+    "title": "Why you should make a vision board this week",
+    "channel": "Ali Abdaal",
     "selected": false,
-    "reasoning": "Generic philosophical mindset clip without concrete career or engineering takeaways.",
-    "summary": ""
-  },
-  {
-    "videoId": "WqODCTaxSJM",
-    "title": "What his software factory looks like",
-    "selected": false,
-    "reasoning": "Bite-sized conversational snippet rather than a substantive tutorial or deep dive.",
+    "reasoning": "Superficial YouTube Short acting primarily as promotional funnel for an annual summit.",
     "summary": ""
   },
   {
     "videoId": "3i8Q4LBHkAg",
     "title": "The biggest goal-setting mistake",
+    "channel": "Ali Abdaal",
     "selected": false,
-    "reasoning": "Promotional Short driving traffic to an annual summit.",
+    "reasoning": "Generic goal-setting short driving sign-ups for a commercial summit.",
     "summary": ""
   },
   {
     "videoId": "GjAMvuopeD8",
     "title": "How to Actually Achieve Your Goals in 2027 (Evidence-Based)",
-    "selected": true,
-    "reasoning": "In-depth, evidence-based productivity and goal-setting advice beneficial for early-career planning.",
-    "summary": "Set up a sustainable, evidence-based framework to systematically hit your professional and personal milestones this year. If you want practical productivity habits to accelerate your early software engineering career, this comprehensive guide is worth watching."
-  },
-  {
-    "videoId": "mAeBrhplwho",
-    "title": "How to stay consistent with your goals in 2027",
+    "channel": "Ali Abdaal",
     "selected": false,
-    "reasoning": "Short teaser serving primarily as an ad for a paid/promoted summit.",
+    "reasoning": "Generic productivity content that heavily functions as promotional top-of-funnel marketing for paid courses and summits.",
     "summary": ""
   },
   {
     "videoId": "Qk0JZ5ca6oU",
     "title": "How to make better 3D apps with Gemini and Nano Banana",
-    "selected": true,
-    "reasoning": "Applied AI engineering tutorial showing how to bridge LLM multimodal capabilities with frontend 3D code.",
-    "summary": "Explore a tangible developer workflow that leverages Gemini to translate concept images directly into interactive 3D web environments. It is a great watch for fullstack engineers interested in integrating generative AI into frontend applications."
+    "channel": "Google for Developers",
+    "selected": false,
+    "reasoning": "Niche 3D/graphics workflow demonstration, less relevant to junior fullstack web/backend engineering.",
+    "summary": ""
   },
   {
     "videoId": "fUG4HaMqnek",
     "title": "Introducing Gemini Live Duplex 1",
+    "channel": "Google for Developers",
     "selected": false,
-    "reasoning": "High-level promotional demo rather than practical tooling or educational content.",
+    "reasoning": "High-level marketing and promotional showcase rather than applied developer implementation.",
     "summary": ""
   },
   {
     "videoId": "UEAH--23bSs",
     "title": "⚡Multimodal snap decisions with Gemini Decision 2",
+    "channel": "Google for Developers",
     "selected": false,
-    "reasoning": "Short marketing announcement clip for an API launch.",
+    "reasoning": "Promotional product announcement short with minimal technical substance.",
     "summary": ""
   },
   {
     "videoId": "4Q0wgrMExm0",
     "title": "[S04:E08] Dividen ASB 2026: Dah Masuk, lepas ni nak buat apa? - Fadzihan Abbas, CEO ASNB",
     "selected": true,
-    "reasoning": "Essential Malaysian personal finance breakdown discussing investment strategy directly with the CEO of ASNB.",
-    "summary": "Following the 2026 ASB dividend announcement, ASNB's CEO breaks down how Malaysian investors should optimize their returns for long-term wealth compounding. This is essential viewing for any young Malaysian professional planning their financial future."
+    "reasoning": "Essential Malaysian personal finance breakdown featuring the CEO of ASNB discussing post-dividend investment strategy and wealth planning.",
+    "summary": "With ASB announcing its latest dividend distribution, what should young Malaysian professionals actually do with the payout? ASNB's CEO breaks down compounding strategies, reinvestment tactics, and how to maximize your foundational wealth engine."
   },
   {
     "videoId": "Vw5wgqV9ndo",
     "title": "Dividen ASB tertinggi 7 tahun",
+    "channel": "Financial Faiz",
     "selected": false,
-    "reasoning": "Brief summary clip of the full ASB dividend episode covered in depth elsewhere.",
+    "reasoning": "Short clip summarizing points covered comprehensively in the full-length interview episode.",
     "summary": ""
   },
   {
     "videoId": "kQVlKmRg1ak",
     "title": "ASB boleh bayarkan zakat?",
-    "selected": true,
-    "reasoning": "Directly addresses Islamic personal finance for Malaysians, explaining automated zakat deduction on ASB investments.",
-    "summary": "Understand the critical differences between ASB Class A and Class B regarding automated zakat deductions on your investment dividends. This concise explanation helps Malaysian Muslims ensure their investment income remains fully compliant with shariah obligations."
+    "channel": "Financial Faiz",
+    "selected": false,
+    "reasoning": "Short engagement-bait video summarizing basic ASB unit classes rather than offering an in-depth financial breakdown.",
+    "summary": ""
   },
   {
     "videoId": "lYMTCLykNZ4",
     "title": "Lepasan graduan bersaing dengan AI?",
+    "channel": "Financial Faiz Podcast",
     "selected": false,
-    "reasoning": "Short sponsored discussion with surface-level commentary.",
+    "reasoning": "Sponsored short clip asking open-ended questions about graduates and AI without detailed answers.",
     "summary": ""
   },
   {
     "videoId": "93dHIBJCjGc",
     "title": "AI kurangkan kos operasi bisnes",
+    "channel": "Financial Faiz Podcast",
     "selected": false,
-    "reasoning": "Sponsored marketing short for a telecom business offering.",
+    "reasoning": "Short promotional ad clip sponsored by a telecom provider.",
     "summary": ""
   },
   {
     "videoId": "LEin9qI9BrM",
     "title": "AI ubah cara kita bekerja?",
+    "channel": "Financial Faiz Podcast",
     "selected": false,
-    "reasoning": "Sponsored promotional short lacking technical substance.",
+    "reasoning": "Generic sponsored short clip on AI productivity without technical depth.",
     "summary": ""
   },
   {
     "videoId": "NBrlzqQg8cg",
     "title": "Building A One Man Soda Brand (Ep124)",
-    "selected": true,
-    "reasoning": "Inspiring case study of a Malaysian solopreneur scaling a business across 1,000 retail outlets using AI.",
-    "summary": "See how a Malaysian solopreneur built Supergulp into a brand stocked in over 1,000 outlets by using modern AI tools instead of a full team. It offers practical business inspiration on leverage, entrepreneurship, and lean operations in Malaysia."
+    "channel": "The Game Of Impossible",
+    "selected": false,
+    "reasoning": "Focuses on FMCG physical beverage distribution and F&B solopreneurship, outside his core software and tech focus.",
+    "summary": ""
   },
   {
     "videoId": "RODUZiRbq2Q",
     "title": "Is Malaysia Building or Just Hosting the AI Boom? (Ep123)",
     "selected": true,
-    "reasoning": "Critical analysis of Malaysia's tech economy, data center expansion, and national capability building.",
-    "summary": "Examine whether Malaysia's massive data center boom will cultivate real local technical capabilities or merely turn the country into a hosting hub for foreign giants. A must-watch for local software engineers wanting to understand the macro economic currents shaping their industry."
+    "reasoning": "Deeply relevant analysis of Malaysia's multi-billion ringgit data centre boom, US chip export controls, and national tech policy.",
+    "summary": "Malaysia is pulling in hundreds of billions in foreign investment for AI infrastructure, but are we truly building domestic tech capability or just providing cheap land and power? Get a strategic look at how local engineers and tech firms can capture real upside from the data center wave."
   },
   {
     "videoId": "ITBvKhAkB_8",
     "title": "Should Anthony Loke Return? (Ep122)",
+    "channel": "The Game Of Impossible",
     "selected": false,
-    "reasoning": "Focuses on partisan political developments and ministerial resignations.",
+    "reasoning": "Focuses on partisan Malaysian political drama, which is explicitly excluded.",
+    "summary": ""
+  },
+  {
+    "videoId": "15yfmHiksf4",
+    "title": "“Malaysians want homes under RM500K but…” | PropertyGuru MD Vic Sithasanan | In The Studio",
+    "channel": "BFM 89.9",
+    "selected": false,
+    "reasoning": "Industry talk on property portal mechanics and real estate agent tactics rather than personal financial strategy.",
     "summary": ""
   },
   {
     "videoId": "MwLhceAhWsY",
     "title": "BananaBro: Building Company Culture",
+    "channel": "BFM 89.9",
     "selected": false,
-    "reasoning": "Bite-sized inspirational tribute clip without practical depth.",
+    "reasoning": "Short tribute clip focused on restaurant chain management.",
     "summary": ""
   },
   {
     "videoId": "qAbMoeVJbxU",
     "title": "Longkang Pencegah Banjir",
+    "channel": "BFM 89.9",
     "selected": false,
-    "reasoning": "Short municipal infrastructure trivia.",
+    "reasoning": "Brief municipal infrastructure short unrelated to career or tech interests.",
     "summary": ""
   },
   {
-    "videoId": "tKON4SzwjG8",
-    "title": "How will PAS govern Malaysia's economy? | Dr Haim Hilman Abdullah, Kedah EXCO | In The Studio",
+    "videoId": "Bl4Q2XecJsA",
+    "title": "We don't need more friends. We need more strangers. | Brenen Blair | TEDxBessies Creek",
+    "channel": "TEDx Talks",
     "selected": false,
-    "reasoning": "Partisan political interview centered on state-level party governance.",
+    "reasoning": "Generic TEDx talk on socialization; explicitly excluded.",
     "summary": ""
   },
   {
     "videoId": "5Q3b83-0sV0",
     "title": "Why don't women sell their businesses? | Fleur Madden | TEDxBrisbane",
+    "channel": "TEDx Talks",
     "selected": false,
-    "reasoning": "Generic TEDx talk that does not align with the viewer's core technical or regional interests.",
+    "reasoning": "Generic TEDx talk on venture exit disparity; outside core profile interests.",
     "summary": ""
   },
   {
     "videoId": "zQnvsDmdGzw",
     "title": "Why we should teach older adults how to fall | Naomi Casiro | TEDxVictoria",
+    "channel": "TEDx Talks",
     "selected": false,
-    "reasoning": "TEDx talk on geriatric physiotherapy; entirely outside the viewer's scope.",
+    "reasoning": "Generic TEDx talk on physical therapy for elderly; irrelevant.",
     "summary": ""
   },
   {
-    "videoId": "ucn2Qa4BtAE",
-    "title": "Creating the Life I Love and Actually Living It | Beth Caldwell | TEDxBillings",
-    "selected": false,
-    "reasoning": "Generic motivational TEDx talk lacking actionable career strategy.",
-    "summary": ""
+    "videoId": "PefyiQsOWto",
+    "title": "Religious but Rude? How Manners Measure Your Taqwa | Anchored Ep. 14 | Sh. Mohammad Elshinawy",
+    "selected": true,
+    "reasoning": "A powerful spiritual reminder examining Hadith 18 of Nawawi's Forty Hadith, connecting internal faith with day-to-day interpersonal character.",
+    "summary": "True God-consciousness isn't just ritual worship—it is reflected in how you handle people, control your tongue, and maintain adab under pressure. Sh. Mohammad Elshinawy delivers a grounded breakdown of the 'taqwa triangle' to calibrate your spiritual compass."
   },
   {
     "videoId": "yZlidF5QFSQ",
     "title": "Where Doubt Really Comes From | Dr. Omar Suleiman",
-    "selected": true,
-    "reasoning": "Direct Islamic spiritual reminder on addressing intellectual and spiritual doubts through humility and prayer.",
-    "summary": "Dr. Omar Suleiman unpacks why intellectual answers alone often fail to resolve inner spiritual unrest, pointing to pride and the cure found in Surah as-Sajdah. A grounding reminder for young professionals striving to keep their faith firm amidst worldly pursuits."
+    "channel": "Yaqeen Institute",
+    "selected": false,
+    "reasoning": "Short reflection snippet; the longer spiritual lectures offer significantly more practical benefit.",
+    "summary": ""
   },
   {
     "videoId": "5nijTJrVmN8",
     "title": "Division did more damage than the Mongol army",
+    "channel": "Yaqeen Institute",
     "selected": false,
-    "reasoning": "Historical teaser clip promoting an educational series; historical trivia.",
+    "reasoning": "Short promo clip based on historical trivia, which is explicitly excluded.",
     "summary": ""
   },
   {
-    "videoId": "Vn2rs21kX-k",
-    "title": "What If You're Chasing the Wrong Success? | LATEST Khutbah by Dr. Omar Suleiman",
+    "videoId": "e2MgFZGMOFc",
+    "title": "The Real Reason You Can’t Stay Consistent (Not what you think)",
     "selected": true,
-    "reasoning": "Impactful Islamic khutbah redefining true success (falah vs fawz), perfect for an ambitious young Muslim.",
-    "summary": "Re-evaluate what it actually means to 'make it' by exploring the Qur'anic concepts of falah (the path of success) and fawz (the ultimate victory in the hereafter). This sermon provides crucial spiritual perspective for an ambitious young engineer building a career in tech."
+    "reasoning": "Direct Islamic spiritual reminder focusing on self-leadership, discipline, and building consistent daily habits.",
+    "summary": "Struggling to maintain discipline in your prayers, personal growth, or work habits? Sh. Abdullah Oduro unpacks the spiritual and psychological barriers to consistency, showing why masterfully leading yourself is the prerequisite for everything else."
   },
   {
     "videoId": "oHpBLPYBWCE",
     "title": "I’m a father of 4 kids, listen if you’re a new dad",
+    "channel": "Sh. Abdullah Oduro",
     "selected": false,
-    "reasoning": "Aimed specifically at fathers and parenting, paired with program promotions.",
+    "reasoning": "Parenting-focused talk not aligned with an early-career junior developer persona.",
     "summary": ""
   },
   {
     "videoId": "kumXU907Yx8",
     "title": "If You Want 2027 to Be Your Best Year With Allah, Watch This",
     "selected": true,
-    "reasoning": "Practical spiritual counsel on setting intentions, daily discipline, and strengthening one's relationship with Allah.",
-    "summary": "Start the upcoming year with intentional spiritual habits designed to build consistency in your worship and character. Sheikh Abdullah Oduro offers practical guidance on aligning your personal ambitions with your devotion to Allah."
-  },
-  {
-    "videoId": "Nhzd9tfbDBI",
-    "title": "The Lonely Stage is where you find yourself as a man",
-    "selected": false,
-    "reasoning": "Self-help promotional video driving sign-ups for a coaching course.",
-    "summary": ""
+    "reasoning": "Practical spiritual reset focused on aligning life goals, career ambitions, and personal development with Islamic purpose.",
+    "summary": "Before diving headfirst into career sprints and technical roadmaps, take a moment to calibrate your ultimate foundation. This talk offers an intentional framework to reset your relationship with Allah and build spiritually sustainable routines."
   },
   {
     "videoId": "SKDx-VO1UXQ",
     "title": "\"Software factories are going to be expensive\"",
+    "channel": "The Pragmatic Engineer",
     "selected": false,
-    "reasoning": "30-second podcast teaser clip without complete context.",
+    "reasoning": "Short clip from a podcast; better to watch comprehensive technical interviews.",
     "summary": ""
   },
   {
     "videoId": "ASQOSHacnS8",
     "title": "Building AI agents with Angie Jones",
     "selected": true,
-    "reasoning": "In-depth engineering podcast on why AI agents did not automatically accelerate delivery at Block and how to use them effectively.",
-    "summary": "Hear from Angie Jones on the reality of implementing AI coding agents across large engineering organizations and why adoption doesn't immediately equate to faster shipping. This discussion provides invaluable engineering maturity and workflow insights for any junior fullstack dev."
+    "reasoning": "Exceptional deep dive on practical AI agent implementation in engineering teams and why high AI adoption doesn't automatically mean faster shipping.",
+    "summary": "Block had widespread AI adoption among its developers, yet shipping to production didn't magically speed up. Angie Jones unpacks the real-world friction points of integrating AI agents into software teams and how to design agentic workflows that actually deliver."
   },
   {
     "videoId": "EUEYiNAKgDU",
     "title": "Why GitHub Copilot had no response to Claude Code",
+    "channel": "The Pragmatic Engineer",
     "selected": false,
-    "reasoning": "Very short teaser snippet from a longer interview.",
+    "reasoning": "Short teaser clip rather than a thorough technical discussion.",
+    "summary": ""
+  },
+  {
+    "videoId": "wbPHu4U8GiE",
+    "title": "A CTO's rules for engineering with coding agents",
+    "channel": "Beyond Coding",
+    "selected": false,
+    "reasoning": "Short clip extracted from the full episode (qUNCUpouHV8) available in the feed.",
     "summary": ""
   },
   {
     "videoId": "lcQxEpqVOPc",
     "title": "Why you can't rely on a smarter AI model to fix your codebase",
+    "channel": "Beyond Coding",
     "selected": false,
-    "reasoning": "Short clip emphasizing a single point better explored in full-length architecture discussions.",
+    "reasoning": "Short clip highlighting one quote; full-length discussions provide better depth.",
     "summary": ""
   },
   {
     "videoId": "qUNCUpouHV8",
     "title": "Picnic CTO's Rules for Engineering With Coding Agents",
     "selected": true,
-    "reasoning": "High-value practical software engineering leadership advice on using AI coding agents responsibly.",
-    "summary": "Picnic's CTO breaks down the architectural rules and systems thinking needed when writing production code with AI agents. It gives early-career developers a rigorous framework for maintaining code quality, evaluating agent output, and avoiding maintainability traps."
-  },
-  {
-    "videoId": "h91IgadCYj4",
-    "title": "JetBrains CEO on the future of coding agents and the IDE",
-    "selected": false,
-    "reasoning": "Short conversational soundbite.",
-    "summary": ""
+    "reasoning": "High-signal software engineering leadership guidance on how to responsibly build with AI coding agents without accumulating architectural debt.",
+    "summary": "Before you let AI coding assistants rewrite your codebase, learn the rules that mature tech leaders enforce. Picnic's CTO shares why systems thinking trumps raw code generation and reveals the critical architectural choices you should never delegate to an LLM."
   },
   {
     "videoId": "OwWT2CfkPUI",
     "title": "EP223 | Rangkuman Peristiwa 2026, PRN Sarawak, Loke Kembali Jadi Menteri",
+    "channel": "Keluar Sekejap",
     "selected": false,
-    "reasoning": "Partisan Malaysian political commentary and electoral analysis.",
+    "reasoning": "Partisan domestic politics and state elections; explicitly excluded.",
     "summary": ""
   },
   {
     "videoId": "SibMLhl-b50",
     "title": "EP 35 #SembangKS | Soalan Bocor & e-Sukan",
+    "channel": "Keluar Sekejap",
     "selected": false,
-    "reasoning": "Casual commentary on local exam leakages and esports; conversational fluff.",
+    "reasoning": "Casual commentary on exam paper leaks and esports; lacking actionable relevance.",
     "summary": ""
   },
   {
     "videoId": "4Z9g6q6NKpA",
     "title": "EP222 | Isu Banjir, SPM Bocor & PRN Negeri BN-PN",
+    "channel": "Keluar Sekejap",
     "selected": false,
-    "reasoning": "Focuses on state electoral politics and civil drainage issues.",
+    "reasoning": "Covers flood infrastructure controversies and partisan party politics.",
     "summary": ""
   },
   {
     "videoId": "jVBlkOF8sHk",
     "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
     "selected": true,
-    "reasoning": "Unfiltered, end-to-end fullstack engineering workflow demonstrating domain-driven design and AI tooling on a massive feature.",
-    "summary": "Follow along as Matt Pocock ships a major real-world feature from requirements drafting to production-ready implementation using AI coding skills. It is an exceptional masterclass in applied software craftsmanship and AI-augmented development for junior engineers."
+    "reasoning": "Hands-on, applied fullstack software engineering showing an end-to-end AI-assisted feature build using domain-driven design.",
+    "summary": "Watch a masterclass in modern AI-assisted engineering as Matt Pocock ships a massive 21,000-line production feature. You'll see the messy reality of requirement gathering, domain modeling, AI code generation, and rigorous human code review in action."
   },
   {
     "videoId": "JoqqJkYt--E",
     "title": "Mario Zechner: STOP Running Away From Understanding",
+    "channel": "Matt Pocock",
     "selected": false,
-    "reasoning": "Short clip cut from a live stream.",
+    "reasoning": "Short teaser excerpt from the full live discussion (ZBTegd8DUZM).",
     "summary": ""
   },
   {
     "videoId": "ZBTegd8DUZM",
     "title": "LIVE: Writing code that doesn't suck with the creators of Pi",
     "selected": true,
-    "reasoning": "Deep technical discussion on writing maintainable, clean code while leveraging modern AI agents.",
-    "summary": "Join seasoned engineers Armin Ronacher and Mario Zechner to discuss how to leverage AI agents without generating unmaintainable code. It will teach you how to maintain high engineering standards and deep conceptual understanding in the era of automated coding."
+    "reasoning": "Deeply practical discussion between experienced engineers on maintaining clean architecture, code quality, and engineering craft when using AI agents.",
+    "summary": "AI tools can spit out thousands of lines in seconds, but most of it is unmaintainable garbage. Join Matt Pocock, Mario Zechner, and Armin Ronacher as they discuss how junior engineers can leverage coding agents without sacrificing code comprehension and long-term quality."
   },
   {
     "videoId": "wbRudJPOFG4",
     "title": "How powerful is the AI we can’t use?",
+    "channel": "Dwarkesh Patel",
     "selected": false,
-    "reasoning": "Short speculative commentary on unreleased AI models.",
+    "reasoning": "Speculative AI short clip without practical developer or career utility.",
     "summary": ""
   },
   {
     "videoId": "CLvemZ1GMH8",
     "title": "How One AI Lab Could Outpower Every Nation",
+    "channel": "Dwarkesh Patel",
     "selected": false,
-    "reasoning": "Speculative macro AI geopolitics short.",
+    "reasoning": "Short clip on macro AI geopolitics; not actionable for day-to-day engineering.",
     "summary": ""
   },
   {
     "videoId": "07CPHWmm988",
     "title": "AI Labs Will Stop Releasing Their Best Models",
+    "channel": "Dwarkesh Patel",
     "selected": false,
-    "reasoning": "Macro industry prediction short.",
+    "reasoning": "High-level industry gossip short with zero hands-on technical substance.",
     "summary": ""
   },
   {
     "videoId": "GeXjmj1WREs",
     "title": "22-Year-Old Muslim Girl Making 6 Figures Online: How To Build A Personal Brand That Pays",
-    "selected": true,
-    "reasoning": "Actionable career strategy and personal branding advice for ambitious young Muslim professionals navigating tech.",
-    "summary": "Learn how a young graduate leveraged LinkedIn, inbound networking, and personal branding to secure high-paying tech startup roles without traditional applications. It offers tactical career acceleration and self-advocacy advice tailored to young professionals."
+    "channel": "Muslim Founder",
+    "selected": false,
+    "reasoning": "Lifestyle/creator economy personal branding content rather than engineering or finance substance.",
+    "summary": ""
   },
   {
     "videoId": "SclslP9tbyY",
     "title": "What is Muslim Gen Z meant to build?",
+    "channel": "Muslim Founder",
     "selected": false,
-    "reasoning": "Vague, short snippet without concrete takeaways.",
+    "reasoning": "Empty short without concrete advice or actionable substance.",
     "summary": ""
   },
   {
     "videoId": "q2_v_ScjNzc",
     "title": "Build something you'll be proud of",
+    "channel": "Muslim Founder",
     "selected": false,
-    "reasoning": "Short motivational quote clip.",
+    "reasoning": "Vague motivational quote short lacking substance.",
     "summary": ""
   },
   {
     "videoId": "_ZH7srJVw20",
     "title": "Controlling a Computer With Just Your Thoughts?",
+    "channel": "Y Combinator",
     "selected": false,
-    "reasoning": "Sensationalized tech demo short.",
+    "reasoning": "Novelty BCI demo short; irrelevant to fullstack software engineering.",
     "summary": ""
   },
   {
     "videoId": "b4smxP8kHJo",
     "title": "The Best Startup Ideas Pick You",
+    "channel": "Y Combinator",
     "selected": false,
-    "reasoning": "Generic archival startup quote short.",
+    "reasoning": "Generic bite-sized startup quote short.",
     "summary": ""
   },
   {
     "videoId": "cg-hhrSNXtg",
     "title": "How DoorDash Is Building For The Agentic Era",
     "selected": true,
-    "reasoning": "Concrete case study of production engineers utilizing AI tooling to complete complex migrations in fractions of the usual time.",
-    "summary": "Discover how DoorDash equips its software engineers with AI tools to execute massive codebase migrations in weeks instead of quarters. It provides real-world engineering perspective on where AI agent tooling is actually creating 10x leverage in production tech stacks."
+    "reasoning": "Shows how modern engineering teams at scale use AI tooling to execute massive framework and codebase migrations in days instead of quarters.",
+    "summary": "See how DoorDash equips individual software engineers with agentic tools to complete quarterly code migrations in under two weeks. A fascinating look at how real-world enterprise engineering workflows are being transformed by applied AI."
   },
   {
     "videoId": "4vUNqOeOVos",
     "title": "The most important question in physics | Sean Carroll, Jim Al-Khalili, Sara Walker, & more",
+    "channel": "Big Think",
     "selected": false,
-    "reasoning": "Theoretical physics and cosmology; completely unrelated to viewer's interests.",
+    "reasoning": "Theoretical physics and cosmology panel; irrelevant to target interests.",
     "summary": ""
   },
   {
     "videoId": "Ci0ph4--8CQ",
     "title": "The black hole at the heart of biology | Sean Carroll, Sara Walker, Nick Lane, & more",
+    "channel": "Big Think",
     "selected": false,
-    "reasoning": "Academic evolutionary biology discussion outside the target scope.",
+    "reasoning": "Evolutionary biology lecture; completely outside his core focus.",
     "summary": ""
   },
   {
     "videoId": "vlJgNKa8qUM",
     "title": "The science exists. The business model didn’t — until now. | Neil Kumar",
+    "channel": "Big Think",
     "selected": false,
-    "reasoning": "Sponsored biotech business model video.",
+    "reasoning": "Promotional corporate partnership video for a biotech pharma company.",
     "summary": ""
   },
   {
     "videoId": "SHGPNNjz1b4",
     "title": "The 9x Gap: Why the Top 5% Get More From AI | Sandy Kunvatanagarn, OpenAI | Keris & Silicon EP11",
     "selected": true,
-    "reasoning": "Incisive discussion on Malaysia's AI adoption gap featuring OpenAI's Southeast Asia lead.",
-    "summary": "OpenAI's Head of Global Affairs for Southeast Asia analyzes Malaysia's AI capability divide, examining why knowledge workers adopt AI quickly while local companies lag behind. It provides valuable regional context for any Malaysian developer navigating the local tech landscape."
+    "reasoning": "Directly tackles the Malaysian AI capability gap with OpenAI's regional lead, bridging Malaysian enterprise economics and applied AI adoption.",
+    "summary": "While 84% of Malaysian white-collar workers use AI, barely a quarter of local businesses have truly integrated it. Hear OpenAI's Southeast Asia lead discuss where Malaysian tech talent stands and how developers can position themselves ahead of the regional curve."
   },
   {
     "videoId": "X_vfylg8UGM",
     "title": "How Progress Ends | Carl Benedikt Frey | Keris & Silicon EP10",
+    "channel": "Keris & Silicon",
     "selected": false,
-    "reasoning": "Academic economic history talk rather than applied engineering or Malaysian business strategy.",
+    "reasoning": "Academic economic history on past industrial revolutions rather than practical tech or Malaysian market advice.",
     "summary": ""
   },
   {
     "videoId": "JfX6Yem7EQ0",
     "title": "Malaysia already has the fab talent and 50+ years of assembly know-how.",
+    "channel": "Keris & Silicon",
     "selected": false,
-    "reasoning": "Short standalone snippet on semiconductor manufacturing.",
+    "reasoning": "Bite-sized clip without context or actionable technical insight.",
     "summary": ""
   }
 ]
