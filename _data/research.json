@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "papers": [
     {
       "id": "hf:2612.23707",
@@ -11,9 +11,9 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Chat models refuse bad requests asked outright, but attackers split them across many turns and win.",
+      "problem": "Chat models refuse harmful requests asked outright but give in when attackers split the goal across several turns.",
       "fix": "Training an attacker and defender together cut attack success by 31 to 47 percentage points on three models.",
-      "practicalUseCase": "Safety training that uses live multi-turn attacks works without stored attack chats, so use it for chat models.",
+      "practicalUseCase": "Safety training with live multi-turn attacks needs no stored attack chats, so use it to harden chat models.",
       "limitation": "The test used one attack framework and three open model families.",
       "fullTextUrl": "https://huggingface.co/papers/2612.23707"
     },
@@ -27,10 +27,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Making a 360 degree video from a few photos failed, because older methods gave narrow views or needed a panorama.",
-      "fix": "Surround builds 360 degree video from unordered photos, and a fast version streams up to 6.8 frames per second.",
-      "practicalUseCase": "You can make walkable scene videos from a few photos, so try it for virtual tours.",
-      "limitation": "The authors tested video quality and camera control only, not real-world tour apps.",
+      "problem": "Making 360 degree video from a few photos failed, because older methods gave narrow views or needed a panorama.",
+      "fix": "Surround makes 360 degree video from unordered photos, beats older methods, and streams up to 6.8 frames per second.",
+      "practicalUseCase": "A few photos can now give an explorable real scene, so try it for immersive scene tours.",
+      "limitation": "Results come from the authors' own comparison, and the paper states no limits.",
       "fullTextUrl": "https://huggingface.co/papers/2612.22924"
     },
     {
@@ -43,10 +43,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Search agents need hard practice questions, but live web searches cost too much and questions get easy fast.",
-      "fix": "A 35B agent trained on self-made questions reached 85.6% on BrowseComp and 88.0% on DeepSearchQA.",
-      "practicalUseCase": "Small models can match big ones when their own search results shape their training questions, so copy that loop.",
-      "limitation": "The 73.1% result came from an internal test set, not an outside benchmark.",
+      "problem": "Search agents need costly live searches and questions that stay hard, so training them is slow and expensive.",
+      "fix": "Cirrus-Search-35B trained on self-made questions rose from 46.8% to 73.1% internally and scored 85.6% on BrowseComp.",
+      "practicalUseCase": "A small model trained on a local search copy ranks among top small search agents, so copy this setup.",
+      "limitation": "The internal test set is the authors' own, and the local search only approximates live web search.",
       "fullTextUrl": "https://huggingface.co/papers/2612.28290"
     },
     {
@@ -59,10 +59,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "No test showed whether AI models can solve physical puzzles in 3D rooms using only first-person vision.",
-      "fix": "Frontier model success on 283 puzzles rose from 25.6% to 98.1% in six months, above humans at 92.9%.",
-      "practicalUseCase": "Vision agents now solve unfamiliar physical puzzles as well as people, so expect them in real tasks soon.",
-      "limitation": "The puzzles are staged in simulated rooms, so real-world results may differ.",
+      "problem": "Nobody knew if AI models can work out and solve unfamiliar physical puzzles seen from a first-person view.",
+      "fix": "Top model success on 283 puzzles rose from 25.6% to 98.1% in six months, above humans at 92.9%.",
+      "practicalUseCase": "Models now beat human testers here, so plan for fast progress in agents that act in new places.",
+      "limitation": "The puzzles are staged in virtual environments, so real-world skill may differ.",
       "fullTextUrl": "https://huggingface.co/papers/2612.29393"
     },
     {
@@ -76,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks do not know if public interest in halal products pushes up Islamic financing.",
-      "fix": "In 16 countries, halal awareness raised Islamic financing, mainly through Murabaha and Ijarah, but barely through Mudarabah and Musharakah.",
-      "practicalUseCase": "Rising halal interest signals demand for simple contracts, so Islamic banks should offer Murabaha and Ijarah first.",
-      "limitation": "Online search volume stands in for awareness, and the data covers only 16 countries from 2014 to 2023.",
+      "problem": "Researchers did not know whether consumer halal interest pushes up Islamic financing across OIC countries.",
+      "fix": "More online halal searches raised total Islamic financing in 16 countries from 2014 to 2023, mostly through Murabaha and Ijarah.",
+      "practicalUseCase": "Customer demand leads Islamic financing, so banks should track halal search trends and push simple products first.",
+      "limitation": "Effects on Mudarabah and Musharakah were weak, and search volume only stands in for real awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses had Shari'ah-compliant banks available, but nobody knew which bank features help firms grow.",
-      "fix": "Affordability and ease of access drove business performance most, while awareness of products had little direct effect.",
-      "practicalUseCase": "Banks should cut costs and simplify service, because advertising Islamic products alone will not help firms.",
-      "limitation": "The survey covers one city, Baidoa, so it shows links, not cause.",
+      "problem": "Banks lacked evidence on which parts of Islamic bank access help small firms in Baidoa, Somalia, perform better.",
+      "fix": "Low cost and easy access drove small firm performance most, access helped a little, and awareness barely mattered.",
+      "practicalUseCase": "Cheaper, simpler services lift small firms more than awareness drives do, so cut fees and streamline service first.",
+      "limitation": "The data is one cross-sectional survey of owners in one Somali city, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,28 +110,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Malaysia's digital payment rules exist, but experts doubt that payment firms follow Shari'ah in practice.",
-      "fix": "Ten Shari'ah experts said non-bank payment providers have weaker governance, and also named gaps in operations, awareness, and data safety.",
-      "practicalUseCase": "Choose payment apps with clear Shari'ah governance, and ask providers who audits them.",
-      "limitation": "The study interviewed only ten experts in Malaysia, so it cannot speak for consumers or regulators.",
+      "problem": "Malaysia has digital payment rules, but experts doubt payment providers, mainly non-bank ones, truly follow Islamic law.",
+      "fix": "Ten Sharīʿah experts raised concerns about governance, tech limits, returns, consumer awareness, and data safety in digital payments.",
+      "practicalUseCase": "Non-bank payment apps face the most doubt, so check their Sharīʿah governance before you trust them.",
+      "limitation": "It covers only Malaysia and ten expert interviews, so it cannot speak for regulators, providers, or consumers.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
     },
     {
-      "id": "https://openalex.org/W7252402942",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1512",
-      "title": "Sovereign Ṣukūk: A Structured Narrative Review and Bond-Literature Benchmark",
-      "publicationDate": "2026-12-15",
+      "id": "https://openalex.org/W7252819973",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
+      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
+      "publicationDate": "2026-12-18",
       "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Muneer Maher Alshater",
-      "institution": "University of Jordan",
+      "leadAuthor": "Najmul Haque Kawsar et al.",
+      "institution": "International Islamic University Malaysia",
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Studies of government Sukuk are scattered, so nobody knows if Sukuk really beat normal bonds.",
-      "fix": "Across 31 studies, Sukuk benefits depend on context, and legal studies show no better recovery in default.",
-      "practicalUseCase": "Do not assume Sukuk are safer or cheaper, so compare them with bonds of similar risk first.",
-      "limitation": "The review covers only 31 English-language studies, mostly from Indonesia and Malaysia.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1512"
+      "problem": "It was unclear whether AAOIFI's draft ṣukūk standard SS62 fits both Islamic safeguards and the laws of major issuing markets.",
+      "fix": "Only three rules are strictly necessary, and debt secured on assets that holders do not own fits no compliance pathway.",
+      "practicalUseCase": "Sharīʿah boards can review each issue in a fixed order, so use one checklist for every ṣukūk.",
+      "limitation": "The findings are propositions from conceptual analysis, and the draft may change before it is issued.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
 }
