@@ -1,234 +1,266 @@
 {
   "repos": [
     {
-      "fullName": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "starsThisWeek": 2815,
-      "totalStars": 14455,
-      "ownerAvatarUrl": "https://github.com/backnotprop.png",
-      "contributorAvatarUrls": [
-        "https://github.com/claude.png",
-        "https://github.com/rudycelekli.png",
-        "https://github.com/utpalsinghdev.png",
-        "https://github.com/leoreisdias.png"
-      ],
-      "hook": "This tool gives you a visual workspace to guide AI coding agents. Coding agents are programs that write software automatically. You can review their proposed plans, annotate code, and send feedback back to the agent with one click.",
-      "personalization": "It fits your workflow for evaluating coding agents and keeping human oversight on generated code."
-    },
-    {
-      "fullName": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "starsThisWeek": 2683,
-      "totalStars": 11946,
-      "ownerAvatarUrl": "https://github.com/google-labs-code.png",
-      "contributorAvatarUrls": [
-        "https://github.com/JLXIA.png",
-        "https://github.com/davideast.png",
-        "https://github.com/rudycelekli.png",
-        "https://github.com/Emp1500.png",
-        "https://github.com/dalmaer.png"
-      ],
-      "hook": "This repository provides reusable skills for AI coding agents like Claude Code and Cursor. Skills are structured prompts and functions that teach an AI how to perform tasks. It connects these skills to tools using the Model Context Protocol. This protocol is an open standard that links models to external systems.",
-      "personalization": "You can analyze how Google Labs designs and structures these skill prompts to sharpen your own prompt evaluation work."
-    },
-    {
-      "fullName": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "starsThisWeek": 3575,
-      "totalStars": 10229,
-      "ownerAvatarUrl": "https://github.com/GoogleChrome.png",
-      "contributorAvatarUrls": [
-        "https://github.com/paulirish.png",
-        "https://github.com/rviscomi.png",
-        "https://github.com/micahjo7.png",
-        "https://github.com/github-actions.png",
-        "https://github.com/LeaVerou.png"
-      ],
-      "hook": "This project gives AI coding agents modern rules for web development. It supplies structured guides on current JavaScript, CSS, and HTML standards. Agents read these guides to avoid generating outdated web code.",
-      "personalization": "You can feed these prompt rules into Cursor or Claude Code to ensure they generate clean, modern fullstack code."
-    },
-    {
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "starsThisWeek": 3700,
-      "totalStars": 55433,
-      "ownerAvatarUrl": "https://github.com/alibaba.png",
-      "contributorAvatarUrls": [
-        "https://github.com/lizhengfeng101.png",
-        "https://github.com/wu21-web.png",
-        "https://github.com/chethanuk.png",
-        "https://github.com/Qiyuanqiii.png",
-        "https://github.com/stay-foolish-forever.png"
-      ],
-      "hook": "This tool automates code reviews on your software projects. It pairs standard security checks with large language models to find bugs. Large language models are AI systems trained on vast amounts of text. The tool checks for vulnerabilities like SQL injection and cross-site scripting.",
-      "personalization": "It provides a clear architectural example of combining deterministic rule checks with LLM evaluations for automated code reviews."
-    },
-    {
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "starsThisWeek": 4731,
-      "totalStars": 72785,
-      "ownerAvatarUrl": "https://github.com/mvanhorn.png",
+      "starsThisWeek": 9491,
+      "totalStars": 21121,
+      "ownerAvatarUrl": "https://github.com/BitterSecurity.png",
       "contributorAvatarUrls": [
+        "https://github.com/PurpleCHOIms.png",
+        "https://github.com/NetVar1337.png",
         "https://github.com/claude.png",
-        "https://github.com/tmchow.png",
-        "https://github.com/iliaal.png",
+        "https://github.com/ChazyTheBest.png",
         "https://github.com/dependabot.png"
       ],
-      "hook": "This tool enables an AI agent to research recent discussions across multiple websites. It collects data from social platforms and search engines from the past month. The agent then writes a grounded summary with links to original sources.",
-      "personalization": "You can adapt this research skill to track recent market developments and Shariah rulings in Islamic finance."
-    },
-    {
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "starsThisWeek": 2268,
-      "totalStars": 58858,
-      "ownerAvatarUrl": "https://github.com/ChromeDevTools.png",
-      "contributorAvatarUrls": [
-        "https://github.com/OrKoN.png",
-        "https://github.com/dependabot.png",
-        "https://github.com/Lightning00Blade.png",
-        "https://github.com/browser-automation-bot.png",
-        "https://github.com/yulunz.png"
-      ],
-      "hook": "This project connects Google Chrome browser tools to AI coding agents. Coding agents are programs that can write and test software. The connection lets agents inspect live web pages and read console errors to fix bugs directly.",
-      "personalization": "You can plug this into your agent setup to let tools like Claude Code inspect and fix your fullstack web apps locally."
-    },
-    {
-      "fullName": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "starsThisWeek": 2616,
-      "totalStars": 7802,
-      "ownerAvatarUrl": "https://github.com/tradermonty.png",
-      "contributorAvatarUrls": [
-        "https://github.com/claude.png",
-        "https://github.com/dependabot.png",
-        "https://github.com/raikkonenPotter.png",
-        "https://github.com/sx4im.png"
-      ],
-      "hook": "This repository adds stock trading and market analysis skills to Claude Code. It provides tools to generate technical charts and screen company shares. Users can test trading strategies directly from their command line.",
-      "personalization": "You could adapt its screener tools to build automated Shariah compliance and financial screening filters for equities."
-    },
-    {
-      "fullName": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "starsThisWeek": 3620,
-      "totalStars": 21210,
-      "ownerAvatarUrl": "https://github.com/ag-ui-protocol.png",
-      "contributorAvatarUrls": [
-        "https://github.com/ranst91.png",
-        "https://github.com/contextablemark.png",
-        "https://github.com/mme.png",
-        "https://github.com/claude.png",
-        "https://github.com/jpr5.png"
-      ],
-      "hook": "This library provides an interaction protocol between AI agents and frontend web applications. A protocol is a set of formal rules for exchanging information. It helps developers render agent tasks and agent status directly inside user interfaces.",
-      "personalization": "It is directly useful if you want to build frontends for your own AI side projects that display agent actions in real time."
-    },
-    {
-      "fullName": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "starsThisWeek": 3626,
-      "totalStars": 32254,
-      "ownerAvatarUrl": "https://github.com/meta.png",
-      "contributorAvatarUrls": [
-        "https://github.com/github-actions.png",
-        "https://github.com/cixzhang.png",
-        "https://github.com/josephfarina.png",
-        "https://github.com/rubyycheung.png",
-        "https://github.com/vjeux.png"
-      ],
-      "hook": "Astryx is an open-source design system created by Meta. A design system is a collection of reusable visual components and interface guidelines. This system includes structured definitions so that AI agents can build interfaces accurately.",
+      "hook": "This tool is an autonomous agent for red team security testing. Red teaming means testing your own computer systems by simulating real cyber attacks. The software uses artificial intelligence to find security weaknesses automatically. You can run it to discover bugs before attackers find them.",
       "personalization": ""
     },
     {
-      "fullName": "pookjw/HermesEnabler",
-      "url": "https://github.com/pookjw/HermesEnabler",
-      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "language": "Objective-C",
-      "starsThisWeek": 461,
-      "totalStars": 2407,
-      "ownerAvatarUrl": "https://github.com/pookjw.png",
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "starsThisWeek": 3746,
+      "totalStars": 12441,
+      "ownerAvatarUrl": "https://github.com/openai.png",
       "contributorAvatarUrls": [
-        "https://github.com/metalnodeug.png",
-        "https://github.com/claude.png",
-        "https://github.com/SamZong233.png",
-        "https://github.com/AVGThor.png"
+        "https://github.com/cching-openai.png",
+        "https://github.com/ashwinm-oai.png",
+        "https://github.com/Aismit.png",
+        "https://github.com/vb-openai.png",
+        "https://github.com/gverma-openai.png"
       ],
-      "hook": "This project unlocks Hermès luxury watch faces on regular Apple Watch devices. It modifies protected system files on modified watch hardware.",
+      "hook": "This repository contains code and documentation for OpenAI plugins. Plugins connect language models to external tools and application programming interfaces. An application programming interface lets two different computer programs send data to each other. Developers can read these examples to build custom integrations for ChatGPT.",
       "personalization": ""
     },
     {
-      "fullName": "we-promise/sure",
-      "url": "https://github.com/we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "starsThisWeek": 1771,
-      "totalStars": 17356,
-      "ownerAvatarUrl": "https://github.com/we-promise.png",
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "starsThisWeek": 4495,
+      "totalStars": 74444,
+      "ownerAvatarUrl": "https://github.com/shanraisshan.png",
       "contributorAvatarUrls": [
-        "https://github.com/jjmata.png",
-        "https://github.com/dependabot.png",
         "https://github.com/claude.png",
-        "https://github.com/zachgoll.png",
-        "https://github.com/Shpigford.png"
+        "https://github.com/claude.png",
+        "https://github.com/neutmute.png",
+        "https://github.com/shayangd.png"
       ],
-      "hook": "Sure is an open-source application for personal finance management. It helps users track spending, organize financial budgets, and view net worth. It runs on the Ruby web framework.",
-      "personalization": "You could use its data models as a starting point to build an ethical, Zakat-compliant personal finance tracker."
+      "hook": "This repository shares practical guidelines for Claude Code. Claude Code is a command-line tool that lets an artificial intelligence model write and edit code. The guide explains how to structure prompts and manage project context. It helps developers move from random prompting to systematic software development.",
+      "personalization": "Directly relevant to your evaluation of AI coding tools and prompt optimization workflows."
     },
     {
-      "fullName": "dream-num/univer",
-      "url": "https://github.com/dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "starsThisWeek": 6436,
-      "totalStars": 31288,
-      "ownerAvatarUrl": "https://github.com/dream-num.png",
+      "starsThisWeek": 10070,
+      "totalStars": 21169,
+      "ownerAvatarUrl": "https://github.com/twobirdsfly.png",
       "contributorAvatarUrls": [
-        "https://github.com/jikkai.png",
-        "https://github.com/DR-Univer.png",
-        "https://github.com/wpxp123456.png",
-        "https://github.com/wzhudev.png",
-        "https://github.com/Dushusir.png"
+        "https://github.com/GdUniverse.png",
+        "https://github.com/remmylove.png",
+        "https://github.com/sucipnoto5-bit.png",
+        "https://github.com/wym572.png"
       ],
-      "hook": "Univer is an open-source toolkit for building web-based spreadsheets and text documents. It allows developers to embed office editors into their web apps. Both human users and AI agents can manipulate the data tables.",
+      "hook": "This software is a cross-platform desktop application for browsing and downloading adult media. It aggregates images, videos, and texts from multiple external websites into one interface. The application includes search tools, download managers, and local privacy settings.",
       "personalization": ""
     },
     {
-      "fullName": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "starsThisWeek": 3748,
-      "totalStars": 9766,
-      "ownerAvatarUrl": "https://github.com/kajisho5.png",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "starsThisWeek": 11319,
+      "totalStars": 29158,
+      "ownerAvatarUrl": "https://github.com/Ray-lea.png",
+      "contributorAvatarUrls": [
+        "https://github.com/claude.png",
+        "https://github.com/bronyaicu.png",
+        "https://github.com/hayxe1.png",
+        "https://github.com/digital-bombyx.png"
+      ],
+      "hook": "Argus is an open-source task manager for Windows computers. A task manager is a program that shows running processes and computer resource usage. The developers built it with Rust and the GPUI user interface library. It provides smooth performance and real-time hardware monitoring.",
+      "personalization": ""
+    },
+    {
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsThisWeek": 4287,
+      "totalStars": 6878,
+      "ownerAvatarUrl": "https://github.com/Leonxlnx.png",
+      "contributorAvatarUrls": [
+        "https://github.com/claude.png",
+        "https://github.com/ThomasKirst.png",
+        "https://github.com/mogheess.png"
+      ],
+      "hook": "Cinetic generates motion graphics and product launch videos from computer code. You can direct an artificial intelligence coding agent to build and adjust the animations. The system renders high-quality visual sequences programmatically.",
+      "personalization": ""
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "starsThisWeek": 4725,
+      "totalStars": 43237,
+      "ownerAvatarUrl": "https://github.com/mksglu.png",
       "contributorAvatarUrls": [
         "https://github.com/claude.png",
         "https://github.com/github-actions.png",
-        "https://github.com/claude.png",
-        "https://github.com/dchaudhari7177.png"
+        "https://github.com/ipedro.png",
+        "https://github.com/ousamabenyounes.png"
       ],
-      "hook": "This project allows AI coding agents to edit video files on your local machine. It connects to FFmpeg, which is a software tool for processing multimedia files. Agents can cut clips, add captions, and adjust audio without cloud services.",
+      "hook": "This local plugin reduces the amount of text sent to coding agents. A context window is the memory limit that an artificial intelligence model can process at one time. The tool stores raw command outputs in a local database instead of the prompt context. It searches that database with full-text search to save tokens.",
+      "personalization": "Directly relevant to your AI coding tool evaluations and prompt token optimization work."
+    },
+    {
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "starsThisWeek": 1662,
+      "totalStars": 5600,
+      "ownerAvatarUrl": "https://github.com/abhinavxd.png",
+      "contributorAvatarUrls": [
+        "https://github.com/dependabot.png",
+        "https://github.com/csr4422.png",
+        "https://github.com/jleroy.png",
+        "https://github.com/Gumbraise.png"
+      ],
+      "hook": "Libredesk is a self-hosted customer support platform distributed as a single executable file. A self-hosted system runs directly on your own server instead of a third-party cloud. It includes shared inboxes, live chat widgets, and ticket management features.",
       "personalization": ""
+    },
+    {
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "starsThisWeek": 2090,
+      "totalStars": 7441,
+      "ownerAvatarUrl": "https://github.com/google-gemini.png",
+      "contributorAvatarUrls": [
+        "https://github.com/philschmid.png",
+        "https://github.com/markmcd.png",
+        "https://github.com/Giom-V.png",
+        "https://github.com/gemini-code-assist.png",
+        "https://github.com/thorwebdev.png"
+      ],
+      "hook": "This repository provides reusable skill templates for the Google Gemini application programming interface. In artificial intelligence, a skill is a defined function that a model can call to complete tasks. The repository shows how to register tools, handle structured outputs, and run agents.",
+      "personalization": "Useful for your applied prompt engineering work when designing and optimizing structured tool calls."
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "starsThisWeek": 4510,
+      "totalStars": 23398,
+      "ownerAvatarUrl": "https://github.com/magnitudedev.png",
+      "contributorAvatarUrls": [
+        "https://github.com/anerli.png",
+        "https://github.com/thrgreenwald.png",
+        "https://github.com/github-actions.png",
+        "https://github.com/claude.png",
+        "https://github.com/RafaelK-F.png"
+      ],
+      "hook": "Magnitude is an inference engine for running large language models locally. Model inference means generating text or answers from a trained artificial intelligence model. The tool splits model data across your graphics card, system memory, and storage drive. This design lets consumer computers run very large models without expensive hardware.",
+      "personalization": ""
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "starsThisWeek": 3706,
+      "totalStars": 274885,
+      "ownerAvatarUrl": "https://github.com/NousResearch.png",
+      "contributorAvatarUrls": [
+        "https://github.com/teknium1.png",
+        "https://github.com/kshitijk4poor.png",
+        "https://github.com/OutThisLife.png",
+        "https://github.com/c2h5oh.png",
+        "https://github.com/BearHuddleston.png"
+      ],
+      "hook": "Hermes Agent is an artificial intelligence assistant designed for continuous task execution. It uses autonomous loops to plan actions, execute code, and remember user preferences over time. The software can connect to local tools and external web services.",
+      "personalization": "Worth studying if you want to evaluate prompt design and tool calling in open-source agent runtimes."
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "starsThisWeek": 1952,
+      "totalStars": 26320,
+      "ownerAvatarUrl": "https://github.com/langbot-app.png",
+      "contributorAvatarUrls": [
+        "https://github.com/RockChinQ.png",
+        "https://github.com/huanghuoguoguo.png",
+        "https://github.com/multica-agent.png",
+        "https://github.com/claude.png",
+        "https://github.com/dadachann.png"
+      ],
+      "hook": "LangBot connects artificial intelligence agents to chat applications like Telegram, Discord, and Slack. It routes user messages to various language models and workflow engines. The platform supports knowledge bases, automated workflows, and plugin tools inside familiar chat windows.",
+      "personalization": "Useful if you want to deploy conversational AI side projects or Islamic community bots directly to Telegram or WhatsApp."
+    },
+    {
+      "fullName": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "starsThisWeek": 1507,
+      "totalStars": 50394,
+      "ownerAvatarUrl": "https://github.com/shiyu-coder.png",
+      "contributorAvatarUrls": [
+        "https://github.com/Luciferbobo.png",
+        "https://github.com/CharlesJ-ABu.png",
+        "https://github.com/AnMakc.png",
+        "https://github.com/randyy179.png"
+      ],
+      "hook": "Kronos is an open-source foundation model trained specifically on financial market data. A foundation model is an artificial intelligence system trained on broad data to perform many downstream tasks. It processes market signals, financial reports, and time-series data to assist quantitative analysis.",
+      "personalization": "Directly aligns with your interest in finance, offering an open model you could explore for Islamic finance or Shariah screening tools."
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsThisWeek": 7773,
+      "totalStars": 353853,
+      "ownerAvatarUrl": "https://github.com/mattpocock.png",
+      "contributorAvatarUrls": [
+        "https://github.com/claude.png",
+        "https://github.com/github-actions.png",
+        "https://github.com/gabimoncha.png",
+        "https://github.com/shuhuNB515.png"
+      ],
+      "hook": "This repository contains custom shell scripts and prompt definitions for coding agents. Each skill gives an artificial intelligence coding tool a specialized workflow for software engineering tasks. For example, skills can automate git operations, type checking, and test runs.",
+      "personalization": "Provides concrete, practical prompt engineering patterns you can directly test inside your AI coding workflows."
+    },
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "starsThisWeek": 19558,
+      "totalStars": 198900,
+      "ownerAvatarUrl": "https://github.com/stablyai.png",
+      "contributorAvatarUrls": [
+        "https://github.com/nwparker.png",
+        "https://github.com/brennanb2025.png",
+        "https://github.com/AmethystLiang.png",
+        "https://github.com/Jinwoo-H.png",
+        "https://github.com/OrcaWin.png"
+      ],
+      "hook": "Orca is an orchestration tool for running multiple artificial intelligence coding bots at the same time. Orchestration means coordinating multiple software workers to complete tasks in an organized way. You can connect your existing tool subscriptions and assign tasks across desktop, mobile, or remote servers.",
+      "personalization": "Directly fits your process of evaluating and benchmarking multiple AI coding agents side by side."
     }
   ],
-  "lastUpdated": "2026-11-23T02:13:41.653Z"
+  "lastUpdated": "2026-12-21T00:54:44.545Z"
 }
