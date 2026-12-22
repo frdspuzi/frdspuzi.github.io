@@ -1,69 +1,37 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "papers": [
     {
-      "id": "hf:2612.23707",
-      "doi": "https://arxiv.org/abs/2612.23707",
-      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "publicationDate": "2026-12-14",
+      "id": "hf:2612.18102",
+      "doi": "https://arxiv.org/abs/2612.18102",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "publicationDate": "2026-12-10",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Mickel Liu et al.",
+      "leadAuthor": "Yiyang Chen et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Chat models refuse harmful requests asked outright but give in when attackers split the goal across several turns.",
-      "fix": "Training an attacker and defender together cut attack success by 31 to 47 percentage points on three models.",
-      "practicalUseCase": "Live multi-turn attacks in training need no stored attack chats, so use this method to harden chat models.",
-      "limitation": "The test used one attack framework and three open model families.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.23707"
+      "problem": "Tests built from known security bugs may leak into AI training data, so they misjudge AI code auditors.",
+      "fix": "The authors built 501 new bugs across 90 real projects, and the best of 9 models found only 61.7%.",
+      "practicalUseCase": "AI code auditors still miss many bugs, so keep human security review in your process.",
+      "limitation": "The bugs are synthetic, so scores may differ on real-world flaws.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.18102"
     },
     {
-      "id": "hf:2612.22924",
-      "doi": "https://arxiv.org/abs/2612.22924",
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "publicationDate": "2026-12-14",
+      "id": "hf:2612.25624",
+      "doi": "https://arxiv.org/abs/2612.25624",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "publicationDate": "2026-12-12",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Khiem Vuong et al.",
+      "leadAuthor": "Qiliang Liang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Making 360 degree video from a few photos failed, because older methods gave narrow views or needed a panorama.",
-      "fix": "Surround makes 360 degree video from unordered photos and streams it at up to 6.8 frames per second.",
-      "practicalUseCase": "Whole-scene video stays consistent and gives better 3D scene rebuilds, so try it for virtual tours from few photos.",
-      "limitation": "The excerpt gives no test sizes, so the quality gains are not measured here.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.22924"
-    },
-    {
-      "id": "hf:2612.28290",
-      "doi": "https://arxiv.org/abs/2612.28290",
-      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "publicationDate": "2026-12-17",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Siqi Miao et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Search agents need hard practice questions, but live web search costs much and easy questions stop helping.",
-      "fix": "Cirrus-Search-35B reached 85.6% on BrowseComp after two reinforcement learning rounds on questions it helped write.",
-      "practicalUseCase": "A small 35B search agent can rival frontier models, so train on questions that match the agent's current skill.",
-      "limitation": "The authors built the evaluation set themselves, so the first accuracy numbers come from an internal test.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.28290"
-    },
-    {
-      "id": "hf:2612.29393",
-      "doi": "https://arxiv.org/abs/2612.29393",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "publicationDate": "2026-12-17",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Boyang Deng et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "No one knew how well AI agents solve unfamiliar physical puzzles seen only through first-person vision.",
-      "fix": "Frontier model success on 283 puzzles rose from 25.6% to 98.1% in six months, while humans scored 92.9%.",
-      "practicalUseCase": "Top models now match humans at these puzzles, so test robot software on harder tasks than these.",
-      "limitation": "The benchmark covers staged puzzles in virtual worlds, not real-world machines.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.29393"
+      "problem": "Coding agents pass today's tests but can leave messy code that is hard for the next developer to change.",
+      "fix": "Across 10 models, later edits succeeded 50.3% to 74.7% of the time, against 93.3% on clean code.",
+      "practicalUseCase": "Messy AI-built code makes later edits fail more and cost up to 1.95 times more tokens, so review structure early.",
+      "limitation": "Results cover 30 task families under a 20-turn budget, so real projects may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.25624"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +44,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether online interest in halal products drives how much Islamic financing banks provide.",
-      "fix": "Higher halal awareness raised total Islamic financing across 16 OIC countries from 2014 to 2023, mostly through Murabaha and Ijarah.",
-      "practicalUseCase": "Lenders can expect demand to follow consumer interest, so offer simple Murabaha and Ijarah products first.",
-      "limitation": "Search volume only proxies awareness, and the effect on Mudarabah and Musharakah stays weak.",
+      "problem": "Banks and regulators did not know if consumer interest in halal products drives Islamic financing.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal search interest raised Islamic financing, mainly Murabaha and Ijarah.",
+      "practicalUseCase": "Halal demand pulls Islamic financing up, so banks should lead with simple products like Murabaha and Ijarah.",
+      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah stayed weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,45 +61,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia struggled to gain from Shari'ah-compliant banking, and the main barriers were unclear.",
-      "fix": "Affordability and ease of access drive business performance most, while mere awareness of products has limited direct impact.",
-      "practicalUseCase": "Cheaper and simpler services help small firms more than awareness drives do, so banks should cut costs first.",
-      "limitation": "The data come from one cross-sectional survey in one Somali city.",
+      "problem": "Small businesses in Baidoa, Somalia struggle with Shari'ah-compliant banking, and nobody knew which barrier hurts most.",
+      "fix": "A survey of SME owners showed that affordability and ease of access drive business performance most.",
+      "practicalUseCase": "Cheap and easy Islamic banking helps small firms more than awareness campaigns, so banks should cut costs and simplify service.",
+      "limitation": "The survey covers one city at one point in time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
-    },
-    {
-      "id": "https://openalex.org/W7213873170",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i3.1064",
-      "title": "Sharīʿah Compliance in Malaysia’s Digital Payment Systems: Evidence from Expert Interviews",
-      "publicationDate": "2026-09-22",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Wan Anis Wan Mohd Assrudin et al.",
-      "institution": "Universiti Utara Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Malaysia has rules for digital payments, but experts doubt that non-bank providers truly follow Shari'ah.",
-      "fix": "Ten Shari'ah experts flagged weak governance, technology limits, data risks, and low consumer awareness in digital payments.",
-      "practicalUseCase": "Stronger oversight is needed, so regulators and providers should build Shari'ah checks into payment systems from the start.",
-      "limitation": "Only ten experts in Malaysia were interviewed, so the views may not apply elsewhere.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i3.1064"
-    },
-    {
-      "id": "https://openalex.org/W7252819973",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
-      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
-      "publicationDate": "2026-12-18",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Najmul Haque Kawsar et al.",
-      "institution": "International Islamic University Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Draft AAOIFI Standard 62 on sukuk might clash with the laws of the main issuing countries.",
-      "fix": "Only three rules are truly necessary: functional ownership, loss sharing in partnerships, and no guarantee beyond the contract's allowance.",
-      "practicalUseCase": "Debt secured on assets that investors do not own fits no compliance path, so boards should avoid such structures.",
-      "limitation": "These are conceptual propositions, the draft may still change, and court evidence on investor rights is limited.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
 }
