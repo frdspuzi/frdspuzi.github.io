@@ -1,37 +1,69 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "papers": [
     {
-      "id": "hf:2612.18102",
-      "doi": "https://arxiv.org/abs/2612.18102",
-      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-      "publicationDate": "2026-12-10",
+      "id": "hf:2612.35527",
+      "doi": "https://arxiv.org/abs/2612.35527",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "publicationDate": "2026-12-20",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yiyang Chen et al.",
+      "leadAuthor": "Bin Xiao et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Tests built from known security bugs may leak into AI training data, so they misjudge AI code auditors.",
-      "fix": "The authors built 501 new bugs across 90 real projects, and the best of 9 models found only 61.7%.",
-      "practicalUseCase": "AI code auditors still miss many bugs, so keep human security review in your process.",
-      "limitation": "The bugs are synthetic, so scores may differ on real-world flaws.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.18102"
+      "problem": "Long-text AI models waste up to 77.1% of decoding time picking and loading memory entries for each request.",
+      "fix": "StrideKV picks entries once every two steps for the whole batch, keeping accuracy within 0.60 points and raising speed 34.4-66.0%.",
+      "practicalUseCase": "If you serve long prompts in batches, fetching memory less often cuts cost, so test a fixed reuse schedule.",
+      "limitation": "The reported tests cover four models on A100 GPUs, so results may differ on other hardware.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.35527"
     },
     {
-      "id": "hf:2612.25624",
-      "doi": "https://arxiv.org/abs/2612.25624",
-      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
-      "publicationDate": "2026-12-12",
+      "id": "hf:2612.29884",
+      "doi": "https://arxiv.org/abs/2612.29884",
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "publicationDate": "2026-12-20",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Qiliang Liang et al.",
+      "leadAuthor": "Chaoyi Huang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Coding agents pass today's tests but can leave messy code that is hard for the next developer to change.",
-      "fix": "Across 10 models, later edits succeeded 50.3% to 74.7% of the time, against 93.3% on clean code.",
-      "practicalUseCase": "Messy AI-built code makes later edits fail more and cost up to 1.95 times more tokens, so review structure early.",
-      "limitation": "Results cover 30 task families under a 20-turn budget, so real projects may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.25624"
+      "problem": "AI agent sandboxes take about 500 ms to resume, while the agent's real work takes only milliseconds.",
+      "fix": "Sandswap keeps clean tiny virtual machines ready and swaps in each agent's disk, adding only 1.37 ms per call.",
+      "practicalUseCase": "If you run coding agents at scale, a warm pool of empty machines removes sandbox wait, so use one.",
+      "limitation": "The source is a technical report from the authors, so it shows one Claude Code run, not wide field use.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.29884"
+    },
+    {
+      "id": "hf:2612.32299",
+      "doi": "https://arxiv.org/abs/2612.32299",
+      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
+      "publicationDate": "2026-12-18",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Yipeng Shen et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Image services with many fast models cannot give every model spare GPUs, so bursts of requests miss deadlines.",
+      "fix": "Rosace spreads every model across all GPUs, so any GPU serves any model, meeting deadlines up to 56.2 points more.",
+      "practicalUseCase": "If you host many image models on one machine, sharing weights across GPUs handles bursts, so avoid pinning models.",
+      "limitation": "The test used one eight-GPU node with fast links and ten models, so smaller setups may gain less.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.32299"
+    },
+    {
+      "id": "hf:2612.35377",
+      "doi": "https://arxiv.org/abs/2612.35377",
+      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+      "publicationDate": "2026-11-06",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Aruna Srivastava et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Hiring and language tests now use audio AI models, but nobody knew if accents change the scores.",
+      "fix": "Several models gave lower delivery scores to Chinese and Nigerian accents, whatever the content quality.",
+      "practicalUseCase": "If AI scores your speech for a job or test, accent can cost points, so ask for human review.",
+      "limitation": "The study covers six models and five English accent groups, so other accents and models may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.35377"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -44,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks and regulators did not know if consumer interest in halal products drives Islamic financing.",
-      "fix": "Across 16 OIC countries from 2014 to 2023, more halal search interest raised Islamic financing, mainly Murabaha and Ijarah.",
-      "practicalUseCase": "Halal demand pulls Islamic financing up, so banks should lead with simple products like Murabaha and Ijarah.",
-      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah stayed weak.",
+      "problem": "Nobody knew if public interest in halal products drives how much Islamic financing banks provide.",
+      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches meant more Islamic financing, mostly via Murabaha and Ijarah.",
+      "practicalUseCase": "Demand for halal products pulls Islamic finance along, so banks should offer simple, consumer-friendly contracts first.",
+      "limitation": "Online search volume is only a stand-in for awareness, and the effect on Mudarabah and Musharakah is weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -61,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia struggle with Shari'ah-compliant banking, and nobody knew which barrier hurts most.",
-      "fix": "A survey of SME owners showed that affordability and ease of access drive business performance most.",
-      "practicalUseCase": "Cheap and easy Islamic banking helps small firms more than awareness campaigns, so banks should cut costs and simplify service.",
-      "limitation": "The survey covers one city at one point in time, so it shows links, not cause.",
+      "problem": "Somali small businesses lacked evidence on which parts of Shari'ah-compliant banking actually improve their results.",
+      "fix": "Affordability and ease of access drive business performance most, while awareness alone has limited direct effect.",
+      "practicalUseCase": "If banks want stronger small businesses, cheaper and easier Shari'ah-compliant services help more than awareness campaigns.",
+      "limitation": "The data is a one-time survey of business owners in Baidoa, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     }
   ]
