@@ -1,215 +1,215 @@
 {
   "learnings": [
     {
-      "question": "In 1971, which Nobel Prize-winning economist wrote that \"a wealth of information creates a poverty of attention\"?",
+      "question": "In 1971, who wrote that 'what information consumes is rather obvious: it consumes the attention of its recipients'?",
       "options": [
+        "Marshall McLuhan",
+        "Alvin Toffler",
         "Herbert Simon",
-        "Daniel Kahneman",
-        "Herbert Spencer",
-        "Milton Friedman"
+        "Cal Newport"
       ],
-      "correctIndex": 0,
-      "learning": "Herbert Simon observed in 1971 that an information-rich world creates a scarcity of attention, since information consumes the attention of its recipients.",
+      "correctIndex": 2,
+      "learning": "In 1971, Herbert Simon observed that in an information-rich world, the wealth of information creates a scarcity of attention, since information consumes the attention of its recipients.",
       "articleTitle": "Everybody wants your attention, but not everything deserves it.",
       "articleUrl": "https://medium.com/@frdspuzi/everybody-wants-your-attention-but-not-everything-deserves-it-bc77dd20079b?source=rss-57690523ab0c------2",
       "category": "general"
     },
     {
-      "question": "A software engineer built a daily AI script to curate his YouTube subscriptions. What question does the AI ask about each video before deciding whether to keep it?",
+      "question": "What does one description compare today's nonstop stream of online content to, since it never runs out and never closes?",
       "options": [
-        "Does this video have more than 10,000 views?",
-        "Is this video under 20 minutes long?",
-        "Is this video trending this week?",
-        "Would a Muslim, Malaysian software engineer early in his career actually benefit from watching this?"
+        "An all-you-can-eat buffet",
+        "An open bar",
+        "A bottomless well",
+        "A 24-hour pharmacy"
       ],
-      "correctIndex": 3,
-      "learning": "The personal content engine asks one simple filtering question daily, and only videos that pass it make it into the feed, each with a short summary and best moments highlighted.",
+      "correctIndex": 0,
+      "learning": "The internet is described as an infinite all-you-can-eat buffet that never closes, while the human brain's capacity to take in information (its 'stomach size') never changes.",
       "articleTitle": "Everybody wants your attention, but not everything deserves it.",
       "articleUrl": "https://medium.com/@frdspuzi/everybody-wants-your-attention-but-not-everything-deserves-it-bc77dd20079b?source=rss-57690523ab0c------2",
       "category": "general"
     },
     {
-      "question": "Back in the 1880s, which psychologist demonstrated that people forget roughly 80% of what they learn within 24 hours unless they actively work to recall it?",
+      "question": "Psychologist Hermann Ebbinghaus found that, without actively recalling it, people forget roughly what percentage of newly learned information within just 24 hours?",
       "options": [
-        "Hermann Ebbinghaus",
-        "Ivan Pavlov",
-        "William James",
-        "B.F. Skinner"
+        "About 95%",
+        "About 80%",
+        "About 50%",
+        "About 20%"
       ],
-      "correctIndex": 0,
-      "learning": "Hermann Ebbinghaus's 1880s research showed rapid forgetting without active recall, which is why spaced repetition through quizzing works better than simply re-reading notes.",
+      "correctIndex": 1,
+      "learning": "Hermann Ebbinghaus showed in the 1880s that we forget about 80% of what we learn within 24 hours unless we actively force ourselves to recall it, which is why re-reading notes doesn't work as well as being quizzed.",
       "articleTitle": "Is Your Brain the Worst Place to Store Ideas? Why I Built a Second One",
       "articleUrl": "https://medium.com/@frdspuzi/is-your-brain-the-worst-place-to-store-ideas-why-i-built-a-second-one-82aba770b097?source=rss-57690523ab0c------2",
       "category": "productivity"
     },
     {
-      "question": "In the Scrum framework, which artifact visualizes a sprint's progress and shows how much work remains?",
+      "question": "In the Scrum framework, which artifact is used specifically to visualize a sprint's progress and track how much work remains?",
       "options": [
-        "Burndown Chart",
+        "Kanban Board",
         "Product Backlog",
         "Sprint Backlog",
-        "Kanban Board"
+        "Burndown Chart"
       ],
-      "correctIndex": 0,
-      "learning": "The Burndown Chart is one of Scrum's three artifacts, used to track whether the team is on schedule to finish the sprint's committed work.",
+      "correctIndex": 3,
+      "learning": "The Burndown Chart is one of Scrum's three artifacts; it visualizes the progress of a sprint, shows remaining work, and helps track whether the team is on schedule.",
       "articleTitle": "What is Scrum?",
       "articleUrl": "https://medium.com/@frdspuzi/what-is-scrum-b1a27cd34327?source=rss-57690523ab0c------2",
       "category": "software"
     },
     {
-      "question": "In Islamic theology, what Arabic term, meaning a \"successive authority\" or steward over the Earth, describes humanity's responsibility as caretakers of creation?",
+      "question": "Surah Adh-Dhariyat, verse 56, states that jinn and mankind were created for exactly one purpose. What is it?",
       "options": [
-        "Shahada",
+        "To test one another",
+        "To seek knowledge",
+        "To worship Allah",
+        "To build civilizations"
+      ],
+      "correctIndex": 2,
+      "learning": "Quran 51:56 states, \"I did not create the jinn and mankind except to worship Me,\" establishing worship as the foundational purpose of human and jinn existence.",
+      "articleTitle": "Ever Wondered Why We're Here?",
+      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "What Arabic term, used in Quran 2:30, describes humanity's role as a steward or 'successive authority' placed on Earth?",
+      "options": [
         "Taqwa",
         "Ummah",
+        "Shura",
         "Khalifah"
       ],
       "correctIndex": 3,
-      "learning": "Being khalifah means each person shares responsibility for preserving faith and fostering unity, beyond just personal worship.",
-      "articleTitle": "Ever Wondered Why We’re Here?",
+      "learning": "Quran 2:30 describes humans as khalifah, caretakers of Allah's creation responsible for preserving faith and unity within the community, beyond just personal actions.",
+      "articleTitle": "Ever Wondered Why We're Here?",
       "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "A reflection on the purpose of life in Islam concludes that our lives balance devotion, responsibility, and preparation for what eternal destination?",
+      "question": "In PCIe's power management scheme, which low-power link state is meant only for very brief idle moments, letting the link resume full activity almost instantly?",
       "options": [
-        "Retirement",
-        "A legacy for one's children",
-        "The Hereafter",
-        "Historical memory"
-      ],
-      "correctIndex": 2,
-      "learning": "Life is framed as a test of faith and conduct, where every action is accounted for in preparation for the Hereafter.",
-      "articleTitle": "Ever Wondered Why We’re Here?",
-      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "In the PCIe power management specification, which low-power sub-state powers down the most components within the L1 state, maximizing power savings at the cost of the longest wake-up delay?",
-      "options": [
+        "L1.0",
         "L1.2",
         "L0s",
-        "L1.0",
-        "L1.1"
+        "L2"
       ],
-      "correctIndex": 0,
-      "learning": "L1.2 is the deepest power-saving sub-state within L1, trading the longest wake-up delay for the greatest energy savings.",
+      "correctIndex": 2,
+      "learning": "L0s is a very light sleep state in PCIe power management designed for short durations of idleness, letting the link quickly wake up to resume activity.",
       "articleTitle": "Power Management States in the context of PCIe",
       "articleUrl": "https://medium.com/@frdspuzi/power-management-states-in-the-context-of-pcie-b6af49e24856?source=rss-57690523ab0c------2",
       "category": "uncategorized"
     },
     {
-      "question": "In Islamic theology, what term refers to Allah's complete, eternal, already-written plan for every event, as distinct from how those events actually unfold in a person's life?",
+      "question": "In Islamic theology, which term refers specifically to Allah's complete, eternal, pre-written plan and knowledge of all events, as opposed to how those events actually unfold?",
       "options": [
         "Tawakkul",
         "Qadr",
         "Qada'",
-        "Ikhtiyar"
+        "Rida"
       ],
       "correctIndex": 1,
-      "learning": "Qadr is Allah's preordained and complete knowledge of events, while Qada' is the actual unfolding of those events as they happen.",
-      "articleTitle": "The Art of Qada’ and Qadr",
+      "learning": "Qadr is everything Allah has planned and written for a person's life, including all events big or small, while Qada' is the actual unfolding of those events as they happen.",
+      "articleTitle": "The Art of Qada' and Qadr",
       "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "An explainer on divine decree uses a specific Quranic verse to argue that people have real power to change their own circumstances through their actions: \"Allah does not change the condition of a people until they change what is in themselves.\" Which surah is this verse from?",
+      "question": "A well-known verse in Surah Ar-Ra'd (13:11) teaches that Allah will not change the condition of a people until what happens first?",
       "options": [
-        "Surah Ar-Ra'd",
-        "Surah Al-Hadid",
-        "Surah Ghafir",
-        "Surah Al-Baqarah"
+        "They change what is within themselves",
+        "They migrate to a new land",
+        "They seek forgiveness publicly",
+        "They offer additional charity"
       ],
       "correctIndex": 0,
-      "learning": "Surah Ar-Ra'd 13:11 is used to show that sincere dua and action can change one's Qada', even though that change was always known within Allah's Qadr.",
-      "articleTitle": "The Art of Qada’ and Qadr",
+      "learning": "Surah Ar-Ra'd 13:11 states that Allah does not change the condition of a people until they change what is in themselves, meaning personal change can alter one's Qada' even though it was always known as part of Allah's Qadr.",
+      "articleTitle": "The Art of Qada' and Qadr",
       "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "A data analysis applying the 80/20 Pareto Principle to Quranic vocabulary found that the 20 most frequent words actually account for roughly what percentage of the entire text?",
+      "question": "Applying the Pareto Principle (the 80/20 rule) to word frequency in the Quran's Arabic text, the 20 most repeated words were found to make up roughly what share of the entire text?",
       "options": [
-        "About 50%",
         "About 80%",
-        "About 65%",
-        "About 21%"
+        "About 5%",
+        "About 21%",
+        "About 50%"
       ],
-      "correctIndex": 3,
-      "learning": "Contrary to a strict Pareto expectation, the top 20 most repeated words in the Quran only accumulate to around 20.83% of the text.",
+      "correctIndex": 2,
+      "learning": "A data analysis found the top 20 most frequent words in the Quran accumulate to only about 20.83% of the text, not the 80% the Pareto Principle might suggest, though they remain the first words worth mastering in Quranic Arabic.",
       "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
       "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "In Arabic script, what term refers to the small markings placed above or below letters to indicate vowel sounds and pronunciation?",
+      "question": "Classical Arabic is estimated to contain roughly how many distinct words for every single word listed in the Oxford English Dictionary?",
       "options": [
-        "Tafsir",
-        "Tajweed",
-        "Isnad",
-        "Tashkeel"
+        "71",
+        "17",
+        "7",
+        "710"
       ],
-      "correctIndex": 3,
-      "learning": "Tashkeel marks help indicate pronunciation in Arabic text; without them, reading can be ambiguous since identical spellings can have different vowel sounds.",
+      "correctIndex": 0,
+      "learning": "Arabic has approximately 12 million distinct words compared to the Oxford English Dictionary's 170,000 English words, an approximate 71:1 ratio of Arabic words to English words.",
       "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
       "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
       "category": "islam"
     },
     {
-      "question": "In the concept of \"Barakah Culture\", as opposed to \"Hustle Culture\", what is identified as the true marker of success in business, beyond having a good strategy?",
+      "question": "A reflection on 'Hustle Culture' traces its roots to five pillars. Which of the following is identified as one of them?",
       "options": [
-        "Brand recognition",
-        "Market share",
-        "Barakah",
-        "Profit margins"
+        "Social media addiction",
+        "Fear of death",
+        "Lack of sleep",
+        "Urbanization"
       ],
-      "correctIndex": 2,
-      "learning": "A business can serve a purpose beyond profit; what makes one truly succeed is Barakah, not just good strategy.",
+      "correctIndex": 1,
+      "learning": "Hustle Culture, where work becomes the centre of life and crowds out faith, family and health, is traced to five pillars: materialism, individualism, capitalism, consumerism, and fear of death.",
       "articleTitle": "The Barakah Effect",
       "articleUrl": "/books/the-barakah-effect/",
       "category": "Books"
     },
     {
-      "question": "\"Hustle Culture\", where work crowds out faith, family and health, is traced back to five pillars. Which of these is one of them?",
+      "question": "When trying to recognize whether 'Barakah' (blessing) is missing from one's work, which feeling is pointed to as a key warning sign, even while earning a good salary?",
       "options": [
-        "Technology",
-        "Urbanization",
-        "Globalization",
-        "Materialism"
+        "Having difficult coworkers",
+        "Feeling empty despite outward success",
+        "Working unusually long hours",
+        "Receiving no promotions"
       ],
-      "correctIndex": 3,
-      "learning": "Hustle Culture is traced to five pillars: materialism, individualism, capitalism, consumerism and fear of death.",
+      "correctIndex": 1,
+      "learning": "A well-paying job that still feels empty is described as a sign that Barakah is missing, even when the role is objectively a good opportunity to be grateful for.",
       "articleTitle": "The Barakah Effect",
       "articleUrl": "/books/the-barakah-effect/",
       "category": "Books"
     },
     {
-      "question": "A framework for understanding success argues that hard work alone rarely explains it. What term describes the edges people have — many never earned — that actually tip the odds in their favor?",
+      "question": "An 'unfair advantage' in business is described, through analogy, as functioning like what around a venture, keeping competitors from easily copying or buying their way in?",
       "options": [
-        "Market inefficiency",
-        "Comparative advantage",
-        "Unfair advantages",
-        "Competitive moat"
+        "A wall around a city",
+        "A lock on a door",
+        "A moat around a castle",
+        "A fence around a farm"
       ],
       "correctIndex": 2,
-      "learning": "Unfair advantages are edges others can't easily copy, and many of them, like family or upbringing, were never earned in the first place.",
+      "learning": "An unfair advantage puts you ahead of others and can't easily be copied or bought, functioning like a moat around a castle that protects what's inside.",
       "articleTitle": "The Unfair Advantage",
       "articleUrl": "/books/the-unfair-advantage/",
       "category": "Books"
     },
     {
-      "question": "A concept explored in reflections on success and privilege holds that advantages don't simply add up over time. What do they do instead — a dynamic that also applies to disadvantages?",
+      "question": "Which entrepreneur is quoted with the line, 'It's not about working harder. It's about working the system'?",
       "options": [
-        "They compound",
-        "They average out",
-        "They cancel out",
-        "They plateau"
+        "Evan Spiegel",
+        "Mark Zuckerberg",
+        "Jeff Bezos",
+        "Elon Musk"
       ],
       "correctIndex": 0,
-      "learning": "Advantages compound, with early wins bringing more chances, and disadvantages compound in the same way.",
+      "learning": "Evan Spiegel is quoted as saying, \"It's not about working harder. It's about working the system,\" tying privilege and insight together with putting effort where it actually counts.",
       "articleTitle": "The Unfair Advantage",
       "articleUrl": "/books/the-unfair-advantage/",
       "category": "Books"
     }
   ],
-  "fetchedAt": "2026-12-23T22:34:04.733Z"
+  "fetchedAt": "2026-12-24T22:34:20.516Z"
 }
