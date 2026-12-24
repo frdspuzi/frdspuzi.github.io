@@ -1,69 +1,53 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "papers": [
     {
-      "id": "hf:2612.35527",
-      "doi": "https://arxiv.org/abs/2612.35527",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "id": "hf:2612.20083",
+      "doi": "https://arxiv.org/abs/2612.20083",
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "publicationDate": "2026-12-11",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Sohyun An et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Robot AI models look from fixed camera angles, so they miss details they need to handle objects.",
+      "fix": "Letting the model choose its own extra camera views raised task success from 22.4% to 56.5% on 17 RoboLab tasks.",
+      "practicalUseCase": "Robots that choose where to look can do far more without retraining, so test view-picking before buying better models.",
+      "limitation": "Failures still show weak visual understanding and poor planning, and the top result assumes full knowledge of the scene.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.20083"
+    },
+    {
+      "id": "hf:2612.38500",
+      "doi": "https://arxiv.org/abs/2612.38500",
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "publicationDate": "2026-12-22",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Haolin He et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Training AI to watch live video and speak only at the right moment needs rare, hand-labeled video data.",
+      "fix": "Imagining trains on 36,000 text-only dialogues and beats four open-source live models on five of six benchmarks.",
+      "practicalUseCase": "You can teach live-stream behavior with cheap text alone, so skip costly video labeling when you build similar assistants.",
+      "limitation": "The result comes from one base model, Qwen3-Omni, and it won five of six tests, not all.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.38500"
+    },
+    {
+      "id": "hf:2612.34691",
+      "doi": "https://arxiv.org/abs/2612.34691",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
       "publicationDate": "2026-12-20",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Bin Xiao et al.",
+      "leadAuthor": "Shuqi Lu et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Long-text AI models waste up to 77.1% of decoding time picking and loading memory entries for each request.",
-      "fix": "StrideKV picks entries once every two steps for the whole batch, keeping accuracy within 0.60 points and raising speed 34.4-66.0%.",
-      "practicalUseCase": "If you serve long prompts in batches, fetching memory less often cuts cost, so test a fixed reuse schedule.",
-      "limitation": "The reported tests cover four models on A100 GPUs, so results may differ on other hardware.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.35527"
-    },
-    {
-      "id": "hf:2612.29884",
-      "doi": "https://arxiv.org/abs/2612.29884",
-      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-      "publicationDate": "2026-12-20",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Chaoyi Huang et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "AI agent sandboxes take about 500 ms to resume, while the agent's real work takes only milliseconds.",
-      "fix": "Sandswap keeps clean tiny virtual machines ready and swaps in each agent's disk, adding only 1.37 ms per call.",
-      "practicalUseCase": "If you run coding agents at scale, a warm pool of empty machines removes sandbox wait, so use one.",
-      "limitation": "The source is a technical report from the authors, so it shows one Claude Code run, not wide field use.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.29884"
-    },
-    {
-      "id": "hf:2612.32299",
-      "doi": "https://arxiv.org/abs/2612.32299",
-      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "publicationDate": "2026-12-18",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yipeng Shen et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Image services with many fast models cannot give every model spare GPUs, so bursts of requests miss deadlines.",
-      "fix": "Rosace spreads every model across all GPUs, so any GPU serves any model, meeting deadlines up to 56.2 points more.",
-      "practicalUseCase": "If you host many image models on one machine, sharing weights across GPUs handles bursts, so avoid pinning models.",
-      "limitation": "The test used one eight-GPU node with fast links and ten models, so smaller setups may gain less.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.32299"
-    },
-    {
-      "id": "hf:2612.35377",
-      "doi": "https://arxiv.org/abs/2612.35377",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "publicationDate": "2026-11-06",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Aruna Srivastava et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Hiring and language tests now use audio AI models, but nobody knew if accents change the scores.",
-      "fix": "Several models gave lower delivery scores to Chinese and Nigerian accents, whatever the content quality.",
-      "practicalUseCase": "If AI scores your speech for a job or test, accent can cost points, so ask for human review.",
-      "limitation": "The study covers six models and five English accent groups, so other accents and models may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.35377"
+      "problem": "Nobody had a fair test of whether AI agents can find disease genes on their own.",
+      "fix": "Across 16 AI agent systems, the best one finished only 53.8% of tasks end to end.",
+      "practicalUseCase": "AI agents cannot yet run genetics research alone, so keep a human expert checking every claimed discovery.",
+      "limitation": "The tests use past discoveries in a locked sandbox, and agents still fail at proving mechanisms and admitting uncertainty.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.34691"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +60,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew if public interest in halal products drives how much Islamic financing banks provide.",
-      "fix": "In 16 OIC countries from 2014 to 2023, more halal searches meant more Islamic financing, mostly via Murabaha and Ijarah.",
-      "practicalUseCase": "Demand for halal products pulls Islamic finance along, so banks should offer simple, consumer-friendly contracts first.",
-      "limitation": "Online search volume is only a stand-in for awareness, and the effect on Mudarabah and Musharakah is weak.",
+      "problem": "Nobody knew whether growing consumer interest in halal products pushes banks to offer more Islamic financing.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal online searches meant more Islamic financing, mainly Murabaha and Ijarah.",
+      "practicalUseCase": "Consumer demand leads Islamic financing, so banks can watch halal search trends to decide which simple contracts to expand.",
+      "limitation": "The effect on Mudarabah and Musharakah is weak, and online search volume only stands in for real awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,11 +77,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses lacked evidence on which parts of Shari'ah-compliant banking actually improve their results.",
-      "fix": "Affordability and ease of access drive business performance most, while awareness alone has limited direct effect.",
-      "practicalUseCase": "If banks want stronger small businesses, cheaper and easier Shari'ah-compliant services help more than awareness campaigns.",
-      "limitation": "The data is a one-time survey of business owners in Baidoa, so it shows links, not cause.",
+      "problem": "Small businesses in Baidoa, Somalia, struggle to use Shari'ah-compliant banking, and no one knew which barrier hurts most.",
+      "fix": "Affordability and ease of access drive small business performance most, while awareness has little direct effect.",
+      "practicalUseCase": "Cutting costs and simplifying service helps small firms more than awareness campaigns, so regulators and banks should fix those first.",
+      "limitation": "The data come from one survey of owners in one Somali city, so results show links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
+    },
+    {
+      "id": "https://openalex.org/W7252819973",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
+      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
+      "publicationDate": "2026-12-18",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Najmul Haque Kawsar et al.",
+      "institution": "International Islamic University Malaysia",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "The draft AAOIFI sukuk standard SS62 may clash with the laws of major issuing markets.",
+      "fix": "SS62 allows a workable middle ground, but debt secured on assets holders do not own fits no compliance pathway.",
+      "practicalUseCase": "Sharia boards can review each sukuk in a fixed order, and regulators can see which legal reforms open stronger pathways.",
+      "limitation": "The pathways come from conceptual analysis, the draft may still change, and court evidence on investor rights is limited.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
 }
