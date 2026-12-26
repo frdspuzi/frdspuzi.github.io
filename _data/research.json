@@ -1,85 +1,53 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "papers": [
     {
-      "id": "hf:2612.35524",
-      "doi": "https://arxiv.org/abs/2612.35524",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "id": "hf:2612.41450",
+      "doi": "https://arxiv.org/abs/2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "publicationDate": "2026-12-23",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Yuxuan Zhang et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "AI agents may rewrite their own tool setup, but nobody knew if those gains hold on new tasks.",
+      "fix": "Claude Opus 5 gained 8.33 points on unseen tasks after rewriting its own setup, but GPT-5.5 gained only 0.55.",
+      "practicalUseCase": "Self-improving agents are not a sure win, so test any self-edited setup on tasks it has not seen.",
+      "limitation": "The test covered seven models and 100 tasks, so results may differ on other models and task types.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.41450"
+    },
+    {
+      "id": "hf:2612.34295",
+      "doi": "https://arxiv.org/abs/2612.34295",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
       "publicationDate": "2026-12-20",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Hao Fei et al.",
+      "leadAuthor": "Emilio Ferrara",
       "topics": [
         "Tech"
       ],
-      "problem": "AI models read only a few data types, and coding agents often misread files like scans or sensor signals.",
-      "fix": "Omni-Agent lets any language model read odd files, lifting hard-task perception 10.1 points and answer accuracy 8.8 points.",
-      "practicalUseCase": "A plain add-on layer can beat bigger models at reading strange files, so try a harness before switching models.",
-      "limitation": "Results come from ten test models and benchmark tasks, so real messy files may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.35524"
+      "problem": "Safety checks ask AI models to explain their own behavior, but nobody knew if models see what changes it.",
+      "fix": "Models change answers under hidden cues, deny the cue mattered, and predict their own shifts no better than outside observers.",
+      "practicalUseCase": "Asking a model why it acted is weak proof, so audit it with controlled tests and inspect its internals.",
+      "limitation": "The tests covered only three open-weight models from two families, so other models may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.34295"
     },
     {
-      "id": "hf:2612.39594",
-      "doi": "https://arxiv.org/abs/2612.39594",
-      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "publicationDate": "2026-12-22",
+      "id": "hf:2507.14503",
+      "doi": "https://arxiv.org/abs/2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "publicationDate": "2026-12-23",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Kazuki Fujii et al.",
+      "leadAuthor": "Jiequan Cui et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Teams that train language models on split GPU groups do not know how stale data hurts training stability.",
-      "fix": "Balancing the train-to-rollout node ratio cut 300-step training time by 1.70 to 2.11 times and avoided collapse.",
-      "practicalUseCase": "Stale data is mostly a node-ratio problem, so balance your GPU nodes first, then cap staleness.",
-      "limitation": "Tests covered 59 runs on two Qwen3 model sizes, so other models may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.39594"
-    },
-    {
-      "id": "hf:2612.39608",
-      "doi": "https://arxiv.org/abs/2612.39608",
-      "title": "Polyphase Looped Language Models",
-      "publicationDate": "2026-12-22",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Zekun Wang et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Looped language models settle on one guess about the hidden state, which limits their reasoning.",
-      "fix": "Polyphase models compute several nearby states at once and beat the Parcae looped model on loss, reasoning and math tests.",
-      "practicalUseCase": "Averaging a few parallel guesses gives better small models without extra tricks, so consider this design for small-model training.",
-      "limitation": "Tests cover models from 140M to 1.3B parameters, so larger sizes remain untested.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.39608"
-    },
-    {
-      "id": "hf:2612.37874",
-      "doi": "https://arxiv.org/abs/2612.37874",
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "publicationDate": "2026-12-21",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Idriss Malek et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Neural solvers for graph optimization often lose to strong search methods and do badly on unfamiliar graph types.",
-      "fix": "A small shared neural rule, NCA-CO, won or tied in 20 of 21 time-matched comparisons across seven benchmarks.",
-      "practicalUseCase": "Tiny learned local rules can match heavy solvers and transfer to new graphs, so try them before building large models.",
-      "limitation": "Results come from seven benchmarks, so other problem types and graph sizes may give different outcomes.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.37874"
-    },
-    {
-      "id": "hf:2612.35372",
-      "doi": "https://arxiv.org/abs/2612.35372",
-      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-      "publicationDate": "2026-12-20",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Zhongrui Gui et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Finding who speaks, and where, in video needs a chain of separate steps that often fails in real footage.",
-      "fix": "OmniSpeak finds speakers directly from full video frames and beat multi-stage pipelines on all six localization benchmarks.",
-      "practicalUseCase": "One end-to-end model replaces a fragile pipeline, so use it as the starting point for speaker tracking tools.",
-      "limitation": "Results come from benchmarks, including a 21.9-hour film set, so home or noisy recordings may score lower.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.35372"
+      "problem": "Distillation copies a big model into a small one, but ignores how well the small model can predict it.",
+      "fix": "CondKD beats the standard baseline by 16.29% without labels and reaches 82.36% top-1 accuracy with ResNet-50 on ImageNet.",
+      "practicalUseCase": "Small models can get closer to large ones, so try this method when you must shrink an image model.",
+      "limitation": "The results come from image tasks, so other kinds of models may not gain the same amount.",
+      "fullTextUrl": "https://huggingface.co/papers/2507.14503"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -92,10 +60,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew if consumer interest in halal products drives how much Islamic financing banks provide.",
-      "fix": "More halal search interest raised Islamic financing across 16 OIC countries, mainly through Murabaha and Ijarah contracts.",
-      "practicalUseCase": "Demand follows consumer interest, so banks should push simple, consumer-friendly contracts like Murabaha and Ijarah first.",
-      "limitation": "Search intensity only proxies awareness, and the effect on Mudarabah and Musharakah was weak.",
+      "problem": "Banks and regulators did not know if public interest in halal products drives Islamic financing.",
+      "fix": "More online halal searches raise total Islamic financing across 16 OIC countries, mostly through Murabaha and Ijarah contracts.",
+      "practicalUseCase": "Search trends can signal demand for Islamic finance, so lenders should watch them when they plan simple, consumer-focused products.",
+      "limitation": "The data covers 16 countries over 2014 to 2023, and search volume is only a rough proxy for awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -109,11 +77,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia, lack clear evidence on which parts of Shari'ah-compliant banking help them grow.",
-      "fix": "Affordability and ease of access drove business performance most, while general access helped a little and awareness barely mattered.",
-      "practicalUseCase": "Cheap, simple Shari'ah-compliant services help small firms more than awareness does, so lenders should cut costs.",
-      "limitation": "One survey in one Somali city shows links, not cause, so other regions may differ.",
+      "problem": "Somali small businesses use Islamic banks, but it was unclear which part of access helps them most.",
+      "fix": "Low cost and easy access drive small business performance most, while awareness of Shari'ah-compliant products has little direct effect.",
+      "practicalUseCase": "Cheaper and simpler services help firms more than ads, so banks should cut fees and streamline service first.",
+      "limitation": "The survey covers one city, Baidoa, and shows links between access and performance, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
+    },
+    {
+      "id": "https://openalex.org/W7252819973",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
+      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
+      "publicationDate": "2026-12-18",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Najmul Haque Kawsar et al.",
+      "institution": "International Islamic University Malaysia",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Draft sukuk standard 62 might clash with the laws of the main issuing countries.",
+      "fix": "Only three rules are necessary: no extra guarantee, functional ownership, and loss sharing; the other rules are lesser.",
+      "practicalUseCase": "Issuers can follow the necessary rules and relax the lesser ones, so check structures against those three first.",
+      "limitation": "The findings are propositions from conceptual analysis, and the draft may change before release.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
 }
