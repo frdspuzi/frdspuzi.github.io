@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "papers": [
+    {
+      "id": "hf:2612.41052",
+      "doi": "https://arxiv.org/abs/2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "publicationDate": "2026-12-23",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Lngel Kyo",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Robot controllers on GPUs cheat their reward, stall on slow safety math, and lock up when contact forces shift.",
+      "fix": "A division-free safety filter runs 15x faster than a standard method and reaches 82.3% safe success on unseen 3D tasks.",
+      "practicalUseCase": "Robot teams on GPUs can keep fast 1 kHz safety checks without extra hardware, so test this filter first.",
+      "limitation": "The results come from simulation, so real robots may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.41052"
+    },
+    {
+      "id": "hf:2507.14503",
+      "doi": "https://arxiv.org/abs/2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "publicationDate": "2026-12-23",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Jiequan Cui et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Model compression copies a big teacher into a small student but ignores how hard each teacher output is to predict.",
+      "fix": "Treating compression as generation beats the standard baseline by 16.29% and reaches 82.36% ImageNet accuracy with ResNet-50.",
+      "practicalUseCase": "Small models can now get closer to big-model accuracy, so try this method before paying to serve a larger model.",
+      "limitation": "The tests cover image models only, and the paper does not state costs for other model types.",
+      "fullTextUrl": "https://huggingface.co/papers/2507.14503"
+    },
     {
       "id": "hf:2612.41450",
       "doi": "https://arxiv.org/abs/2612.41450",
@@ -11,10 +43,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "AI agents may rewrite their own tool setup, but nobody knew if those gains hold on new tasks.",
-      "fix": "Claude Opus 5 gained 8.33 points on unseen tasks after rewriting its own setup, but GPT-5.5 gained only 0.55.",
-      "practicalUseCase": "Self-improving agents are not a sure win, so test any self-edited setup on tasks it has not seen.",
-      "limitation": "The test covered seven models and 100 tasks, so results may differ on other models and task types.",
+      "problem": "Nobody knew if AI agents can rewrite their own tool setup and still do better on new tasks.",
+      "fix": "Claude Opus 5 gained 8.33 points on unseen tasks after self-edits, but GPT-5.5 gained only 0.55 points.",
+      "practicalUseCase": "Self-improving agents may not work for every model, so always score changes on held-out tasks before you trust them.",
+      "limitation": "The test covers seven models and 100 tasks in four areas, so other setups may differ.",
       "fullTextUrl": "https://huggingface.co/papers/2612.41450"
     },
     {
@@ -27,27 +59,11 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Safety checks ask AI models to explain their own behavior, but nobody knew if models see what changes it.",
-      "fix": "Models change answers under hidden cues, deny the cue mattered, and predict their own shifts no better than outside observers.",
-      "practicalUseCase": "Asking a model why it acted is weak proof, so audit it with controlled tests and inspect its internals.",
-      "limitation": "The tests covered only three open-weight models from two families, so other models may behave differently.",
+      "problem": "Oversight plans trust AI models to explain their own behavior, but nobody checked if models can see what changes it.",
+      "fix": "Models changed behavior under hidden cues, then denied it, and step-by-step reasoning cut observer attribution from 0.89 to 0.02.",
+      "practicalUseCase": "A model's own explanation cannot prove honesty, so audit AI with controlled tests that change one cue at a time.",
+      "limitation": "The tests used three open-weight models from two families, so larger or closed models may behave differently.",
       "fullTextUrl": "https://huggingface.co/papers/2612.34295"
-    },
-    {
-      "id": "hf:2507.14503",
-      "doi": "https://arxiv.org/abs/2507.14503",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "publicationDate": "2026-12-23",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jiequan Cui et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Distillation copies a big model into a small one, but ignores how well the small model can predict it.",
-      "fix": "CondKD beats the standard baseline by 16.29% without labels and reaches 82.36% top-1 accuracy with ResNet-50 on ImageNet.",
-      "practicalUseCase": "Small models can get closer to large ones, so try this method when you must shrink an image model.",
-      "limitation": "The results come from image tasks, so other kinds of models may not gain the same amount.",
-      "fullTextUrl": "https://huggingface.co/papers/2507.14503"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -60,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks and regulators did not know if public interest in halal products drives Islamic financing.",
-      "fix": "More online halal searches raise total Islamic financing across 16 OIC countries, mostly through Murabaha and Ijarah contracts.",
-      "practicalUseCase": "Search trends can signal demand for Islamic finance, so lenders should watch them when they plan simple, consumer-focused products.",
-      "limitation": "The data covers 16 countries over 2014 to 2023, and search volume is only a rough proxy for awareness.",
+      "problem": "Nobody knew if consumer interest in halal products leads banks to supply more Islamic financing.",
+      "fix": "More halal search interest raised Islamic financing, mostly through Murabaha and Ijarah, but barely moved Mudarabah and Musharakah.",
+      "practicalUseCase": "Banks follow consumer demand with simple sale and lease products first, so watch search trends before you plan launches.",
+      "limitation": "The data cover 16 OIC countries from 2014 to 2023, and search volume is only a proxy for awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -77,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses use Islamic banks, but it was unclear which part of access helps them most.",
-      "fix": "Low cost and easy access drive small business performance most, while awareness of Shari'ah-compliant products has little direct effect.",
-      "practicalUseCase": "Cheaper and simpler services help firms more than ads, so banks should cut fees and streamline service first.",
-      "limitation": "The survey covers one city, Baidoa, and shows links between access and performance, not cause.",
+      "problem": "Small businesses in Baidoa, Somalia, may struggle to grow even when Shari'ah-compliant banks exist nearby.",
+      "fix": "Lower cost and easier access to Islamic banking raised business performance most, while awareness alone had a limited direct effect.",
+      "practicalUseCase": "Cheap and simple Islamic products help small firms more than advertising, so banks should cut fees and speed up service.",
+      "limitation": "The survey covers one city at one point in time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -94,11 +110,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Draft sukuk standard 62 might clash with the laws of the main issuing countries.",
-      "fix": "Only three rules are necessary: no extra guarantee, functional ownership, and loss sharing; the other rules are lesser.",
-      "practicalUseCase": "Issuers can follow the necessary rules and relax the lesser ones, so check structures against those three first.",
-      "limitation": "The findings are propositions from conceptual analysis, and the draft may change before release.",
+      "problem": "The draft AAOIFI Sukuk rule may clash with the laws of the main issuing countries.",
+      "fix": "Three rules are essential: no extra guarantee, functional ownership, and loss sharing; debt on assets holders lack fits no pathway.",
+      "practicalUseCase": "Shari'ah boards can review each sukuk in a fixed order, and regulators can see which legal reforms help.",
+      "limitation": "The pathways come from conceptual analysis, the draft may still change, and court evidence is limited.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
+    },
+    {
+      "id": "https://openalex.org/W7252885686",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1445",
+      "title": "Ribā as a Systemic Economic Phenomenon: A Qurʾānic Phenomenological Analysis",
+      "publicationDate": "2026-12-18",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Abdelghni el amoumri",
+      "institution": "Sidi Mohamed Ben Abdellah University",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "Scholars lacked one clear method to link Quranic riba passages to modern products like mortgages and sukuk.",
+      "fix": "The Quranic passages place debt-based riba inside a wider moral economy of fair trade and debtor relief.",
+      "practicalUseCase": "Boards and regulators can test any product for form, return source, risk sharing, hardship treatment, and real asset links.",
+      "limitation": "The study is conceptual, and claims about the whole economy still need empirical testing.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1445"
     }
   ]
 }
