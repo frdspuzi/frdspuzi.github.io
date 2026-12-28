@@ -1,38 +1,6 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "papers": [
-    {
-      "id": "hf:2612.41052",
-      "doi": "https://arxiv.org/abs/2612.41052",
-      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-      "publicationDate": "2026-12-23",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Lngel Kyo",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Robot controllers on GPUs cheat their reward, stall on slow safety math, and lock up when contact forces shift.",
-      "fix": "A division-free safety filter runs 15x faster than a standard method and reaches 82.3% safe success on unseen 3D tasks.",
-      "practicalUseCase": "Robot teams on GPUs can keep fast 1 kHz safety checks without extra hardware, so test this filter first.",
-      "limitation": "The results come from simulation, so real robots may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.41052"
-    },
-    {
-      "id": "hf:2507.14503",
-      "doi": "https://arxiv.org/abs/2507.14503",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "publicationDate": "2026-12-23",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jiequan Cui et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Model compression copies a big teacher into a small student but ignores how hard each teacher output is to predict.",
-      "fix": "Treating compression as generation beats the standard baseline by 16.29% and reaches 82.36% ImageNet accuracy with ResNet-50.",
-      "practicalUseCase": "Small models can now get closer to big-model accuracy, so try this method before paying to serve a larger model.",
-      "limitation": "The tests cover image models only, and the paper does not state costs for other model types.",
-      "fullTextUrl": "https://huggingface.co/papers/2507.14503"
-    },
     {
       "id": "hf:2612.41450",
       "doi": "https://arxiv.org/abs/2612.41450",
@@ -43,10 +11,10 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Nobody knew if AI agents can rewrite their own tool setup and still do better on new tasks.",
-      "fix": "Claude Opus 5 gained 8.33 points on unseen tasks after self-edits, but GPT-5.5 gained only 0.55 points.",
-      "practicalUseCase": "Self-improving agents may not work for every model, so always score changes on held-out tasks before you trust them.",
-      "limitation": "The test covers seven models and 100 tasks in four areas, so other setups may differ.",
+      "problem": "AI agents that rewrite their own tool setup might not get better on tasks they have not seen.",
+      "fix": "On 100 unseen tasks, Claude Opus 5 gained 8.33 points, while GPT-5.5 gained only 0.55 points.",
+      "practicalUseCase": "Gains on practice tasks can vanish on new ones, so test any self-improving agent on held-out work.",
+      "limitation": "It tests seven models on 100 tasks in four areas, with model weights fixed.",
       "fullTextUrl": "https://huggingface.co/papers/2612.41450"
     },
     {
@@ -59,11 +27,43 @@
       "topics": [
         "Tech"
       ],
-      "problem": "Oversight plans trust AI models to explain their own behavior, but nobody checked if models can see what changes it.",
-      "fix": "Models changed behavior under hidden cues, then denied it, and step-by-step reasoning cut observer attribution from 0.89 to 0.02.",
-      "practicalUseCase": "A model's own explanation cannot prove honesty, so audit AI with controlled tests that change one cue at a time.",
-      "limitation": "The tests used three open-weight models from two families, so larger or closed models may behave differently.",
+      "problem": "Safety checks assume a model can tell when a hidden cue changes its own answers.",
+      "fix": "In 11,520 trials, three open models shifted under cues, denied it, and predicted shifts no better than outsiders.",
+      "practicalUseCase": "Do not trust a model's own explanation to catch hidden bias; use controlled tests that change one cue.",
+      "limitation": "It tests three open-weight models from two families, so results may not hold for other models.",
       "fullTextUrl": "https://huggingface.co/papers/2612.34295"
+    },
+    {
+      "id": "hf:2612.41052",
+      "doi": "https://arxiv.org/abs/2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "publicationDate": "2026-12-23",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Lngel Kyo",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Robot controllers on GPUs exploit reward gaps, run slow safety math, and lock up when contact forces shift.",
+      "fix": "A new safety filter runs 15.03x to 15.19x faster than a compiled baseline and gets 82.3% safe success.",
+      "practicalUseCase": "Fast safety checks let robots keep working under surprise forces, so add a shield layer instead of retraining.",
+      "limitation": "It tests simulated tasks on GPUs, so real robot results are not shown.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.41052"
+    },
+    {
+      "id": "hf:2507.14503",
+      "doi": "https://arxiv.org/abs/2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "publicationDate": "2026-12-23",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Jiequan Cui et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Small student models copy big teacher models without considering how well the teacher's knowledge can be predicted.",
+      "fix": "The new method beats the standard baseline by 16.29% without labels and hits 82.36% ImageNet accuracy.",
+      "practicalUseCase": "Better teaching methods give you smaller, accurate models, so try this method when you need a compact image model.",
+      "limitation": "It reports image-model results only, so other tasks are untested.",
+      "fullTextUrl": "https://huggingface.co/papers/2507.14503"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew if consumer interest in halal products leads banks to supply more Islamic financing.",
-      "fix": "More halal search interest raised Islamic financing, mostly through Murabaha and Ijarah, but barely moved Mudarabah and Musharakah.",
-      "practicalUseCase": "Banks follow consumer demand with simple sale and lease products first, so watch search trends before you plan launches.",
-      "limitation": "The data cover 16 OIC countries from 2014 to 2023, and search volume is only a proxy for awareness.",
+      "problem": "Nobody knew if growing consumer interest in halal products leads banks to offer more Islamic financing.",
+      "fix": "In 16 OIC countries over 2014-2023, more halal searches raised Islamic financing, mostly via Murabaha and Ijarah.",
+      "practicalUseCase": "Consumer demand moves simple contracts first, so product teams should start with Murabaha and Ijarah.",
+      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah stays weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +93,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia, may struggle to grow even when Shari'ah-compliant banks exist nearby.",
-      "fix": "Lower cost and easier access to Islamic banking raised business performance most, while awareness alone had a limited direct effect.",
-      "practicalUseCase": "Cheap and simple Islamic products help small firms more than advertising, so banks should cut fees and speed up service.",
-      "limitation": "The survey covers one city at one point in time, so it shows links, not cause.",
+      "problem": "Small businesses in Baidoa, Somalia, lack evidence on which parts of Shari'ah-compliant banking help them most.",
+      "fix": "A survey of business owners found affordability and ease of access drive performance most, while awareness adds little.",
+      "practicalUseCase": "Cheaper, easier services help small firms more than awareness drives, so banks should cut costs first.",
+      "limitation": "It uses one cross-sectional survey in one city, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,10 +110,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "The draft AAOIFI Sukuk rule may clash with the laws of the main issuing countries.",
-      "fix": "Three rules are essential: no extra guarantee, functional ownership, and loss sharing; debt on assets holders lack fits no pathway.",
-      "practicalUseCase": "Shari'ah boards can review each sukuk in a fixed order, and regulators can see which legal reforms help.",
-      "limitation": "The pathways come from conceptual analysis, the draft may still change, and court evidence is limited.",
+      "problem": "The draft ṣukūk standard 62 sets strict rules, but its fit with the laws of major issuing markets was unclear.",
+      "fix": "Only three rules are necessary: no extra guarantee, functional ownership, and loss sharing in partnerships.",
+      "practicalUseCase": "Legal title can stay with the originator if functional ownership holds, so check those three rules first.",
+      "limitation": "The findings are conceptual, the draft may still change, and court evidence on investor rights is limited.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     },
     {
@@ -127,10 +127,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Scholars lacked one clear method to link Quranic riba passages to modern products like mortgages and sukuk.",
-      "fix": "The Quranic passages place debt-based riba inside a wider moral economy of fair trade and debtor relief.",
-      "practicalUseCase": "Boards and regulators can test any product for form, return source, risk sharing, hardship treatment, and real asset links.",
-      "limitation": "The study is conceptual, and claims about the whole economy still need empirical testing.",
+      "problem": "Debates on ribā often mix legal rules, moral claims, and economic outcomes into one argument.",
+      "fix": "The Qurʾān places debt-based ribā inside a wider moral economy of fair trade, debtor relief, and shared duty.",
+      "practicalUseCase": "Judge a loan by its act, effects, ruling, and application in order, instead of blaming ribā for every economic problem.",
+      "limitation": "It is strongest for debt-based ribā and does not replace the rules on ribā al-fadl.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1445"
     }
   ]
