@@ -1,69 +1,69 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "papers": [
     {
-      "id": "hf:2612.41450",
-      "doi": "https://arxiv.org/abs/2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "publicationDate": "2026-12-23",
+      "id": "hf:2612.27445",
+      "doi": "https://arxiv.org/abs/2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "publicationDate": "2026-12-21",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yuxuan Zhang et al.",
+      "leadAuthor": "Dwip Dalal et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "AI agents that rewrite their own tool setup might not get better on tasks they have not seen.",
-      "fix": "On 100 unseen tasks, Claude Opus 5 gained 8.33 points, while GPT-5.5 gained only 0.55 points.",
-      "practicalUseCase": "Gains on practice tasks can vanish on new ones, so test any self-improving agent on held-out work.",
-      "limitation": "It tests seven models on 100 tasks in four areas, with model weights fixed.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.41450"
+      "problem": "Robot policies often ignore what they see and repeat actions from their training scenes.",
+      "fix": "A test-time trick without retraining cut the spread of action plans by about half and improved five robot models.",
+      "practicalUseCase": "If robots can look harder at the right image regions for free, you can boost existing models without retraining them.",
+      "limitation": "It shows gains in simulation and four real manipulation tasks, so other tasks may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.27445"
     },
     {
-      "id": "hf:2612.34295",
-      "doi": "https://arxiv.org/abs/2612.34295",
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "publicationDate": "2026-12-20",
+      "id": "hf:2612.42338",
+      "doi": "https://arxiv.org/abs/2612.42338",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "publicationDate": "2026-12-24",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Emilio Ferrara",
+      "leadAuthor": "Wenrui Bao et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Safety checks assume a model can tell when a hidden cue changes its own answers.",
-      "fix": "In 11,520 trials, three open models shifted under cues, denied it, and predicted shifts no better than outsiders.",
-      "practicalUseCase": "Do not trust a model's own explanation to catch hidden bias; use controlled tests that change one cue.",
-      "limitation": "It tests three open-weight models from two families, so results may not hold for other models.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.34295"
+      "problem": "Robots that plan from a predicted video pass plan errors straight into their actions.",
+      "fix": "The robot first tests its plan as code in a physics twin, reaching 61.6% success against 54.6% with human videos.",
+      "practicalUseCase": "If code-tested plans beat human demos, you can skip recording new human videos for each new task.",
+      "limitation": "The real robot succeeded in 24 of 30 trials on one task, so wider claims need more tests.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.42338"
     },
     {
-      "id": "hf:2612.41052",
-      "doi": "https://arxiv.org/abs/2612.41052",
-      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-      "publicationDate": "2026-12-23",
+      "id": "hf:2612.38874",
+      "doi": "https://arxiv.org/abs/2612.38874",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "publicationDate": "2026-12-22",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Lngel Kyo",
+      "leadAuthor": "Prabal Gupta",
       "topics": [
         "Tech"
       ],
-      "problem": "Robot controllers on GPUs exploit reward gaps, run slow safety math, and lock up when contact forces shift.",
-      "fix": "A new safety filter runs 15.03x to 15.19x faster than a compiled baseline and gets 82.3% safe success.",
-      "practicalUseCase": "Fast safety checks let robots keep working under surprise forces, so add a shield layer instead of retraining.",
-      "limitation": "It tests simulated tasks on GPUs, so real robot results are not shown.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.41052"
+      "problem": "Many old secret letters stay unread because their ciphers have no gaps between symbols.",
+      "fix": "A new method finds boundaries and key together, beats existing tools on seven old ciphers, and reads a Medici letter.",
+      "practicalUseCase": "If you work with old ciphers, try this method first when the text has no symbol boundaries.",
+      "limitation": "Existing tools can still win when the text has boundaries and each symbol stands for one letter.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.38874"
     },
     {
-      "id": "hf:2507.14503",
-      "doi": "https://arxiv.org/abs/2507.14503",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "publicationDate": "2026-12-23",
+      "id": "hf:2612.42213",
+      "doi": "https://arxiv.org/abs/2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "publicationDate": "2026-12-24",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Jiequan Cui et al.",
+      "leadAuthor": "Yuning Gong et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Small student models copy big teacher models without considering how well the teacher's knowledge can be predicted.",
-      "fix": "The new method beats the standard baseline by 16.29% without labels and hits 82.36% ImageNet accuracy.",
-      "practicalUseCase": "Better teaching methods give you smaller, accurate models, so try this method when you need a compact image model.",
-      "limitation": "It reports image-model results only, so other tasks are untested.",
-      "fullTextUrl": "https://huggingface.co/papers/2507.14503"
+      "problem": "Generated panoramas give rough 3D scenes with blurry texture and surfaces that do not line up.",
+      "fix": "TerraWeld builds a depth scaffold first, then adds texture one location at a time, and scored better on 50 scenes.",
+      "practicalUseCase": "If you build 3D worlds from generated images, fix depth first and add detail later for cleaner scenes.",
+      "limitation": "Tests cover only 50 scenes and compare against selected baselines.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.42213"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew if growing consumer interest in halal products leads banks to offer more Islamic financing.",
-      "fix": "In 16 OIC countries over 2014-2023, more halal searches raised Islamic financing, mostly via Murabaha and Ijarah.",
-      "practicalUseCase": "Consumer demand moves simple contracts first, so product teams should start with Murabaha and Ijarah.",
-      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah stays weak.",
+      "problem": "Banks may not know whether public interest in halal products drives demand for Islamic financing.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches raised total Islamic financing, mainly Murabaha and Ijarah.",
+      "practicalUseCase": "If search interest signals demand, Islamic banks can watch online trends and push simple Murabaha and Ijarah products first.",
+      "limitation": "The effect on Mudarabah and Musharakah is weak, and search intensity is only a proxy for awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,45 +93,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small businesses in Baidoa, Somalia, lack evidence on which parts of Shari'ah-compliant banking help them most.",
-      "fix": "A survey of business owners found affordability and ease of access drive performance most, while awareness adds little.",
-      "practicalUseCase": "Cheaper, easier services help small firms more than awareness drives, so banks should cut costs first.",
-      "limitation": "It uses one cross-sectional survey in one city, so it shows links, not cause.",
+      "problem": "Small firms in Somalia struggle to know which Islamic banking features actually improve their results.",
+      "fix": "Affordability and ease of access drive firm performance most, while awareness of Shari'ah-compliant products has little direct effect.",
+      "practicalUseCase": "If cost and ease matter most, banks should cut fees and simplify service, not just run awareness campaigns.",
+      "limitation": "It surveys business owners in one city, Baidoa, so results show links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
-    },
-    {
-      "id": "https://openalex.org/W7252819973",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
-      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
-      "publicationDate": "2026-12-18",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Najmul Haque Kawsar et al.",
-      "institution": "International Islamic University Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "The draft ṣukūk standard 62 sets strict rules, but its fit with the laws of major issuing markets was unclear.",
-      "fix": "Only three rules are necessary: no extra guarantee, functional ownership, and loss sharing in partnerships.",
-      "practicalUseCase": "Legal title can stay with the originator if functional ownership holds, so check those three rules first.",
-      "limitation": "The findings are conceptual, the draft may still change, and court evidence on investor rights is limited.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
-    },
-    {
-      "id": "https://openalex.org/W7252885686",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1445",
-      "title": "Ribā as a Systemic Economic Phenomenon: A Qurʾānic Phenomenological Analysis",
-      "publicationDate": "2026-12-18",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Abdelghni el amoumri",
-      "institution": "Sidi Mohamed Ben Abdellah University",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Debates on ribā often mix legal rules, moral claims, and economic outcomes into one argument.",
-      "fix": "The Qurʾān places debt-based ribā inside a wider moral economy of fair trade, debtor relief, and shared duty.",
-      "practicalUseCase": "Judge a loan by its act, effects, ruling, and application in order, instead of blaming ribā for every economic problem.",
-      "limitation": "It is strongest for debt-based ribā and does not replace the rules on ribā al-fadl.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1445"
     }
   ]
 }
