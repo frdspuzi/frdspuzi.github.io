@@ -1,69 +1,69 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "papers": [
     {
-      "id": "hf:2612.27445",
-      "doi": "https://arxiv.org/abs/2612.27445",
-      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
-      "publicationDate": "2026-12-21",
+      "id": "hf:2612.45348",
+      "doi": "https://arxiv.org/abs/2612.45348",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "publicationDate": "2026-12-27",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Dwip Dalal et al.",
+      "leadAuthor": "Yunqiao Yang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Robot policies often ignore what they see and repeat actions from their training scenes.",
-      "fix": "A test-time trick without retraining cut the spread of action plans by about half and improved five robot models.",
-      "practicalUseCase": "If robots can look harder at the right image regions for free, you can boost existing models without retraining them.",
-      "limitation": "It shows gains in simulation and four real manipulation tasks, so other tasks may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.27445"
+      "problem": "Teams cannot tell whether code-to-video tools fail at planning the scene or at following the plan.",
+      "fix": "Agent-built scene guides raise the mean task score by 25.17 points out of 100, and video tools copy plan errors.",
+      "practicalUseCase": "If the plan drives the video, you should fix the scene program before you blame the video tool.",
+      "limitation": "Tests cover six task families and ten video generators, so other setups may behave differently.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.45348"
     },
     {
-      "id": "hf:2612.42338",
-      "doi": "https://arxiv.org/abs/2612.42338",
-      "title": "Code2World2Action: Code-Guided World Action Models",
-      "publicationDate": "2026-12-24",
+      "id": "hf:2612.43788",
+      "doi": "https://arxiv.org/abs/2612.43788",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "publicationDate": "2026-12-26",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Wenrui Bao et al.",
+      "leadAuthor": "Ziming Li et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Robots that plan from a predicted video pass plan errors straight into their actions.",
-      "fix": "The robot first tests its plan as code in a physics twin, reaching 61.6% success against 54.6% with human videos.",
-      "practicalUseCase": "If code-tested plans beat human demos, you can skip recording new human videos for each new task.",
-      "limitation": "The real robot succeeded in 24 of 30 trials on one task, so wider claims need more tests.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.42338"
+      "problem": "Noisy tests make it hard to tell real agent improvements from random luck.",
+      "fix": "Ruler-SI cuts test tokens by 35% and still matches the gains of normal validation.",
+      "practicalUseCase": "If you stop easy comparisons early, you can spend that test budget on close calls.",
+      "limitation": "Results come from four optimizers, four benchmarks, and two backbone models only.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.43788"
     },
     {
-      "id": "hf:2612.38874",
-      "doi": "https://arxiv.org/abs/2612.38874",
-      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-      "publicationDate": "2026-12-22",
+      "id": "hf:2612.40754",
+      "doi": "https://arxiv.org/abs/2612.40754",
+      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "publicationDate": "2026-12-23",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Prabal Gupta",
+      "leadAuthor": "Sneha Deshmukh",
       "topics": [
         "Tech"
       ],
-      "problem": "Many old secret letters stay unread because their ciphers have no gaps between symbols.",
-      "fix": "A new method finds boundaries and key together, beats existing tools on seven old ciphers, and reads a Medici letter.",
-      "practicalUseCase": "If you work with old ciphers, try this method first when the text has no symbol boundaries.",
-      "limitation": "Existing tools can still win when the text has boundaries and each symbol stands for one letter.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.38874"
+      "problem": "Advice on splitting AI compute comes from big servers, and may not fit laptops.",
+      "fix": "On Apple laptops, eight samples cost 2.7-6.1 times one sample, and a larger model beats majority voting at equal time.",
+      "practicalUseCase": "If you run models locally, pick a bigger model or longer reasoning instead of voting.",
+      "limitation": "The tests used Apple Silicon laptops and Qwen3 and DeepSeek-R1-Distill models, so other hardware may differ.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.40754"
     },
     {
-      "id": "hf:2612.42213",
-      "doi": "https://arxiv.org/abs/2612.42213",
-      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-      "publicationDate": "2026-12-24",
+      "id": "hf:2612.45409",
+      "doi": "https://arxiv.org/abs/2612.45409",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "publicationDate": "2026-12-27",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yuning Gong et al.",
+      "leadAuthor": "Yanghao Wang et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Generated panoramas give rough 3D scenes with blurry texture and surfaces that do not line up.",
-      "fix": "TerraWeld builds a depth scaffold first, then adds texture one location at a time, and scored better on 50 scenes.",
-      "practicalUseCase": "If you build 3D worlds from generated images, fix depth first and add detail later for cleaner scenes.",
-      "limitation": "Tests cover only 50 scenes and compare against selected baselines.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.42213"
+      "problem": "Interactive avatar video must react to live commands while staying smooth and in sync.",
+      "fix": "YiMu v1 streams 768p video at 24 fps with a 900 ms time to first token.",
+      "practicalUseCase": "If avatars can stream this fast, live digital assistants become practical to build.",
+      "limitation": "The report shows tests on minute-long scenarios only, so longer sessions are unproven.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.45409"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +76,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Banks may not know whether public interest in halal products drives demand for Islamic financing.",
-      "fix": "Across 16 OIC countries from 2014 to 2023, more halal searches raised total Islamic financing, mainly Murabaha and Ijarah.",
-      "practicalUseCase": "If search interest signals demand, Islamic banks can watch online trends and push simple Murabaha and Ijarah products first.",
-      "limitation": "The effect on Mudarabah and Musharakah is weak, and search intensity is only a proxy for awareness.",
+      "problem": "Nobody knew whether consumer interest in halal products pushes Islamic financing volume.",
+      "fix": "More online halal search raises total Islamic financing in 16 OIC countries, mostly through Murabaha and Ijarah.",
+      "practicalUseCase": "If demand follows search interest, banks should offer simple Murabaha and Ijarah products where halal searches rise.",
+      "limitation": "Online search is only a proxy for awareness, and the effect on Mudarabah and Musharakah is weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,11 +93,28 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small firms in Somalia struggle to know which Islamic banking features actually improve their results.",
-      "fix": "Affordability and ease of access drive firm performance most, while awareness of Shari'ah-compliant products has little direct effect.",
-      "practicalUseCase": "If cost and ease matter most, banks should cut fees and simplify service, not just run awareness campaigns.",
-      "limitation": "It surveys business owners in one city, Baidoa, so results show links, not cause.",
+      "problem": "Somali small businesses use Islamic banks, but their owners do not know which bank features help most.",
+      "fix": "Affordability and ease of access drive business performance most, while awareness has little direct effect.",
+      "practicalUseCase": "If cost and ease matter most, banks should cut fees and simplify service before running awareness campaigns.",
+      "limitation": "A single survey in Baidoa shows links, not cause, so other regions may differ.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
+    },
+    {
+      "id": "https://openalex.org/W7252819973",
+      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
+      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
+      "publicationDate": "2026-12-18",
+      "venue": "International Journal of Islamic Finance and Sustainable Development",
+      "leadAuthor": "Najmul Haque Kawsar et al.",
+      "institution": "International Islamic University Malaysia",
+      "topics": [
+        "Islamic Studies & Finance"
+      ],
+      "problem": "The draft sukuk standard SS62 may clash with the laws of major issuing markets.",
+      "fix": "Three rules are necessary: functional ownership, no extra guarantee, and loss sharing; debt on unowned assets fits no pathway.",
+      "practicalUseCase": "If you issue sukuk, keep the three necessary rules and treat the other requirements as flexible.",
+      "limitation": "The draft may change before release, and the pathways come from conceptual analysis, not court evidence.",
+      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
 }
