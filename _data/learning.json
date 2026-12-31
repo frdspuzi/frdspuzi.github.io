@@ -1,215 +1,215 @@
 {
   "learnings": [
     {
-      "question": "Which 20th-century economist and cognitive scientist is credited with the 1971 observation that an information-rich world inevitably creates a 'poverty of attention'?",
+      "question": "What analogy is commonly used to describe an 'unfair advantage' — an edge that puts someone ahead and can't easily be copied or bought?",
       "options": [
-        "Marshall McLuhan",
+        "A double-edged sword",
+        "A rising tide that lifts all boats",
+        "A moat around a castle",
+        "A house of cards"
+      ],
+      "correctIndex": 2,
+      "learning": "An unfair advantage puts you ahead and can't easily be copied or bought, like a moat around a castle.",
+      "articleTitle": "The Unfair Advantage",
+      "articleUrl": "/books/the-unfair-advantage/",
+      "category": "Books"
+    },
+    {
+      "question": "In discussions of personal or business advantage, how do advantages (and disadvantages) tend to behave over time, rather than simply adding up?",
+      "options": [
+        "They diminish — early wins reduce future opportunity",
+        "They stay constant regardless of early success",
+        "They reset each time a new opportunity appears",
+        "They compound — early wins create more future chances"
+      ],
+      "correctIndex": 3,
+      "learning": "Advantages don't just add up, they compound: early wins bring more chances. Disadvantages compound too.",
+      "articleTitle": "The Unfair Advantage",
+      "articleUrl": "/books/the-unfair-advantage/",
+      "category": "Books"
+    },
+    {
+      "question": "A framework outlining humanity's purpose in Islam names three primary roles. Which of these is one of them?",
+      "options": [
+        "Pursuing continuous economic growth",
+        "Serving as khalifah (steward) of the Earth",
+        "Achieving individual self-actualization",
+        "Maintaining political sovereignty"
+      ],
+      "correctIndex": 1,
+      "learning": "This exploration of life's purpose revolves around three primary roles: worshiping Allah, serving as stewards (khalifah) of the Earth, and preparing for the eternal Hereafter.",
+      "articleTitle": "Ever Wondered Why We’re Here?",
+      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "Which concept is described as 'the heart of worship, a reminder that everything we have is from Allah,' tied to a promise of increase for those who practice it?",
+      "options": [
+        "Sincerity (ikhlas)",
+        "Gratitude (shukr)",
+        "Trust (tawakkul)",
+        "Patience (sabr)"
+      ],
+      "correctIndex": 1,
+      "learning": "Gratitude is the heart of worship, a reminder that everything we have is from Allah. Allah's promise to the grateful is: 'If you are grateful, I will surely increase you [in favor].'",
+      "articleTitle": "Ever Wondered Why We’re Here?",
+      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "A data analysis applying the 80/20 Pareto Principle to word frequency in the Quran found that the top 20 most frequent words accounted for roughly what percentage of the text, far short of the expected 80%?",
+      "options": [
+        "About 50%",
+        "About 65%",
+        "About 21%",
+        "About 80%"
+      ],
+      "correctIndex": 2,
+      "learning": "The top 20 words mentioned in the Quran only accumulate to ~20.83% of the Quran, not the 80% that the Pareto Principle might suggest.",
+      "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
+      "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "In Arabic script, what term refers to the small diacritical markings placed above or below letters to indicate vowel sounds, which were excluded from one word-frequency analysis of the Quran for simplicity?",
+      "options": [
+        "Hijab",
+        "Tashkeel",
+        "Tanwin",
+        "Hamza"
+      ],
+      "correctIndex": 1,
+      "learning": "Tashkeel are small markings placed above or below Arabic letters to indicate which vowel sound to use; one analysis used text without Tashkeel for simpler, more uniform results.",
+      "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
+      "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "In Islamic theology, which term refers to the actual unfolding of events in a person's life, as shaped by their actions and decisions — distinct from Allah's eternal, preordained plan?",
+      "options": [
+        "Qadr",
+        "Tawakkul",
+        "Qada'",
+        "Taqdir"
+      ],
+      "correctIndex": 2,
+      "learning": "Qada' refers to the actual occurrence of events in our lives, shaped by our actions and decisions, while Qadr is everything Allah has planned and written for our lives.",
+      "articleTitle": "The Art of Qada’ and Qadr",
+      "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "In one framing of divine decree in Islam, what role does sincere supplication (dua) play in a person's life events?",
+      "options": [
+        "It can alter Allah's eternal knowledge (Qadr) itself",
+        "It has no effect on anything, since everything is entirely fixed",
+        "It can change Qada' (the unfolding of events), while remaining entirely within Allah's foreknowledge (Qadr)",
+        "It only works if the outcome was not already decreed at all"
+      ],
+      "correctIndex": 2,
+      "learning": "Dua can change Qada', but this change was always known to Allah and is part of His Qadr — Qada' can be influenced by our actions and supplications, while Qadr encompasses that change too.",
+      "articleTitle": "The Art of Qada’ and Qadr",
+      "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
+      "category": "islam"
+    },
+    {
+      "question": "A concept called 'Hustle Culture' — where work becomes the centre of life, crowding out faith, family and health — is traced back to five pillars in a reading reflection. Which of these is one of the five?",
+      "options": [
+        "Minimalism",
+        "Materialism",
+        "Collectivism",
+        "Altruism"
+      ],
+      "correctIndex": 1,
+      "learning": "When work becomes the centre of life, it crowds out faith, family and health. This 'Hustle Culture' traces back to five pillars: materialism, individualism, capitalism, consumerism and fear of death.",
+      "articleTitle": "The Barakah Effect",
+      "articleUrl": "/books/the-barakah-effect/",
+      "category": "Books"
+    },
+    {
+      "question": "In one reflection on a concept called 'Barakah,' which of the following is explicitly named as a way Barakah can show up in a person's life, beyond simple growth?",
+      "options": [
+        "Public recognition and fame",
+        "Doors opening when they shouldn't",
+        "Sudden, unexpected wealth",
+        "Rapid business expansion"
+      ],
+      "correctIndex": 1,
+      "learning": "Barakah doesn't only look like growth. It can show up as stability, as small efforts that never stop, or as things you can't see: peace, ease, and doors opening when they shouldn't.",
+      "articleTitle": "The Barakah Effect",
+      "articleUrl": "/books/the-barakah-effect/",
+      "category": "Books"
+    },
+    {
+      "question": "Which economist is quoted (from 1971) for the idea that an information-rich world creates a 'scarcity' of attention, since information consumes the attention of its recipients?",
+      "options": [
+        "Tristan Harris",
         "Daniel Kahneman",
-        "Alvin Toffler",
+        "Cal Newport",
         "Herbert Simon"
       ],
       "correctIndex": 3,
-      "learning": "Herbert Simon observed in 1971 that in an information-rich world, the wealth of information creates a corresponding scarcity of attention, since information consumes the attention of those who receive it.",
+      "learning": "\"In an information-rich world, the wealth of information means a dearth of something else: a scarcity of whatever it is that information consumes... the attention of its recipients.\" — Herbert Simon, 1971",
       "articleTitle": "Everybody wants your attention, but not everything deserves it.",
       "articleUrl": "https://medium.com/@frdspuzi/everybody-wants-your-attention-but-not-everything-deserves-it-bc77dd20079b?source=rss-57690523ab0c------2",
       "category": "general"
     },
     {
-      "question": "A Malaysian software engineer built a personal, automated 'content engine' that filters his daily YouTube feed using AI. Before letting any video through, his script checks it against one specific question — what is it?",
+      "question": "What is one concrete practice suggested for protecting one's attention from being consumed by low-value digital content?",
       "options": [
-        "Is this channel verified on YouTube?",
-        "Would a Muslim, Malaysian software engineer early in his career actually benefit from watching this?",
-        "Is this video under 10 minutes long?",
-        "Does this video have over 10,000 views?"
+        "Unfollow or mute accounts that spread more nonsense than benefit",
+        "Delete all social media accounts permanently",
+        "Schedule all notifications for once a week",
+        "Set every app's volume to maximum"
       ],
-      "correctIndex": 1,
-      "learning": "Rather than trusting algorithms to pick what deserves his attention, the author built a daily script that pulls videos from hand-picked channels and filters them through one question before they reach him: would a Muslim, Malaysian software engineer early in his career actually benefit from watching this?",
+      "correctIndex": 0,
+      "learning": "What you can do: unfollow/mute accounts that spew more nonsense than benefits, turn off non-human notifications, and have an appropriate intention before opening any apps.",
       "articleTitle": "Everybody wants your attention, but not everything deserves it.",
       "articleUrl": "https://medium.com/@frdspuzi/everybody-wants-your-attention-but-not-everything-deserves-it-bc77dd20079b?source=rss-57690523ab0c------2",
       "category": "general"
     },
     {
-      "question": "Which 19th-century German psychologist, working in the 1880s, demonstrated that people forget roughly 80% of newly learned information within 24 hours unless they actively work to recall it?",
+      "question": "In the Scrum framework, what artifact visualizes the progress of a Sprint and shows how much work remains?",
       "options": [
-        "Ivan Pavlov",
-        "Wilhelm Wundt",
-        "Hermann Ebbinghaus",
-        "B. F. Skinner"
+        "Product Backlog",
+        "Sprint Backlog",
+        "Burndown Chart",
+        "Kanban Board"
       ],
       "correctIndex": 2,
-      "learning": "Back in the 1880s, Hermann Ebbinghaus showed that we forget about 80% of what we learn within 24 hours unless we actively force ourselves to recall it — simply re-reading material doesn't fight this decay, but being quizzed on it does.",
-      "articleTitle": "Is Your Brain the Worst Place to Store Ideas? Why I Built a Second One",
-      "articleUrl": "https://medium.com/@frdspuzi/is-your-brain-the-worst-place-to-store-ideas-why-i-built-a-second-one-82aba770b097?source=rss-57690523ab0c------2",
-      "category": "productivity"
-    },
-    {
-      "question": "In the Scrum agile framework, which of the following is NOT one of the three official roles on a Scrum team?",
-      "options": [
-        "Scrum Master",
-        "Product Owner",
-        "Project Manager",
-        "Developers"
-      ],
-      "correctIndex": 2,
-      "learning": "Scrum defines only three roles — Product Owner, Scrum Master, and Developers — with no formal 'Project Manager' position; the Scrum Master instead protects the team from distractions and facilitates the process.",
+      "learning": "The Burndown Chart visualizes the progress of the Sprint, shows remaining work, and helps track if the team is on schedule.",
       "articleTitle": "What is Scrum?",
       "articleUrl": "https://medium.com/@frdspuzi/what-is-scrum-b1a27cd34327?source=rss-57690523ab0c------2",
       "category": "software"
     },
     {
-      "question": "In Islamic theology, what is the Arabic term for humanity's role as stewards or caretakers of the Earth?",
+      "question": "A researcher in the 1880s demonstrated that people forget roughly what percentage of newly learned information within just 24 hours, unless they actively work to recall it?",
       "options": [
-        "Taqwa",
-        "Khalifah",
-        "Ummah",
-        "Shura"
+        "About 20%",
+        "About 50%",
+        "About 95%",
+        "About 80%"
       ],
-      "correctIndex": 1,
-      "learning": "Islamic teaching describes humans as khalifah, or caretakers, of the Earth — a role that carries responsibility for preserving faith and fostering unity within the community, beyond just personal conduct.",
-      "articleTitle": "Ever Wondered Why We're Here?",
-      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
-      "category": "islam"
+      "correctIndex": 3,
+      "learning": "Back in the 1880s, Hermann Ebbinghaus proved that we forget about 80% of what we learn within 24 hours unless we actively force ourselves to recall it.",
+      "articleTitle": "Is Your Brain the Worst Place to Store Ideas? Why I Built a Second One",
+      "articleUrl": "https://medium.com/@frdspuzi/is-your-brain-the-worst-place-to-store-ideas-why-i-built-a-second-one-82aba770b097?source=rss-57690523ab0c------2",
+      "category": "productivity"
     },
     {
-      "question": "A traditional Islamic framework for life's purpose centers on three primary roles: worshiping God and serving as a steward of the Earth are two of them. What is the third?",
-      "options": [
-        "Achieving personal happiness and comfort",
-        "Preparing for the Hereafter through accountability for one's actions",
-        "Pursuing wealth and material success",
-        "Gaining worldly knowledge and status"
-      ],
-      "correctIndex": 1,
-      "learning": "This view of life's purpose rests on three roles: worshiping Allah, serving as khalifah (steward) of the Earth, and living life as a test of faith and conduct in which every action is accounted for in preparation for the Hereafter.",
-      "articleTitle": "Ever Wondered Why We're Here?",
-      "articleUrl": "https://medium.com/@frdspuzi/discovering-our-purpose-a-journey-through-worship-stewardship-and-self-discovery-in-islam-a57c4dc61184?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "In the PCIe (PCI Express) power management specification, which link power state is the deepest power-saving substate within the L1 state, offering the greatest power savings but the longest wake-up time among L1's substates?",
+      "question": "In PCIe power management, which state represents the device being almost completely powered down, used for the longest periods of inactivity with the highest power savings but the longest wake-up time?",
       "options": [
         "L1.2",
+        "L1.0",
         "L2",
-        "L0s",
-        "L1.0"
+        "L0s"
       ],
-      "correctIndex": 0,
-      "learning": "Within PCIe's L1 power state, there are increasingly deep substates — L1.0, L1.1, and L1.2 — with L1.2 powering down the most components for the greatest energy savings at the cost of the longest time to resume activity.",
+      "correctIndex": 2,
+      "learning": "L2 is a state where the device is almost completely powered down, used for the longest periods of inactivity, with the highest power savings and the longest wake-up time.",
       "articleTitle": "Power Management States in the context of PCIe",
       "articleUrl": "https://medium.com/@frdspuzi/power-management-states-in-the-context-of-pcie-b6af49e24856?source=rss-57690523ab0c------2",
       "category": "uncategorized"
-    },
-    {
-      "question": "In Islamic theology, which term refers to Allah's complete and eternal preordained knowledge of everything that will ever happen, as distinct from the actual unfolding of events in a person's life?",
-      "options": [
-        "Qada'",
-        "Tawakkul",
-        "Qadr",
-        "Taqwa"
-      ],
-      "correctIndex": 2,
-      "learning": "Qada' refers to the actual unfolding of events in a person's life, while Qadr is Allah's complete and eternal preordained knowledge and plan encompassing everything, including any changes brought about by sincere dua.",
-      "articleTitle": "The Art of Qada' and Qadr",
-      "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "Which hadith collection records the Prophet Muhammad's teaching that Allah answers every sincere supplication (dua) — either by granting it directly, averting an equivalent evil, or storing its reward for the Hereafter?",
-      "options": [
-        "Jami at-Tirmidhi",
-        "Sahih Muslim",
-        "Sahih al-Bukhari",
-        "Sunan Abu Dawood"
-      ],
-      "correctIndex": 0,
-      "learning": "A hadith in Jami at-Tirmidhi (3573, graded Hasan) teaches that there is no Muslim who calls upon Allah with any supplication except that Allah grants it to him, turns away an equivalent evil because of it, or reserves its reward for later — as long as the request isn't sinful or severs family ties.",
-      "articleTitle": "The Art of Qada' and Qadr",
-      "articleUrl": "https://medium.com/@frdspuzi/the-art-of-qada-and-qadr-9506a940017a?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "A data analysis applying the Pareto Principle (the 80/20 rule) to Quranic Arabic vocabulary found that the 20 most frequently occurring words account for roughly what percentage of the Quran's total word count?",
-      "options": [
-        "About 80%",
-        "About 20.83%",
-        "About 5%",
-        "About 50%"
-      ],
-      "correctIndex": 1,
-      "learning": "Applying the 80/20 Pareto Principle to word frequency in the Quran, the top 20 most repeated words turned out to make up only about 20.83% of the total text, not the 80% the principle might suggest.",
-      "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
-      "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "What is the Arabic term for the small diacritical marks placed above or below letters to indicate vowel sounds and pronunciation?",
-      "options": [
-        "Hamza",
-        "Tajweed",
-        "Isnad",
-        "Tashkeel"
-      ],
-      "correctIndex": 3,
-      "learning": "Tashkeel are the small markings placed above or below Arabic letters to indicate vowel sounds; without them, the same spelling can represent different words, which is why choosing API data without Tashkeel trades some precision for simpler, more uniform text.",
-      "articleTitle": "Top 20 Words to Understand the Quran: A Data Analysis using Python",
-      "articleUrl": "https://medium.com/@frdspuzi/top-20-words-to-understand-the-quran-a-data-analysis-using-python-b26dde967edd?source=rss-57690523ab0c------2",
-      "category": "islam"
-    },
-    {
-      "question": "One framework for critiquing 'Hustle Culture' traces it to five pillars. Materialism, individualism, capitalism, and consumerism are four of them — what is the fifth?",
-      "options": [
-        "Social status",
-        "Greed",
-        "Comparison",
-        "Fear of death"
-      ],
-      "correctIndex": 3,
-      "learning": "Hustle Culture, where work becomes the center of life and crowds out faith, family and health, is traced to five pillars: materialism, individualism, capitalism, consumerism, and fear of death.",
-      "articleTitle": "The Barakah Effect",
-      "articleUrl": "/books/the-barakah-effect/",
-      "category": "Books"
-    },
-    {
-      "question": "A software engineer reflecting on signs of blessing ('Barakah') in his career described finishing a one-year traineeship with no other job lined up, then unexpectedly receiving a full-time offer. What was his job title during that traineeship?",
-      "options": [
-        "Validation Engineer",
-        "Software Engineer",
-        "Product Manager",
-        "Quality Assurance Engineer"
-      ],
-      "correctIndex": 0,
-      "learning": "He was about to finish a one-year graduate traineeship as a Validation Engineer with no other job lined up, and then received a full-time Software Engineer offer — a continuity he reads as a sign of Barakah, which can show up as ease and doors opening when they shouldn't.",
-      "articleTitle": "The Barakah Effect",
-      "articleUrl": "/books/the-barakah-effect/",
-      "category": "Books"
-    },
-    {
-      "question": "A halal-food-finder app called carimakanhalal reportedly gained how many unique visitors in its first month, after being featured by a local publication?",
-      "options": [
-        "Over 900",
-        "Over 90,000",
-        "Over 9,000",
-        "Over 90"
-      ],
-      "correctIndex": 2,
-      "learning": "After being featured by Siakap Keli, carimakanhalal had 9k+ unique visitors in its first month and kept growing, which its builder took as proof the idea was worth keeping — though he notes he had users even before that feature.",
-      "articleTitle": "The Unfair Advantage",
-      "articleUrl": "/books/the-unfair-advantage/",
-      "category": "Books"
-    },
-    {
-      "question": "A young tech hobbyist who later became a software engineer and app builder started making stop-motion videos for YouTube at what age?",
-      "options": [
-        "13",
-        "16",
-        "11",
-        "9"
-      ],
-      "correctIndex": 3,
-      "learning": "He made stop-motion videos for YouTube at age 9 and Minecraft tutorials at 13, tracing his pull toward building things back to early, unstructured exposure to computers and game consoles rather than any innate talent.",
-      "articleTitle": "The Unfair Advantage",
-      "articleUrl": "/books/the-unfair-advantage/",
-      "category": "Books"
     }
   ],
-  "fetchedAt": "2026-12-30T22:34:39.395Z"
+  "fetchedAt": "2026-12-31T22:34:03.015Z"
 }
