@@ -1,69 +1,53 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "papers": [
     {
-      "id": "hf:2612.45348",
-      "doi": "https://arxiv.org/abs/2612.45348",
-      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-      "publicationDate": "2026-12-27",
+      "id": "hf:2612.41775",
+      "doi": "https://arxiv.org/abs/2612.41775",
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "publicationDate": "2026-12-24",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yunqiao Yang et al.",
+      "leadAuthor": "Modi Jin et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Teams cannot tell whether code-to-video tools fail at planning the scene or at following the plan.",
-      "fix": "Agent-built scene guides raise the mean task score by 25.17 points out of 100, and video tools copy plan errors.",
-      "practicalUseCase": "If the plan drives the video, you should fix the scene program before you blame the video tool.",
-      "limitation": "Tests cover six task families and ten video generators, so other setups may behave differently.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.45348"
+      "problem": "Map apps pay high fees for geocoding APIs, and current models fail to cover the whole world.",
+      "fix": "GeoExperts trains one expert per world region and cuts median error from 49.85 km to 1.44 km.",
+      "practicalUseCase": "If true, you can geocode addresses without paid APIs; test a small regional-expert model against your current service.",
+      "limitation": "It only approaches commercial API accuracy at the 5 km threshold, so it may miss street-level precision.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.41775"
     },
     {
-      "id": "hf:2612.43788",
-      "doi": "https://arxiv.org/abs/2612.43788",
-      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-      "publicationDate": "2026-12-26",
+      "id": "hf:2612.41708",
+      "doi": "https://arxiv.org/abs/2612.41708",
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "publicationDate": "2026-12-24",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Ziming Li et al.",
+      "leadAuthor": "Furkan Yilmaz et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Noisy tests make it hard to tell real agent improvements from random luck.",
-      "fix": "Ruler-SI cuts test tokens by 35% and still matches the gains of normal validation.",
-      "practicalUseCase": "If you stop easy comparisons early, you can spend that test budget on close calls.",
-      "limitation": "Results come from four optimizers, four benchmarks, and two backbone models only.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.43788"
+      "problem": "Small open OCR models make many errors on Turkish letters, and common scores hide those errors.",
+      "fix": "MoganOCR-TR, a 2B model tuned on Turkish pages, scores 89.9 on the new benchmark, up from 51.0.",
+      "practicalUseCase": "About 41 percent of Turkish character errors turn one valid word into another, so test OCR output word by word.",
+      "limitation": "It ranks fourth overall, behind the top model's 96.2, and the benchmark covers only 488 pages.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.41708"
     },
     {
-      "id": "hf:2612.40754",
-      "doi": "https://arxiv.org/abs/2612.40754",
-      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
-      "publicationDate": "2026-12-23",
+      "id": "hf:2612.46914",
+      "doi": "https://arxiv.org/abs/2612.46914",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "publicationDate": "2026-12-28",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Sneha Deshmukh",
+      "leadAuthor": "Aditya Jain et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Advice on splitting AI compute comes from big servers, and may not fit laptops.",
-      "fix": "On Apple laptops, eight samples cost 2.7-6.1 times one sample, and a larger model beats majority voting at equal time.",
-      "practicalUseCase": "If you run models locally, pick a bigger model or longer reasoning instead of voting.",
-      "limitation": "The tests used Apple Silicon laptops and Qwen3 and DeepSeek-R1-Distill models, so other hardware may differ.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.40754"
-    },
-    {
-      "id": "hf:2612.45409",
-      "doi": "https://arxiv.org/abs/2612.45409",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "publicationDate": "2026-12-27",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Yanghao Wang et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Interactive avatar video must react to live commands while staying smooth and in sync.",
-      "fix": "YiMu v1 streams 768p video at 24 fps with a 900 ms time to first token.",
-      "practicalUseCase": "If avatars can stream this fast, live digital assistants become practical to build.",
-      "limitation": "The report shows tests on minute-long scenarios only, so longer sessions are unproven.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.45409"
+      "problem": "Agent memory can pass access checks yet still mix facts from different customers into one false story.",
+      "fix": "Mixing evidence from several tenants caused 2,378 of 2,400 invalid recalls, while separated retrieval caused none.",
+      "practicalUseCase": "Prompts and per-tenant formatting do not fix this, so keep each tenant's data out of the same agent context.",
+      "limitation": "The test measures failure once mixed evidence arrives, not how often real systems mix it, using two open models.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.46914"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -76,10 +60,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Nobody knew whether consumer interest in halal products pushes Islamic financing volume.",
-      "fix": "More online halal search raises total Islamic financing in 16 OIC countries, mostly through Murabaha and Ijarah.",
-      "practicalUseCase": "If demand follows search interest, banks should offer simple Murabaha and Ijarah products where halal searches rise.",
-      "limitation": "Online search is only a proxy for awareness, and the effect on Mudarabah and Musharakah is weak.",
+      "problem": "Researchers lacked evidence that rising halal product interest drives Islamic financing in OIC countries.",
+      "fix": "In 16 OIC countries, halal search interest links to higher Islamic financing, mostly through Murabaha and Ijarah.",
+      "practicalUseCase": "Demand follows consumers online, so banks can watch halal search trends to plan simpler Murabaha and Ijarah products.",
+      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah is weak.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -93,10 +77,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Somali small businesses use Islamic banks, but their owners do not know which bank features help most.",
-      "fix": "Affordability and ease of access drive business performance most, while awareness has little direct effect.",
-      "practicalUseCase": "If cost and ease matter most, banks should cut fees and simplify service before running awareness campaigns.",
-      "limitation": "A single survey in Baidoa shows links, not cause, so other regions may differ.",
+      "problem": "Small firms in Baidoa, Somalia, do not know which parts of Islamic bank access help their business most.",
+      "fix": "Affordability and ease of access drive SME performance most; awareness has limited direct impact.",
+      "practicalUseCase": "If true, price and ease matter more than awareness, so lenders should cut costs and simplify service first.",
+      "limitation": "It surveys SME owners in one Somali city at one time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
     },
     {
@@ -110,10 +94,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "The draft sukuk standard SS62 may clash with the laws of major issuing markets.",
-      "fix": "Three rules are necessary: functional ownership, no extra guarantee, and loss sharing; debt on unowned assets fits no pathway.",
-      "practicalUseCase": "If you issue sukuk, keep the three necessary rules and treat the other requirements as flexible.",
-      "limitation": "The draft may change before release, and the pathways come from conceptual analysis, not court evidence.",
+      "problem": "Sukuk issuers face a draft AAOIFI standard that may clash with the laws of major issuing markets.",
+      "fix": "The clause-by-clause test finds three necessary rules: functional ownership, loss sharing in partnerships, and no guarantee beyond the governing contract.",
+      "practicalUseCase": "Debt secured on assets holders do not own fits no compliance pathway, so boards should review such deals closely.",
+      "limitation": "The findings are conceptual propositions, the draft may change, and court evidence on investor rights is limited.",
       "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
