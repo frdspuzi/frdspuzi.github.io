@@ -1,53 +1,37 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "papers": [
     {
-      "id": "hf:2612.41775",
-      "doi": "https://arxiv.org/abs/2612.41775",
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "publicationDate": "2026-12-24",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Modi Jin et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Map apps pay high fees for geocoding APIs, and current models fail to cover the whole world.",
-      "fix": "GeoExperts trains one expert per world region and cuts median error from 49.85 km to 1.44 km.",
-      "practicalUseCase": "If true, you can geocode addresses without paid APIs; test a small regional-expert model against your current service.",
-      "limitation": "It only approaches commercial API accuracy at the 5 km threshold, so it may miss street-level precision.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.41775"
-    },
-    {
-      "id": "hf:2612.41708",
-      "doi": "https://arxiv.org/abs/2612.41708",
-      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-      "publicationDate": "2026-12-24",
-      "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Furkan Yilmaz et al.",
-      "topics": [
-        "Tech"
-      ],
-      "problem": "Small open OCR models make many errors on Turkish letters, and common scores hide those errors.",
-      "fix": "MoganOCR-TR, a 2B model tuned on Turkish pages, scores 89.9 on the new benchmark, up from 51.0.",
-      "practicalUseCase": "About 41 percent of Turkish character errors turn one valid word into another, so test OCR output word by word.",
-      "limitation": "It ranks fourth overall, behind the top model's 96.2, and the benchmark covers only 488 pages.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.41708"
-    },
-    {
-      "id": "hf:2612.46914",
-      "doi": "https://arxiv.org/abs/2612.46914",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "id": "hf:2612.45789",
+      "doi": "https://arxiv.org/abs/2612.45789",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
       "publicationDate": "2026-12-28",
       "venue": "Hugging Face Daily Papers",
-      "leadAuthor": "Aditya Jain et al.",
+      "leadAuthor": "Lalit Yadav et al.",
       "topics": [
         "Tech"
       ],
-      "problem": "Agent memory can pass access checks yet still mix facts from different customers into one false story.",
-      "fix": "Mixing evidence from several tenants caused 2,378 of 2,400 invalid recalls, while separated retrieval caused none.",
-      "practicalUseCase": "Prompts and per-tenant formatting do not fix this, so keep each tenant's data out of the same agent context.",
-      "limitation": "The test measures failure once mixed evidence arrives, not how often real systems mix it, using two open models.",
-      "fullTextUrl": "https://huggingface.co/papers/2612.46914"
+      "problem": "AI agents that receive a handed-off record may act on stale data, and safety scores alone hide that.",
+      "fix": "Marking the fresh lookup as newer, with one extra sentence, gave zero wrong commits on all seven models.",
+      "practicalUseCase": "If an agent gets old notes, tell it which data is newer, and test both safety and task completion.",
+      "limitation": "Two of seven further open models failed every design, and one top design failed on an untuned closed model.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.45789"
+    },
+    {
+      "id": "hf:2612.48314",
+      "doi": "https://arxiv.org/abs/2612.48314",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "publicationDate": "2026-12-29",
+      "venue": "Hugging Face Daily Papers",
+      "leadAuthor": "Yanlin Li et al.",
+      "topics": [
+        "Tech"
+      ],
+      "problem": "Models that read and generate text, image, and sound together often drift apart, because prompts leave details to chance.",
+      "fix": "UniPR writes content as one runnable program, and it matches dedicated generative systems in meaning quality without extra training.",
+      "practicalUseCase": "If programs can hold multimodal content, outputs become editable and consistent, so try code as the shared format.",
+      "limitation": "The excerpt gives no numbers, so the size of the gain over other unified models is unclear.",
+      "fullTextUrl": "https://huggingface.co/papers/2612.48314"
     },
     {
       "id": "https://openalex.org/W7236194377",
@@ -60,10 +44,10 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Researchers lacked evidence that rising halal product interest drives Islamic financing in OIC countries.",
-      "fix": "In 16 OIC countries, halal search interest links to higher Islamic financing, mostly through Murabaha and Ijarah.",
-      "practicalUseCase": "Demand follows consumers online, so banks can watch halal search trends to plan simpler Murabaha and Ijarah products.",
-      "limitation": "Search volume only stands in for awareness, and the effect on Mudarabah and Musharakah is weak.",
+      "problem": "Nobody knew if consumer interest in halal products leads to more Islamic financing.",
+      "fix": "Across 16 OIC countries from 2014 to 2023, more halal online searches predicted more Islamic financing, mainly Murabaha and Ijarah.",
+      "practicalUseCase": "If demand leads supply, banks can track halal search trends and build simple, consumer-facing products first.",
+      "limitation": "The effect on Mudarabah and Musharakah was weak, and search volume only stands in for real awareness.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.3350"
     },
     {
@@ -77,28 +61,11 @@
       "topics": [
         "Islamic Studies & Finance"
       ],
-      "problem": "Small firms in Baidoa, Somalia, do not know which parts of Islamic bank access help their business most.",
-      "fix": "Affordability and ease of access drive SME performance most; awareness has limited direct impact.",
-      "practicalUseCase": "If true, price and ease matter more than awareness, so lenders should cut costs and simplify service first.",
-      "limitation": "It surveys SME owners in one Somali city at one time, so it shows links, not cause.",
+      "problem": "It was unclear which parts of Islamic banking access actually help small businesses in Baidoa, Somalia.",
+      "fix": "Affordability and ease of access drove business performance most, while general access helped less and awareness had little direct effect.",
+      "practicalUseCase": "If cost and ease matter most, banks should cut fees and simplify service before running awareness campaigns.",
+      "limitation": "The survey covers SME owners in one Somali city at one time, so it shows links, not cause.",
       "fullTextUrl": "https://doi.org/10.21098/jimf.v12i4.2644"
-    },
-    {
-      "id": "https://openalex.org/W7252819973",
-      "doi": "https://doi.org/10.55188/ijifsd.v18i4.1541",
-      "title": "Towards a Balanced Approach to AAOIFI Ṣukūk Standard 62",
-      "publicationDate": "2026-12-18",
-      "venue": "International Journal of Islamic Finance and Sustainable Development",
-      "leadAuthor": "Najmul Haque Kawsar et al.",
-      "institution": "International Islamic University Malaysia",
-      "topics": [
-        "Islamic Studies & Finance"
-      ],
-      "problem": "Sukuk issuers face a draft AAOIFI standard that may clash with the laws of major issuing markets.",
-      "fix": "The clause-by-clause test finds three necessary rules: functional ownership, loss sharing in partnerships, and no guarantee beyond the governing contract.",
-      "practicalUseCase": "Debt secured on assets holders do not own fits no compliance pathway, so boards should review such deals closely.",
-      "limitation": "The findings are conceptual propositions, the draft may change, and court evidence on investor rights is limited.",
-      "fullTextUrl": "https://doi.org/10.55188/ijifsd.v18i4.1541"
     }
   ]
 }
